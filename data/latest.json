@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-28",
-  "updated_at": "2026-11-28 11:40",
+  "updated": "2026-11-29",
+  "updated_at": "2026-11-29 10:45",
   "articles": [
     {
       "pmid": "42981778",
@@ -3175,6 +3175,164 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42823643/"
     },
     {
+      "pmid": "43106065",
+      "title": "Gastric rotation during human development: A critical reassessment of stomach morphogenesis and changing topographical relationships.",
+      "journal": "Anatomical record (Hoboken, N.J. : 2007)",
+      "journal_issn": "1932-8486",
+      "discipline": "anatomy",
+      "date": "2026-Nov-28",
+      "authors": "Ji Hyun Kim",
+      "abstract": "Gastric rotation is a familiar explanation for the changing orientation of the human stomach, but it often combines angular reorientation, differential growth, regional displacement, and mesenteric remodeling into a single event. This critical review reassesses the underlying evidence from staged human embryos and fetuses, explicitly distinguishing measurements of geometry from observations of developmental mechanism. Serial-section stereology demonstrates unequal growth of the gastric walls and a stage-dependent shift from wall growth toward luminal expansion. Transverse-section morphometry relates changes in gastric angle to differential gastric and paragastric growth, while three-dimensional analysis documents deflection and nonuniform trajectories of gastric landmarks. Reconstruction of human specimens also shows that mesenteric/coelomic asymmetry emerges before clearly recognizable gastric rotation and that the omental bursa forms through successive remodeling of regional recesses. Comparative observations in embryos with abnormal liver development demonstrate variable rather than obligatory changes in gastric position. Taken together, these findings support a sequence in which intrinsic gastric morphogenesis and mesenteric/peritoneal development proceed within a changing upper-abdominal environment. We retain rotation as a geometric description of reorientation, not as a demonstrated single driving mechanism. Experimental animal studies identify candidate cellular mechanisms for asymmetric gastric growth, and physical models test mechanical feasibility; neither establishes the mechanism in humans. Integrating these distinct lines of human evidence clarifies how gastric form, orientation, and definitive topography develop together and identifies the specific relationships that future quantitative studies can test.",
+      "doi": "10.1002/ar.70414",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106065/",
+      "relevance": 3,
+      "matched": [
+        "hip"
+      ]
+    },
+    {
+      "pmid": "43104807",
+      "title": "Anatomical revision of Pappocetus lugardi from the Eocene of Nigeria with implications for the ontogeny and neurosensory evolution of semi-aquatic cetaceans.",
+      "journal": "Journal of anatomy",
+      "journal_issn": "0021-8782",
+      "discipline": "anatomy",
+      "date": "2026-Nov-28",
+      "authors": "Aubin Gay, Jeremy E Martin, Lionel Hautier",
+      "abstract": "Protocetids are primitive amphibious cetaceans. Among them, Pappocetus lugardi is one of the first described, represented by two partial mandibles, an axis vertebra, and an isolated tooth. The specimens originate from the middle Eocene (Lutetian) estuarine strata of the Ameki Formation, Ombialla District, southeastern Nigeria. Here, we redescribe this original mandibular material and provide complementary information thanks to CT-scan data. We confirm that the dentition of Pappocetus is deciduous, as previously suggested. The study of internal structures enables us to show that the permanent teeth were developing beneath a first set of decidual teeth. Our results demonstrate that the eruption pattern matches that observed in more ancestral and derived cetaceans; specifically, the molars erupt first sequentially from m1 to m3, followed by the premolars in reverse order, from p4 to p2. By directly describing the dental eruption pattern, we propose that this protocetid was characterized by early-life rapid growth, with a precocious mineralization of a dentition allowing for an adult-type diet. Due to a lack of robust anatomical characters and phylogenetic affinities, we question the validity of the division of protocetids into two subfamilies as previously used, namely \"Protocetinae\" and \"Georgiacetinae.\" Additionally, the rich and complex mandibular neurovascular network provides new information on the ecology of these semi-aquatic cetaceans. We show that Pappocetus, and likely all protocetids, possessed a highly innervated and vascularized rostrum, suggesting that mechanoreception was an important sense at this stage of cetacean evolution. We also suggest that Pappocetus possessed large, well-innervated gums, although their exact role remains unknown.",
+      "doi": "10.1111/joa.70271",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43104807/",
+      "relevance": 3,
+      "matched": [
+        "anatomical"
+      ]
+    },
+    {
+      "pmid": "43104797",
+      "title": "Subcortical zone: A transient structure with lasting impact on evolution, circuit assembly and cognitive functions.",
+      "journal": "Journal of anatomy",
+      "journal_issn": "0021-8782",
+      "discipline": "anatomy",
+      "date": "2026-Nov-28",
+      "authors": "Zoltán Molnár, Gavin Clowry, Anna Hoerder-Suabedissen et al.",
+      "abstract": "The cortical subplate (SP) is one of the first structures formed during mammalian cerebral cortical development. Our conceptualization of the SP has evolved from a transient developmental region to a multifunctional hub in which the remaining cells perform active functions related to arousal, attention, and brain-state regulation. During development, the SP provides a scaffold enabling thalamic projections to cross the pallial subpallial boundary, accumulate, indirectly and directly interact with intrinsic synaptic networks, and finally enter the cortical plate. Its rich extracellular matrix and dynamic circuitry facilitate rapid plasticity during critical developmental windows, providing a transient synaptic relay for thalamocortical and corticocortical axons while simultaneously supporting radial and tangential neuronal migration, lamination, and cortical arealization. Developmental molecular gradients within the SP align with prospective cortical territories, providing transient circuits that match spontaneous and sensory-driven activity during development, where intrinsic patterning is refined by thalamic input. While all mammals have SP-analogous cell populations, comparative neuroanatomy and cross-species volume, single-cell and spatial transcriptomics have revealed laminar and regional differences within the SP. In marsupials, while the SP is more continuous with the cortical plate, SP-analogous neurons are nevertheless present. In carnivores and in pigs, the SP is proportionally larger. In rodents, a subset of SP neurons persists into adulthood as a compact layer 6b at the base of the mature cortex; this layer is characterized by elaborate cortical and extracortical connectivity while exhibiting sensitivity to neuromodulators including orexin, dopamine, serotonin, and neurotensin. These properties similarly emerge in analogous white matter interstitial neurons in primates, thus implicating SP-derived neurons in the regulation of critical brain states such as attention, arousal, sleep-wake cycles, anxiety, and psychedelic-induced experiences. Furthermore, elaborated SP expansion in humans may lend itself to more protracted cortical development and support species-specific changes leading to higher cognitive capacities. The dual role of the SP as an early-maturing developmental scaffold and as an extensive neuromodulatory hub through adulthood confers a potential central role for remnant populations in the etiology of neuropsychiatric diseases, with conceivable origins including but not being limited to heightened vulnerability to hypoxia-ischemia and prematurity. Together, insights to date and ongoing research efforts implicate the SP as a crucial node in human brain development, evolution, and disease.",
+      "doi": "10.1111/joa.70281",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43104797/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43104695",
+      "title": "Maturation of carotid body oxygen sensing: Insights and surprises from the transcriptomic landscape.",
+      "journal": "The Journal of physiology",
+      "journal_issn": "0022-3751",
+      "discipline": "physiology",
+      "date": "2026-Nov-27",
+      "authors": "José López-Barneo",
+      "abstract": "",
+      "doi": "10.1113/JP292674",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43104695/",
+      "relevance": 2,
+      "matched": [
+        "oxygen"
+      ]
+    },
+    {
+      "pmid": "43103710",
+      "title": "The FADS1 rs174561 C-Allele Is Associated with Lower Blood Proportions of Arachidonic, Eicosapentaenoic, and Docosahexaenoic Acids: A Meta-Analysis.",
+      "journal": "The Journal of nutrition",
+      "journal_issn": "0022-3166",
+      "discipline": "nutrition",
+      "date": "2026-Nov-27",
+      "authors": "Yuan-Hung Chen, Chin-Ming Chang, Chien-Yi Chan et al.",
+      "abstract": "BACKGROUND: The FADS1-FADS2 gene cluster is a major determinant of inter-individual variability in circulating polyunsaturated fatty acid (PUFA) composition. The FADS1 rs174561 variant has been examined in several individual studies, but its per-allele associations across multiple fatty acids have not been quantitatively synthesized. OBJECTIVE: To quantify per-allele associations between FADS1 rs174561 and circulating PUFA proportions and their variation by biological compartment. METHODS: Following PRISMA guidelines, we searched PubMed, Embase, Web of Science, Cochrane Library, and ClinicalTrials.gov through April 2026. Eligible observational studies and randomized trials reported circulating (plasma, serum, or erythrocyte) PUFA proportions (% of total fatty acids) by rs174561 genotype, with data sufficient to derive per-allele estimates. Quality was assessed using Joanna Briggs Institute checklists. Per-allele β coefficients (natural log scale) were pooled using random-effects models. RESULTS: Eight publications were included in the systematic review and six (seven independent European study populations; 7,037 participants) in the meta-analysis. The rs174561 C-allele was associated with higher proportions of linoleic acid (β = 0.038; 95% CI: 0.023, 0.052), dihomo-γ-linolenic acid (β = 0.093; 95% CI: 0.071, 0.114), and α-linolenic acid (β = 0.059; 95% CI: 0.031, 0.087), and lower proportions of γ-linolenic acid (β = -0.130; 95% CI: -0.187, -0.073), arachidonic acid (β = -0.104; 95% CI: -0.128, -0.081), eicosapentaenoic acid (β = -0.099; 95% CI: -0.142, -0.057), and docosahexaenoic acid (β = -0.048; 95% CI: -0.078, -0.018) (all P ≤ 0.002; I2 = 61%-85%). Exploratory subgroup analyses suggested weaker associations in erythrocytes than in serum/plasma for linoleic, γ-linolenic, arachidonic, and eicosapentaenoic acids but stronger for dihomo-γ-linolenic acid. CONCLUSIONS: In European populations, the rs174561 C-allele is associated with lower circulating proportions of arachidonic, eicosapentaenoic, and docosahexaenoic acids. Compartment differences require confirmation in larger studies. These per-allele estimates may inform nutritional and genetic epidemiological studies of the FADS locus. PROSPERO REGISTRATION: CRD420261450677.",
+      "doi": "10.1016/j.tjnut.2026.101959",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103710/",
+      "relevance": 2,
+      "matched": [
+        "nutrition",
+        "fat"
+      ]
+    },
+    {
+      "pmid": "43103471",
+      "title": "Colon-targeted multivitamin supplementation enhances working memory-related fMRI responses in older adults: a randomized, placebo-controlled trial.",
+      "journal": "The American journal of clinical nutrition",
+      "journal_issn": "0002-9165",
+      "discipline": "nutrition",
+      "date": "2026-Nov-27",
+      "authors": "Lianne B Remie, Mark R van Loenen, Mechteld M Grootte Bromhaar et al.",
+      "abstract": "BACKGROUND: Vitamins are important modulators of intestinal health and may affect the gut-brain axis through microbial metabolites such as short-chain fatty acids (SCFAs). However, the neurocognitive effects of colon-targeted vitamins in older adults remain unexplored - a critical gap given the gut-brain axis's emerging role in cognitive aging. OBJECTIVE: We investigated the effect of a colon-targeted multivitamin supplement on intestinal health and neurocognitive outcomes in older adults. METHODS: Within the double-blind randomized placebo-controlled trial COMBI (ClinicalTrials.govID: NCT05675007), we included 75 older adults (60-75 years) at risk of cognitive decline based on lifestyle-related factors. Participants consumed a capsule with colon-targeted coating containing vitamins B2, B3, B6, B9, C and D3, or a placebo, daily for six weeks. Pre- and post-intervention, we employed neuroimaging, feces- and blood collection. Primary outcomes were fecal SCFAs, working memory (WM)-related fMRI responses, and WM performance (n-back task). RESULTS: After adjusting for baseline values, we found no significant between-group differences in total fecal SCFA levels (b=5.38, CI: -4.95, 15.7) or WM performance (b=0.10, CI: -0.19, 0.40). Post-intervention WM-related fMRI responses were higher in the intervention group compared to placebo, in the hippocampus (b=0.05, CI: 0.01, 0.08; p=0.01; ηp2=0.09) and dorsolateral prefrontal cortex (dlPFC) (b=0.08, CI: 0.00, 0.16; p=0.06; ηp2=0.04), the latter driven by the right dlPFC (p=0.02). Independent of study arm, post-pre increases in fecal SCFA levels were correlated with increases in dlPFC fMRI responses (ρ=0.31; p=0.02) and WM performance (ρ=0.43; p=0.001). CONCLUSIONS: Our findings suggest that colon-targeted multivitamin supplementation increases WM-related responses of the dlPFC and hippocampus in older adults, but this effect was not accompanied by changes in fecal SCFA levels or WM performance. The positive correlation of within-subject changes in fecal SCFAs with changes in WM dlPFC responses and performance across intervention groups provides human evidence for gut-brain communication in cognitive aging beyond cross-sectional associations.",
+      "doi": "10.1016/j.ajcnut.2026.101657",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103471/",
+      "relevance": 8,
+      "matched": [
+        "supplement",
+        "vitamin",
+        "fat",
+        "performance"
+      ]
+    },
+    {
+      "pmid": "43103470",
+      "title": "APOE Genotype Modifies Associations of Macronutrient Parameters with Cognitive Change: 15-Year Follow-up of the SNAC-K Cohort.",
+      "journal": "The American journal of clinical nutrition",
+      "journal_issn": "0002-9165",
+      "discipline": "nutrition",
+      "date": "2026-Nov-27",
+      "authors": "Jakob Norgren, Erika J Laukka, Hong Xu et al.",
+      "abstract": "BACKGROUND: Individuals with APOE genotypes ε3/ε4 and ε4/ε4 (APOE34/44) are at increased risk for Alzheimer's disease. A higher dietary carbohydrate-to-fat ratio has been associated with worse cognitive outcomes among APOE34/44, but this exposure has not been compared with food-group exposures. OBJECTIVE: The primary aim was to test the hypothesis that lower carbohydrate-to-fat ratio mitigates global cognitive decline in APOE34/44. A secondary aim was to identify dietary parameters for which APOE modifies the association with cognition. METHODS: We analyzed 1680 dementia-free adults (mean age 70±9 years; 63% female; 26% APOE34/44) from the Swedish National Study on Aging and Care, Kungsholmen with up to 15 years of follow-up. Diet was assessed using validated food frequency questionnaires. The primary exposure was the carbohydrate-to-fat ratio. Secondary exposures were fiber, total protein, and ratios of animal-to-total-protein, saturated-to-polyunsaturated-fat, sugar-to-total-carbohydrates, and unprocessed-meat-to-wholegrain. Global cognition was evaluated using neuropsychological testing. Linear regression models with APOE interaction terms estimated associations of standardized dietary exposures with cognitive trajectories. Within-person associations were analyzed using fixed-effects models. Interactions among exposure, APOE, and sex were explored. RESULTS: Among female APOE34/44, higher carbohydrate-to-fat ratio was associated with worse 10-year change in global cognition z-score (β=-0.17, 95% CI: -0.29, -0.05; β=0.20, P=0.006 for APOE-interaction). This was not significant among male participants or female non-APOE34/44 (P=0.02 for carbohydrate-to-fat ratio × APOE × sex interaction). Within-person associations favored lower carbohydrate-to-fat ratio among APOE34/44 irrespective of sex (β=-0.043; CI: -0.083, -0.002; β=-0.069, P=0.008 for APOE-interaction). APOE interactions were also observed for fiber (with negative within-person estimates among APOE34/44) and for the unprocessed-meat-to-wholegrain ratio (with higher values favoring cognition in APOE34/44). CONCLUSIONS: Older adults with APOE34/44 genotypes, particularly female, had better global cognitive change with lower carbohydrate and higher fat intake. Fiber intake showed inverse within-person associations with cognition among APOE34/44, warranting further investigation of food sources.",
+      "doi": "10.1016/j.ajcnut.2026.101658",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103470/",
+      "relevance": 9,
+      "matched": [
+        "nutrient",
+        "protein",
+        "carbohydrate",
+        "fat",
+        "diet",
+        "dietary"
+      ]
+    },
+    {
+      "pmid": "43103469",
+      "title": "Prenatal Paternal Dietary Patterns are Associated with Childhood Adiposity and Obesity in the Prospective Canadian CHILD Cohort Study.",
+      "journal": "The American journal of clinical nutrition",
+      "journal_issn": "0002-9165",
+      "discipline": "nutrition",
+      "date": "2026-Nov-27",
+      "authors": "Maurya Hart, Zheng Hao Chen, David J A Jenkins et al.",
+      "abstract": "BACKGROUND: Maternal nutrition has been extensively studied in relation to childhood obesity, whereas the contribution of paternal diet remains poorly understood. OBJECTIVES: We aimed to investigate the associations between paternal prenatal dietary patterns and childhood adiposity and obesity at 8 years, and to evaluate effect modification by maternal pre-pregnancy BMI. METHODS: We analysed data from the prospective Canadian CHILD Cohort Study. Paternal dietary patterns were derived using principal component analysis. At 8 years, we assessed offspring body mass index z-score (BMI z-score), fat mass percentage (FM%), waist-to-height ratio z-score (zW:Ht), obesity (World Health Organization [WHO] criteria), and pre-clinical and clinical obesity (Lancet Commission 2025 diagnostic criteria). Multivariable regression models were adjusted for paternal prenatal characteristics and maternal diet. RESULTS: We studied 1693 father-child dyads and identified two paternal dietary patterns: \"Prudent\" (characterised by high intake of vegetables, fruit, legumes) and \"Western-like\" (high intake of potatoes, pasta, fast food). At 8 years, the prevalence of obesity (WHO) was n=132 (8.0%), pre-clinical obesity (PCO) n=87 (6.4%) and clinical obesity n=52 (3.8%). In the multivariable adjusted models, each SD increase in paternal \"Prudent\" diet score was associated with lower offspring BMI z-score (β -0.12, 95%CI -0.18, -0.05), FM% (β -0.76, 95%CI -1.09, -0.44), zW:Ht (β -0.12, 95%CI -0.17, -0.07), and, lower odds of obesity (WHO) (OR 0.76, 95%CI 0.64, 0.91) and PCO (OR 0.71, 95%CI 0.57, 0.88). These associations were more pronounced among children of mothers with overweight or obesity, and remained consistent in sensitivity analyses accounting for birth, infancy, and postnatal factors. No consistent associations were observed for \"Western-like\" paternal dietary pattern scores and offspring outcomes. CONCLUSIONS: Higher paternal\"Prudent\" dietary pattern scores were associated with lower childhood adiposity and reduced odds of obesity. These findings support inclusion of both parents in future preconception dietary interventions aimed at reducing childhood obesity.",
+      "doi": "10.1016/j.ajcnut.2026.101655",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103469/",
+      "relevance": 10,
+      "matched": [
+        "diet",
+        "dietary",
+        "nutrition",
+        "fat",
+        "fat mass",
+        "food"
+      ]
+    },
+    {
+      "pmid": "43103468",
+      "title": "Original Research Article Gut microbial myrosinase and host GSTs jointly modify the association of cruciferous vegetable intake with MASLD risk in a Chinese cohort.",
+      "journal": "The American journal of clinical nutrition",
+      "journal_issn": "0002-9165",
+      "discipline": "nutrition",
+      "date": "2026-Nov-27",
+      "authors": "Zisuo Sun, Shaoxian Liang, Lanlan Yao et al.",
+      "abstract": "BACKGROUND: Isothiocyanates (ITCs) from cruciferous vegetables require myrosinase for release and are subsequently metabolized by host glutathione S-transferases (GSTs). Myrosinase can originate from both cruciferous vegetables and the gut microbiota. However, high-temperature cooking, commonly used in China, can inactivate plant-derived myrosinase, making the gut microbiota the primary source of myrosinase activity for ITC release. Understanding how inter-individual differences in this pathway affect metabolic dysfunction-associated steatotic liver disease (MASLD) risk could inform personalized dietary prevention. OBJECTIVES: We investigated whether gut microbial myrosinase modifies the association between cruciferous vegetable intake and the risk of developing MASLD, and whether it jointly influences this association with host GST genotypes. METHODS: This analysis included 1,451 adults from a Chinese community-based cohort. Cruciferous vegetable intake was assessed by a validated food frequency questionnaire. Gut microbial myrosinase gene abundance was quantified by fecal metagenomic sequencing, and host GSTP1 (rs1695) and GSTA1 (rs3957357) genotypes were determined. MASLD was diagnosed based on vibration-controlled transient elastography. Hazard ratios (HRs) and 95% confidence intervals (CIs) were estimated using Cox regression models. RESULTS: During 2020-2025, 517 incident MASLD cases were identified. Higher cruciferous vegetable intake was inversely associated with MASLD risk (HR per 1-SD increase: 0.85, 95% CI: 0.75, 0.97). This association was modified by gut microbial myrosinase gene abundance, with a stronger inverse association in the high-abundance group (HR: 0.64, 95% CI: 0.50, 0.82, Pinteraction=0.030). In a joint analysis based on myrosinase abundance (low/high) and GST genotypes (non-carrier/carrier of GSTP1-rs1695-G or GSTA1-rs3957357-T alleles), the strongest inverse association was observed in participants with both high myrosinase gene abundance and carrier genotypes (HR: 0.41, 95% CI: 0.26, 0.67). CONCLUSIONS: The inverse association between cruciferous vegetables and MASLD is modified by gut microbial myrosinase and is jointly enhanced by specific host GST genotypes. Our findings underscore a diet-gut microbiome-host genetics interplay in MASLD prevention.",
+      "doi": "10.1016/j.ajcnut.2026.101661",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103468/",
+      "relevance": 3,
+      "matched": [
+        "diet",
+        "dietary",
+        "food"
+      ]
+    },
+    {
       "pmid": "43102965",
       "title": "When the cure adds to the cost: Skeletal muscle mitochondrial effects of bed rest in elderly.",
       "journal": "The Journal of physiology",
@@ -3302,6 +3460,116 @@
         "fat",
         "body composition",
         "fat mass"
+      ]
+    },
+    {
+      "pmid": "43103401",
+      "title": "Hydration Status of Australian Athletes Presenting for a Total Body Composition Dual-Energy X-Ray Absorptiometry Scan and the Association With Body Composition.",
+      "journal": "International journal of sport nutrition and exercise metabolism",
+      "journal_issn": "1526-484X",
+      "discipline": "nutrition",
+      "date": "2026-Nov-26",
+      "authors": "Aimee M Morabito, Gary J Slater, Gregory Shaw et al.",
+      "abstract": "Best practice protocols for dual-energy X-ray absorptiometry assessment of total body composition (TBC) recommends concurrent measurement of hydration status. Retrospective analysis of 4,356 TBC scans was carried out alongside time-matched urine specific gravity (USG) measurements from athletes instructed to present in a euhydrated state. Goals were to: (a) address the effectiveness of euhydration instructions; (b) examine USG distribution by sex, sport, age, and season; (c) assess the relationship between USG and TBC outcomes, based on suggestions of increased USG in individuals with higher fat free mass. Depending on USG reference ranges applied, 23%-60% of athletes presented in a hypohydrated state. Males presented with higher USG than females (1.023 ± 0.008, 1.021 ± 0.01; p < .001). USG decreased with age (<21 years = 1.023 ± 0.009, ≥21-<28 years = 1.022 ± 0.009, ≥28-<35 years = 1.021 ± 0.008, ≥35-<42 years = 1.020 ± 0.010, ≥42 years = 1.019 ± 0.013; p < .001) but was not affected by season (p > .05). USG was higher in combat/weight-making athletes (1.024 ± 0.008), compared with endurance (1.019 ± 0.009) and middle distance/power athletes (1.021 ± 0.008; p < .001). Endurance athletes presented with lower USG than team sport athletes (1.023 ± 0.009; p < .001). Pearson correlation revealed weak positive correlations between USG and TBC (total mass r = .137, bone mass r = .153, fat mass r = .074, lean mass r = .126, and fat-free mass r = .128; p < .05). In summary, instructions to promote euhydration prior to dual-energy X-ray absorptiometry scans did not achieve the intended outcome in a proportion of athletes. Body composition alone is not meaningfully associated with USG, rather a combination of characteristics is likely to predispose athletes to present with higher USG.",
+      "doi": "10.1123/ijsnem.2026-0047",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103401/",
+      "relevance": 12,
+      "matched": [
+        "hydration",
+        "body composition",
+        "athlete",
+        "fat",
+        "fat mass",
+        "lean mass"
+      ]
+    },
+    {
+      "pmid": "43103400",
+      "title": "Acute Metabolic Responses to High-Intensity Dragon Boat Competition in Elite Female Athletes: A Urine Metabolomics Study.",
+      "journal": "International journal of sports physiology and performance",
+      "journal_issn": "1555-0265",
+      "discipline": "physiology",
+      "date": "2026-Nov-26",
+      "authors": "Xiangwei Meng, Nan Jia, Chaoding He et al.",
+      "abstract": "PURPOSE: There remains a substantial knowledge gap in exercise metabolomics research involving elite female athletes, particularly regarding acute metabolic responses under real-world competition conditions. In the present study, a nontargeted urinary metabolomics approach was employed to characterize the acute metabolic responses of world-class female dragon boat athletes following high-intensity competition. METHODS: Morning urine samples were collected before competition, and postcompetition urine samples were collected immediately after completion of the final 500-m race to evaluate the cumulative acute metabolic response to the entire competition. Metabolomic profiling was performed using ultrahigh-performance liquid chromatography coupled with quadrupole Orbitrap mass spectrometry. Differential metabolites and their associated pathways were identified through multivariate statistical analyses. RESULTS: A total of 260 metabolites exhibited significant alterations after competition. Hypoxanthine, xanthine, and inosine, all of which are associated with purine metabolism, were markedly elevated, indicating accelerated ATP degradation and nucleotide turnover. In contrast, creatine and creatinine levels declined, reflecting substantial involvement of the phosphocreatine energy-buffering system. In addition, dopamine levels increased whereas homovanillic acid decreased, suggesting a shift in dopamine metabolic turnover. Kyoto Encyclopedia of Genes and Genomes pathway analysis further showed that the differential metabolites were primarily enriched in purine metabolism, nucleotide metabolism, and related pathways. CONCLUSION: High-intensity dragon boat racing induces acute metabolic reprogramming characterized by enhanced ATP turnover, substantial involvement of the phosphocreatine energy system, and alterations in neurotransmitter-related metabolism.",
+      "doi": "10.1123/ijspp.2026-0203",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103400/",
+      "relevance": 11,
+      "matched": [
+        "metabolic",
+        "athlete",
+        "exercise",
+        "metabolism",
+        "performance"
+      ]
+    },
+    {
+      "pmid": "43103398",
+      "title": "Letter to the Editor Regarding Gonzalez et al. (2026) on Evidence for the Lumen Portable Metabolic Device.",
+      "journal": "International journal of sport nutrition and exercise metabolism",
+      "journal_issn": "1526-484X",
+      "discipline": "nutrition",
+      "date": "2026-Nov-26",
+      "authors": "Shlomo Yeshurun, Justin Roberts, Kent A Lorenz et al.",
+      "abstract": "",
+      "doi": "10.1123/ijsnem.2026-0200",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103398/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43103397",
+      "title": "Presleep Nutrition and Objective Sleep Outcomes in Athletic, Trained, and Physically Active Adults: A Systematic Review and Meta-analysis of Randomized Controlled Trials.",
+      "journal": "International journal of sport nutrition and exercise metabolism",
+      "journal_issn": "1526-484X",
+      "discipline": "nutrition",
+      "date": "2026-Nov-26",
+      "authors": "Yushuo Liu, Chengjin Li, Fan Yang",
+      "abstract": "Sleep is central to recovery, but evidence that evening or presleep nutritional strategies improve objectively measured sleep remains heterogeneous. We systematically reviewed randomized controlled trials among athletic, trained, and physically active adults reporting objective total sleep time (TST) or sleep onset latency (SOL). PubMed, Embase, ProQuest, APA PsycINFO, Web of Science, Scopus, CENTRAL, CINAHL, and Google Scholar were searched from inception to February 2026, and the search was updated on August 30, 2026. Risk of bias was assessed with RoB 2, using the crossover-specific framework where applicable, and restricted maximum likelihood random-effects meta-analyses were performed. Fifteen independent study units contributed to TST and 11 to SOL. No statistically significant pooled increase in TST was detected (mean difference = 5.58 min, 95% CI [-2.73, 13.89], I2 = 52.39%), and no statistically significant pooled reduction in SOL was detected (mean difference = -1.49 min, 95% CI [-3.33, 0.35], I2 = 21.7%). Pooled mean estimates were relatively stable across lower, primary, and higher assumed within-participant correlations, whereas heterogeneity estimates were more sensitive to this assumption. Intervention-specific evidence was limited by small study numbers and clinical heterogeneity. The available randomized evidence therefore does not demonstrate a consistent improvement in objective TST or SOL; nonsignificant findings should not be interpreted as equivalence or as showing that adverse effects are absent.",
+      "doi": "10.1123/ijsnem.2026-0111",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103397/",
+      "relevance": 3,
+      "matched": [
+        "nutrition"
+      ]
+    },
+    {
+      "pmid": "43103394",
+      "title": "Effects of an Integrated Half-Time Re-Warm-up Protocol (IRW-Soccer) on Neuromuscular Performance in Young-Adult Women's Soccer Players: An Exploratory Study.",
+      "journal": "International journal of sports physiology and performance",
+      "journal_issn": "1555-0265",
+      "discipline": "physiology",
+      "date": "2026-Nov-26",
+      "authors": "Marco Abreu, Fábio Y Nakamura, Thiago Carvalho et al.",
+      "abstract": "OBJECTIVES: To investigate the effects of a 3-minute half-time Integrated Re-Warm-up Soccer (IRW-Soccer) protocol on physical performance (sprinting and jumping) and self-reported readiness of young-adult women Soccer players. METHODS: Twenty-two players (n = 22) were divided into control (G1; n = 11; passive rest) and experimental (G2; n = 11; IRW-Soccer: 1'30'' FIFA 11+ and 1'30'' small-sided game) groups. Performance was assessed the 20-m sprint and countermovement jump post-warm-up and post-re-warm-up. A 2-way analysis of variance (group × time) was conducted for physical performance, with effect sizes reported as partial eta squared (ηp2). RESULTS: No significant time × group interaction was found for 20-m sprint (F = 1.428, P = .247, ηp2=.070) or countermovement jump (F = 0.614, P = .442, ηp2=.030). A significant large effect of time was detected for the sprint (F = 95.34, P < .001, ηp2=.834), with both groups improving sprint times post-warm-up and post-re-warm-up (G1: -0.339 s vs G2: -0.434 s). No main effect of time was detected for countermovement jump (F = 0.881, P = .359, ηp2=.042). CONCLUSION: The 3-minute IRW-Soccer protocol did not significantly affect physical performance in young-adult women players. Despite this, the protocol was feasible within 3 minutes and can be applied according to individual preferences.",
+      "doi": "10.1123/ijspp.2026-0173",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103394/",
+      "relevance": 9,
+      "matched": [
+        "performance",
+        "neuromuscular",
+        "sprint"
+      ]
+    },
+    {
+      "pmid": "43103333",
+      "title": "Biomechanical impact of flexible flatfoot on lower limb function during countermovement jumping in children.",
+      "journal": "Gait & posture",
+      "journal_issn": "0966-6362",
+      "discipline": "anatomy",
+      "date": "2026-Nov-26",
+      "authors": "Xiaoying Lu, Yang Li, Yiying Li et al.",
+      "abstract": "BACKGROUND: Flexible flatfoot (FFF) is a common developmental condition in children, its impact on dynamic motor tasks like jumping remains unclear. Understanding the effect of FFF on lower limb biomechanics during high-impact activities is essential for early diagnosis and intervention to prevent long-term functional impairments. RESEARCH QUESTION: What are the biomechanical characteristics of jumping in children with FFF compared with those with typically developing feet (TDF), and how are these characteristics related to flatfoot severity? METHODS: Seventy-five children aged 6-12 years (41 FFF, 34 TDF) performed countermovement jumps while kinematic and kinetic data were recorded using a three-dimensional motion analysis system and force platforms. Group comparisons between FFF and TDF were performed, and Spearman correlation analysis was used to examine the relationships between flatfoot severity, jumping performance and dynamic parameters. RESULTS: Children with FFF demonstrated significantly lower jump height than those with TDF (p < 0.05). During propulsion, FFF exhibited reduced ankle plantarflexion angular velocity and peak ankle power, together with limited forefoot, rearfoot and hallux motion (all p < 0.05). During jumping, the relative degree of foot kinematic changes exceeds that of the proximal joints. Correlation analysis showed that jumping performance was not associated with the severity of arch collapse but was more closely related to ankle mobility. CONCLUSIONS: Children with FFF demonstrate reduced jumping performance and altered foot biomechanics during jumping. Jump ability appears to be more closely related to functional factors than to the structural severity of arch collapse.",
+      "doi": "10.1016/j.gaitpost.2026.110714",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103333/",
+      "relevance": 12,
+      "matched": [
+        "biomechanic",
+        "foot",
+        "joint",
+        "hip",
+        "kinematic",
+        "kinetic"
       ]
     },
     {
@@ -4641,265 +4909,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43074750/",
       "relevance": 0,
       "matched": []
-    },
-    {
-      "pmid": "43073329",
-      "title": "Postprandial response prediction after high-carbohydrate and high-fat standardised meals using global, local, and phenotypic scores.",
-      "journal": "European journal of clinical nutrition",
-      "journal_issn": "0954-3007",
-      "discipline": "nutrition",
-      "date": "2026-Nov-24",
-      "authors": "F M Del Razo-Olvera, A T Arias-Marroquín, A Huerta-Chagoya et al.",
-      "abstract": "BACKGROUND/OBJECTIVES: Metabolic risk is assessed almost entirely from fasting samples, although adults spend most waking hours postprandially. We tested whether fasting-derived polygenic and phenotypic scores predict the postprandial excursion itself. SUBJECTS/METHODS: In a hypothesis-generating physiological study, 96 Mexican adults underwent standardised high-carbohydrate and high-fat meal challenges in random order. We tested a multi-ancestry-derived global polygenic score (gPRS), a four-variant Mexico-specific score (mxPRS) and phenotypic scores against the fasting concentration, the postprandial trajectory and the incremental area under the curve (iAUC). RESULTS: The phenotypic score predicted glucose and insulin trajectories (β = 8.1 mg/dL and 17.5 µU/mL per SD, both p < 0.001) but not glucose iAUC (p = 0.358). The mxPRS predicted triglycerides in both domains (fasting p = 0.027; iAUC β = 2808 mg/dL·min per SD, p = 0.026) and neither glucose nor insulin iAUC. The gPRS predicted no fasting concentration and no iAUC except insulin after carbohydrate, which was unstable. Most variance was unexplained. CONCLUSIONS: These exploratory findings are hypothesis-generating. Ancestry-relevant variants merit further study as predictors of postprandial lipaemia in admixed populations, and accessible phenotypic measurements carry more information about postprandial glucose and insulin than a multi-ancestry genome-wide score.",
-      "doi": "10.1038/s41430-026-01851-x",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43073329/",
-      "relevance": 9,
-      "matched": [
-        "carbohydrate",
-        "fat",
-        "meal"
-      ]
-    },
-    {
-      "pmid": "43078077",
-      "title": "Unilateral Versus Bilateral Squat Velocity-Based Training in Recreationally Trained Men: Effects of a 6-Week Intervention on Strength, Jump, and Sprint Performance.",
-      "journal": "International journal of sports physiology and performance",
-      "journal_issn": "1555-0265",
-      "discipline": "physiology",
-      "date": "2026-Nov-23",
-      "authors": "Juan Rabal-Pelay, Pablo J Bascuas, Cristina Comeras-Chueca et al.",
-      "abstract": "PURPOSE: The main aim was to analyze the effect of bilateral and unilateral squat velocity-based training on strength, jump, sprint, and change-of-direction (COD) performance. METHODS: Twenty recreationally trained men (age: 23.1 ± 5.5 y) were randomly assigned to bilateral (n = 9) or unilateral (n = 11) squat training groups and followed a 6-week velocity-based training intervention using the bilateral or the unilateral squat exercise, respectively. Pre- and posttraining measurements included: modified 505 COD test with each leg; linear 20-m sprint; countermovement jump and broad jump, evaluated under both bilateral and unilateral conditions; and incremental loading tests in the bilateral and unilateral squat exercises. RESULTS: Significant group × time interactions favoring unilateral squat training group were observed for right-leg unilateral broad jump and COD (P ≤ .05). Significant main effects of time were observed for bilateral and unilateral countermovement jump performance and squat velocity variables (P < .05), with no significant group × time interactions. No significant changes were observed in sprint performance. CONCLUSIONS: Both bilateral and unilateral squat velocity-based training effectively improved vertical jump performance and movement velocity in squat exercises. However, unilateral training produced greater improvements in unilateral performance tasks, particularly in the broad jump and COD with the right leg. These findings suggest that while both approaches enhance general neuromuscular performance, unilateral squat training may provide additional benefits for unilateral explosive actions without producing superior adaptations in sprint performance.",
-      "doi": "10.1123/ijspp.2026-0223",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43078077/",
-      "relevance": 22,
-      "matched": [
-        "training",
-        "strength",
-        "sprint",
-        "performance",
-        "exercise",
-        "adaptation"
-      ]
-    },
-    {
-      "pmid": "43078074",
-      "title": "The Impact of Race-to-Race Fatigue on Performance in a 24-Hour Competitive Swimming Schedule.",
-      "journal": "International journal of sports physiology and performance",
-      "journal_issn": "1555-0265",
-      "discipline": "physiology",
-      "date": "2026-Nov-23",
-      "authors": "José María González-Ravé, Alejandro Lopez-Hernandez, José Francisco Alonso-Ramos et al.",
-      "abstract": "PURPOSE: To examine the sequence of physiological, perceptual, and neuromuscular responses to successive competitive events performed within 24 hours in U16 and U18 national-level swimmers and to determine whether cumulative fatigue impairs performance-related markers. METHODS: Nineteen highly trained junior swimmers (11 males and 8 females; age 16 [1] y) competed in a \"direct-final\" format (no heats), completing at least 3 separate maximum-effort finals (50-400 m) during the first 24 hours of the Spanish National Championships. Swimmers were categorized by age: U16 and U18. Countermovement jump, blood lactate, heart rate, and rating of perceived exertion (RPE) were measured 15 minutes before and immediately after each of the 3 events. General linear models and linear mixed-effects models were employed to evaluate the changes over time, group differences (U16 vs U18), sex, and interactions effects. Effect sizes were reported as η2 or partial η2. RESULTS: Blood lactate concentration increased significantly (P < .001) from prerace to postrace at each event, reaching a peak of 15.4 (4.7) mmol·L-1 in sprinters. U16 swimmers showed a higher cardiovascular response compared with U18 as the competition progressed (P = .002). The swim team achieved a historic sixth-place overall regional finish, with 37% of the athletes improving their personal bests. No sequential reductions were observed for countermovement jump, F(2,16) = 0.54, P = .593, which remained stable at ∼33 to 34 cm postrace for 50 to 100 m and ∼30 to 31 cm for 200- to 400-m finals, indicating preserved neuromuscular performance. CONCLUSIONS: Although successive races induce substantial metabolic and cardiovascular stress, lower-limb explosive performance remains stable. Youth swimmers appear capable of tolerating congested multievent competition without substantial impairment in lower body neuromuscular power.",
-      "doi": "10.1123/ijspp.2026-0166",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43078074/",
-      "relevance": 16,
-      "matched": [
-        "fatigue",
-        "performance",
-        "metabolic",
-        "sprint",
-        "power",
-        "lactate"
-      ]
-    },
-    {
-      "pmid": "43076069",
-      "title": "Correction to: Reporting Completeness of Systematic Reviews of Nutrition or Diet-Related Randomised Controlled Trials: A Meta-Research on Adherence to PRISMA Items.",
-      "journal": "Nutrition reviews",
-      "journal_issn": "0029-6643",
-      "discipline": "nutrition",
-      "date": "2026-Nov-23",
-      "authors": "",
-      "abstract": "",
-      "doi": "10.1093/nutrit/nuag177",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43076069/",
-      "relevance": 4,
-      "matched": [
-        "nutrition",
-        "diet"
-      ]
-    },
-    {
-      "pmid": "43074396",
-      "title": "Morphology of the endocranial cavities of Stratiotosuchus maxhechti (Notosuchia, Mesoeucrocodylia) from the Late Cretaceous of Brazil.",
-      "journal": "Journal of anatomy",
-      "journal_issn": "0021-8782",
-      "discipline": "anatomy",
-      "date": "2026-Nov-23",
-      "authors": "Philippe George Azambuja, Paulo Victor Luiz Gomes da Costa Pereira, Athirson de Souza Albuquerque et al.",
-      "abstract": "Notosuchia is a group of mostly terrestrial crocodylomorphs found predominantly in the Mesozoic of Gondwana. Currently, approximately 30 specimens have been reported from the Bauru Group (Paraná Basin) in southeastern Brazil. Baurusuchidae, a notosuchian group comprising only terrestrial species, is typically recovered from the Late Cretaceous of the Bauru Group and includes Stratiotosuchus maxhechti, the focus of this study. Here, we focus on the holotype, recovered from an outcrop of the Adamantina Formation (Paraná Basin) in São Paulo State. The specimen was subjected to computed tomography (CT) to study its encephalic endocast, paratympanic sinus system, nasal cavities, and associated structures. One of these associated structures, the paranasal sinus system, is similar to those described in the literature for other notosuchians, such as Campinasuchus and Barreirosuchus, with pneumatic structures within the maxilla and jugal, as well as a lacrimal sinus. The olfactory region was present, with a morphology different from that of extant taxa (e.g., dorsoventral flattening of the structure) and more similar to the patterns described for other oreinirostral skulls. Despite the poor preservation of the encephalic endocast, it was possible to identify morphological patterns consistent with those reported in other baurusuchids, namely a sigmoid-shaped encephalon oriented almost horizontally, distinct from that of the extant crocodyliform described herein. The paratympanic sinuses were much more complex than in extant taxa. This structure shows high plasticity within the crocodyliform lineage, probably representing a basal characteristic associated with terrestrial habits that was lost in several lineages, especially in aquatic and semiaquatic forms. The paratympanic sinuses and the development of the olfactory region are possible indicators of the importance of sensory organs in supporting the hypercarnivorous paleoecological role historically interpreted for this taxon in the Late Cretaceous of the Bauru Group.",
-      "doi": "10.1111/joa.70274",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43074396/",
-      "relevance": 3,
-      "matched": [
-        "morphology"
-      ]
-    },
-    {
-      "pmid": "43073858",
-      "title": "Risk factors and efficacy comparison of different treatment methods for cervical spondylotic myelopathy complicated with traumatic central cord syndrome.",
-      "journal": "BMC musculoskeletal disorders",
-      "journal_issn": "1471-2474",
-      "discipline": "fascia",
-      "date": "2026-Nov-23",
-      "authors": "Shaosong Sun, Xingchen Zhang, Youlai Yu et al.",
-      "abstract": "OBJECTIVE: We aimed to analyze the independent risk factors for cervical spondylotic myelopathy (CSM) patients with traumatic central cord syndrome (TCCS). In addition, the short-term and medium-term efficacy of conservative treatment and surgical treatment on patients' neurological function and imaging were compared. METHODS: Total of 182 patients with CSM admitted in our hospital during January 2016 to December 2021 were chosen as the study subjects. They were divided into a complicated group (with TCCS) and a non-complicated group (without TCCS). Influencing factors were analyzed using univariate and multivariate logistic regression analyses. A nomogram prediction model was constructed based on these factors. Patients with TCCS were divided into a conservative group (n = 30) and a surgical group (n = 38) according to the actual treatment received. Changes in the American Spinal Injury Association (ASIA) score, Spinal Cord Independence Measure III (SCIM-III) score, modified Japanese Orthopaedic Association (mJOA) score, and imaging parameters were compared between the two groups before treatment and at 3 and 6 months after treatment. Subgroup analyses were also performed according to ASIA grade, surgical timing, and surgical approach. Complications and the minimal clinically important difference (MCID) were assessed. RESULTS: Age, positive pathological signs, hand intrinsic muscle score, intramedullary high signal (IMHS) length, degree of spinal cord compression, and degree of spinal canal stenosis were all associated with CSM complicated by TCCS (P < 0.05). Multivariate Logistic regression analysis showed that advanced age (OR = 2.264), high IMHS length (OR = 2.532), high degree of spinal cord compression (OR = 3.438), and high degree of spinal canal stenosis (OR = 3.900) were independent risk factors for CSM complicated by TCCS. And high hand intrinsic muscle score (OR = 0.430) was an independent protective factor (all P < 0.05). A nomogram prediction model was constructed based on the above five factors. At 3 months after treatment, the improvements in ASIA sensory and motor scores, SCIM-III score, mJOA score, intervertebral space height, and cervical lordosis angle in the surgical group were significantly greater than those in the conservative group (all P < 0.05), and the differences reached the MCID threshold. At 6 months after treatment, no significant differences were observed in any indicators between the two groups (all P > 0.05). Subgroup analysis by ASIA grade showed that in the B/C grade subgroup, the improvement in ASIA motor score at 3 months was greater in the surgical group than in the conservative group (P = 0.038). No significant differences in neurological improvement were found between the surgical timing subgroups or between the surgical approach subgroups. There was no significant difference in the incidence of complications between the two groups (P > 0.05), and no severe complications were observed in either group. CONCLUSION: Advanced age, low hand intrinsic muscle score, high IMHS length, high degree of spinal cord compression, and high degree of spinal canal stenosis are independent risk factors for CSM complicated by TCCS. The nomogram provides a visual tool for clinical risk screening. Surgical treatment can significantly promote early (3-month) recovery of neurological function and imaging structure compared with conservative treatment, offering a distinct advantage in accelerating rehabilitation. However, the efficacy of the two treatment modalities converges at 6 months.",
-      "doi": "10.1186/s12891-026-10229-w",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43073858/",
-      "relevance": 2,
-      "matched": [
-        "rehabilitation",
-        "injury"
-      ]
-    },
-    {
-      "pmid": "43073852",
-      "title": "Correction: A combined classification system for preaxial foot polydactyly and its derived surgical strategies.",
-      "journal": "BMC musculoskeletal disorders",
-      "journal_issn": "1471-2474",
-      "discipline": "fascia",
-      "date": "2026-Nov-23",
-      "authors": "Yu Chen, Chunhua Yin, Wei Liu et al.",
-      "abstract": "",
-      "doi": "10.1186/s12891-026-10749-5",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43073852/",
-      "relevance": 0,
-      "matched": []
-    },
-    {
-      "pmid": "43071941",
-      "title": "Effects of succinate supplements on metabolic health and muscle mass after mechanical overloading and denervation of skeletal muscles in mice fed high-fat or ketogenic diet.",
-      "journal": "Applied physiology, nutrition, and metabolism = Physiologie appliquee, nutrition et metabolisme",
-      "journal_issn": "1715-5312",
-      "discipline": "physiology",
-      "date": "2026-Nov-23",
-      "authors": "Mantas Dirmontas, Petras Minderis, Aivaras Ratkevicius",
-      "abstract": "Succinate might mediate muscle exercise-induced adaptations in body tissues and organs. We studied metabolic health and body composition in 6-month-old C57BL/6J mouse males after 12 weeks of feeding regular diet (RD, kcal distribution: 13% fat, 57% carbohydrate, 30% protein), high-fat diet (HFD, kcal distribution: 60% fat, 20% carbohydrates, 20% protein) or ketogenic diet (KD, kcal distribution: 80% fat, < 1% carbohydrates, 20% protein) with or without 2% succinate supplements (SUS) in drinking water (n = 10 in each group). In additional set of experiments, functional overloading (FO) of the plantaris muscle (PL) was induced in a group of mice by denervation of the gastrocnemius and soleus muscles at week 6 for all six dietary intervention groups (n = 8-10 in each group). HFD induced the greatest (p < 0.001) increase in body and fat mass. SUS blunted (p < 0.01) initial surge in energy intake when mice were switched to HFD, but did not influence metabolic health measures at the end of study.Mechanical overloading induced ~25% increase in PL mass which was not affected by diet or SUS. In conclusion, SUS does not have a long-term effect on metabolic health or skeletal muscle hypertrophy after overloading.",
-      "doi": "10.1139/apnm-2026-0282",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43071941/",
-      "relevance": 7,
-      "matched": [
-        "metabolic",
-        "exercise",
-        "hypertrophy",
-        "adaptation"
-      ]
-    },
-    {
-      "pmid": "43071939",
-      "title": "Protection by ascorbate and catechin at high physiological concentrations against myocardial ischemia-reperfusion injury in an isolated rat heart model.",
-      "journal": "Applied physiology, nutrition, and metabolism = Physiologie appliquee, nutrition et metabolisme",
-      "journal_issn": "1715-5312",
-      "discipline": "physiology",
-      "date": "2026-Nov-23",
-      "authors": "Ahmed Abou Hadeed, Kosar Omidian, Hossein Rafiei et al.",
-      "abstract": "Myocardial ischemia-reperfusion (I/R) injury is an important health concern in myocardial infarction and situations such as angioplasty and cardiac surgeries. Ascorbate (vitamin C) and flavonoids such as catechin are known for their antioxidant activity and are of interest as supplements or added to perfused blood during surgeries to limit I/R injury. While intravenous ascorbate during surgeries has been studied in clinical trials, it has usually been at high pharmacological concentrations (with potential unwanted prooxidant activity). The objectives of this study were to 1) determine the extent to which ascorbate or catechin alone, added to the perfusate at levels which could be in blood after dietary supplementation, can protect myocardial tissue in the reperfusion phase of I/R injury, and 2) evaluate the possible cooperative or synergistic protective effect of ascorbate and catechin when given together. Isolated rat hearts (n=48) were perfused in the retrograde mode with modified Krebs-Henseleit buffer, and following the induction of 30 min global ischemia, ascorbate (150 μM) and/or catechin (5 μM) were added directly into the perfusate during 90 min reperfusion. The experiments showed that 150 μM ascorbate protected the heart against lipid peroxidation and cell apoptosis by 100%, while 5 μM catechin protected by 67% and 90% respectively. Due to the strong protection by ascorbate alone, no cooperative protective effect could be observed when ascorbate and catechin were used together. In conclusion, this preclinical study showed strong protection against myocardial ischemia-reperfusion injury by ascorbate in the perfusate at a much lower concentration than most clinical trials, and protection by catechin at a physiological dose.",
-      "doi": "10.1139/apnm-2026-0027",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43071939/",
-      "relevance": 3,
-      "matched": [
-        "injury"
-      ]
-    },
-    {
-      "pmid": "43071602",
-      "title": "Automated action potential parameter analysis for reproducible electrophysiological measurements in neurons.",
-      "journal": "The Journal of physiology",
-      "journal_issn": "0022-3751",
-      "discipline": "physiology",
-      "date": "2026-Nov-23",
-      "authors": "Dmytro V Vasylyev, Stephen G Waxman",
-      "abstract": "Quantitative analysis of action potential (AP) waveforms is central to studies of neuronal excitability, ion channel function, disease mechanisms and pharmacological modulation. However, AP analysis is still often performed using partially manual workflows or proprietary software environments that can constrain the amount of information extracted from APs and limit reproducibility, transparency and throughput. Here, we present a freely available, open-source software tool for extracting AP parameters, developed for use with the OriginLab software package Origin/OriginPro. APpar detects APs from membrane voltage recordings using a user-defined derivative criterion and calculates a comprehensive set of excitability parameters, including resting membrane potential, voltage threshold, overshoot, afterhyperpolarization (AHP), AP amplitude, rise and decay time, AP duration, AP half-width, AP width at 0 mV, AP area above voltage threshold, dV/dtmax, dV/dtmin and interspike interval for the respective AP. Because AP threshold is a particularly sensitive and method-dependent measurement, APpar includes a TRUE-threshold validation algorithm. After the initial forward dV/dt threshold crossing is identified, the software finds AP overshoot, searches backward to the closest preceding local dV/dt maximum, then searches backward to the user-defined dV/dt crossing and recalculates AP parameters from this validated threshold point. We validated APpar using APs from dorsal root ganglion neuron current-clamp recordings, including copied identical APs, current-evoked repetitive firing and long-duration spontaneous firing. The software produced stable measurements from identical copied APs and extracted dynamic changes in AP parameters across repetitive and spontaneous firing sequences. APpar provides a transparent, customizable and Origin-compatible framework for reproducible AP analysis in neuronal electrophysiology. KEY POINTS: Action potential (AP) waveforms contain important information about neuronal excitability and function of the underlying ion channels, but their analysis is often performed using partially manual, labour-intensive workflows, constraining the amount of information extracted from each AP, which can limit reproducibility and throughput. Measurements such as AP threshold, amplitude and duration depend strongly on how threshold is defined, creating variability between studies and laboratories. We developed APpar, a freely available open-source software tool that automatically detects APs and extracts a comprehensive set of waveform and excitability parameters within the widely used Origin/OriginPro environment. APpar incorporates a novel TRUE-threshold (Temporally Reversed Unsupervised Extraction of the Threshold) validation algorithm that improves the consistency of derivative-based threshold detection while preserving user control over physiologically meaningful analysis settings. Validation using dorsal root ganglion (DRG) neuron recordings showed that APpar provides stable measurements and enables efficient analysis of single AP, repetitive and spontaneous firing, supporting reproducible studies of neuronal excitability and ion channel function.",
-      "doi": "10.1113/JP291963",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43071602/",
-      "relevance": 2,
-      "matched": [
-        "training"
-      ]
-    },
-    {
-      "pmid": "43071598",
-      "title": "DEL-1 deficiency exacerbates inflammation-driven cardiac dysfunction during angiotensin II-induced hypertension.",
-      "journal": "The Journal of physiology",
-      "journal_issn": "0022-3751",
-      "discipline": "physiology",
-      "date": "2026-Nov-23",
-      "authors": "Alina Maslakova, Maria Knyrim, Michael Marterstock et al.",
-      "abstract": "Hypertension is associated with inflammatory activation in the heart that contributes to cardiac remodelling and functional impairment, yet the mechanisms that regulate these cardiac inflammatory responses remain incompletely understood. Developmental endothelial locus-1 (DEL-1) is a secreted immunomodulatory glycoprotein that regulates leukocyte recruitment and inflammation resolution; however, its constitutive role in cardiac inflammation and remodelling during hypertension has not been defined. Here, we investigated the function of DEL-1 during angiotensin II (ANGII)-induced hypertension using Del1-deficient mice. Echocardiographic analysis revealed a distinct temporal pattern of cardiac remodelling during ANGII infusion. Del1KO mice developed early systolic dysfunction accompanied by diastolic alterations three days after ANGII infusion, whereas wild-type (WT) littermates maintained preserved systolic performance at this stage. Importantly, these functional differences occurred in the absence of differences in arterial pressure, suggesting a blood pressure independent mechanism. Flow cytometric analysis demonstrated markedly enhanced recruitment of neutrophils and inflammatory Ly6Chi monocytes into Del1KO hearts during the early phase of hypertension, indicating amplified inflammatory activation. This was accompanied by activation of the bone marrow haematopoietic compartment, characterized by an early expansion of long-term haematopoietic stem cells, followed by a transient increase in haematopoietic progenitor populations during the intermediate phase of hypertension. During later stages of hypertension, systolic function partially recovered in Del1KO mice but was accompanied by exaggerated hypertrophic remodelling and increased cardiac fibrosis. Together, these findings identify DEL-1 as an endogenous regulator that restrains early cardiac inflammation at the onset of hypertension and supports balanced cardiac adaptation during prolonged hypertensive stress. KEY POINTS: Hypertension is associated with cardiac inflammation and remodelling, but endogenous mechanisms that restrain early inflammatory cardiac injury remain incompletely defined. Developmental endothelial locus-1 (DEL-1) deficiency caused early systolic dysfunction and diastolic alterations during angiotensin II-induced hypertension, despite no early difference in arterial blood pressure. Loss of DEL-1 amplified early recruitment of neutrophils and Ly6Chi inflammatory monocytes to the heart and was associated with activation of the bone marrow haematopoietic compartment. At later stages, systolic function partially recovered in Del1KO mice, but this was accompanied by exaggerated fibrotic remodelling and increased profibrotic gene expression. These findings identify endogenous DEL-1 as a protective regulator that limits early inflammatory cardiac injury and supports balanced cardiac adaptation during hypertensive stress.",
-      "doi": "10.1113/JP291432",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43071598/",
-      "relevance": 4,
-      "matched": [
-        "adaptation",
-        "performance",
-        "injury"
-      ]
-    },
-    {
-      "pmid": "43071507",
-      "title": "Correction to 'Amyloid beta plaque pathology induces chemosensory deficits and increases apnoeas in the 5XFAD mouse model of Alzheimer's disease'.",
-      "journal": "The Journal of physiology",
-      "journal_issn": "0022-3751",
-      "discipline": "physiology",
-      "date": "2026-Nov-23",
-      "authors": "",
-      "abstract": "",
-      "doi": "10.1113/JP292989",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43071507/",
-      "relevance": 0,
-      "matched": []
-    },
-    {
-      "pmid": "43071164",
-      "title": "Classification of hyperplastic anterior choroidal arteries: arterial distribution and proposed sites of persistent anastomosis.",
-      "journal": "Surgical and radiologic anatomy : SRA",
-      "journal_issn": "0930-1038",
-      "discipline": "anatomy",
-      "date": "2026-Nov-23",
-      "authors": "Shunji Mugikura, Naoko Mori",
-      "abstract": "",
-      "doi": "10.1007/s00276-026-04056-w",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43071164/",
-      "relevance": 0,
-      "matched": []
-    },
-    {
-      "pmid": "43070841",
-      "title": "The Development of the Strength and Conditioning Coach Evaluation Tool.",
-      "journal": "Journal of strength and conditioning research",
-      "journal_issn": "1064-8011",
-      "discipline": "physiology",
-      "date": "2026-Nov-23",
-      "authors": "David LaPlaca, Paul Schempp, Jeremy Elliott et al.",
-      "abstract": "LaPlaca, D, Schempp, P, Elliott, J, Weldon, A, and Bishop, C. The development of the strength and conditioning coach evaluation tool. J Strength Cond Res XX(X): 000-000, 2026-The aim of this study was to develop a tool to assess the level of coaching skills of strength and conditioning (S&C) coaches. The study involved 213 S&C coaches working on the elite level with an average of 13.8 years of experience, employed across Major League Baseball, Major League Soccer, National Basketball Association, National Football League, National Hockey League, Armed Forces, Australian Football League, English Premier League, and NCAA Division 1 FBS \"Power Five\" Conferences. Subjects completed an evaluation form composed of qualitative and quantitative questions. Hereafter, 22 subjects further completed a test-retest within 2 weeks, the intraclass correlation coefficient was 0.771 (95% confidence interval: 0729-0.807), demonstrating statistical reliability. This study has produced a preliminary evaluation tool that is reliable for evaluating S&C coaching expertise. It can be used by S&C coaches, their supervisors, and non-S&C managers to guide professional development and assesses the current skills, knowledge, and experiences of a S&C coach.",
-      "doi": "10.1519/JSC.0000000000005723",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43070841/",
-      "relevance": 4,
-      "matched": [
-        "strength",
-        "power"
-      ]
-    },
-    {
-      "pmid": "43070796",
-      "title": "Citrulline Malate Ingestion Enhances Muscular Performance During a Selected Hypertrophy Hack Squat Training Protocol.",
-      "journal": "Journal of strength and conditioning research",
-      "journal_issn": "1064-8011",
-      "discipline": "physiology",
-      "date": "2026-Nov-23",
-      "authors": "Benjamin Wax, Sandor Dorgo, Samuel Montalvo et al.",
-      "abstract": "Wax, B, Dorgo, S, Montalvo, S, Lyons, B, and Mayo, JJ. Citrulline malate ingestion enhances muscular performance during a selected hypertrophy hack squat training protocol. J Strength Cond Res XX(X): 000-000, 2026-This study examined potential ergogenic effects of an oral citrulline malate supplement (CM) during lower-body resistance training. Fifteen resistance-trained men completed a randomized, counterbalanced, double-blind crossover design. Subjects ingested 8.0 g CM or placebo 60 minutes before 8 sets of hack squats at 67% one-repetition maximum to failure with 90-second recovery intervals, repeating the protocol with the alternate treatment 1 week later. Blood lactate before and after exercise, rating of perceived exertion after sets 4 and 8, muscle soreness at 24 and 48 hours, and heart rate and blood pressure at rest and 5 and 10 minutes after exercise were assessed. Hack squat repetition numbers were higher overall in the CM condition (condition effect p = 0.0213), and CM increased total repetitions by 10.7 (95% confidence interval 1.4 to 20.0; p = 0.0265; Hedges' g = 0.61) and total workload by 1,064.7 units (95% confidence interval 84.1 to 2045.4; p = 0.0354; Hedges' g = 0.57). Blood lactate increased after exercise but did not differ by condition. Rating of perceived exertion showed no significant condition effect or Holm-adjusted set-specific difference. Citrulline malate was associated with significantly lower muscle soreness overall and at both 24 and 48 hours after exercise. Heart rate and systolic blood pressure showed condition × time interactions, with Holm-adjusted CM vs. placebo differences at 5 minutes after exercise, whereas diastolic blood pressure showed no significant condition effect or Holm-adjusted time-point difference. Acute CM supplementation may improve lower-body resistance training work capacity and reduce perceived soreness without altering lactate accumulation or perceived exertion.",
-      "doi": "10.1519/JSC.0000000000005744",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43070796/",
-      "relevance": 22,
-      "matched": [
-        "training",
-        "hypertrophy",
-        "performance",
-        "exercise",
-        "strength",
-        "recovery"
-      ]
     }
   ]
 }
