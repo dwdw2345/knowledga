@@ -13,7 +13,7 @@
       "latest_articles": 230,
       "raw_articles": 300,
       "fascia_lines": 6,
-      "agent_drafts": 34
+      "agent_drafts": 40
     }
   },
   "disciplines": [
@@ -6744,8 +6744,93 @@
     ]
   },
   "agent_drafts": {
-    "updated": "2026-11-23 07:31",
+    "updated": "2026-11-30 07:33",
     "items": [
+      {
+        "pmid": "43077359",
+        "title": "Combined resistance and aerobic exercise in chronic kidney disease: An exploratory study of physical activity as a moderator of adaptations.",
+        "discipline": "physiology",
+        "principle": "在3-4期慢性肾病的老年男性退伍军人中，6周飞轮抗阻联合有氧训练可增加股外侧肌厚度并提高步速，但基线自报体力活动水平不调节这些训练适应。",
+        "mechanism": "联合抗阻与有氧刺激可能通过机械负荷与代谢应激促进骨骼肌肥大（股外侧肌厚度增加）并改善步行功能；基线习惯性体力活动未改变训练反应，提示短期结构化训练的适应不完全依赖既往活动水平。",
+        "evidence_level": "B",
+        "evidence_note": "随机对照探索性研究，24名3-4期CKD老年男性退伍军人（FRE+AE n=12，EDU n=12），6周干预；样本小、仅男性、短期，部分结局（股直肌厚度、180°/s等速功率）未达统计学显著。",
+        "application": "可能倾向将短期飞轮抗阻+有氧联合训练用于改善CKD患者股外侧肌厚度与步速；基线体力活动水平可能不作为筛选或分层训练反应的依据。",
+        "counterexample": "若训练周期更长、样本更大或纳入女性/非退伍军人群体，基线体力活动对适应的影响可能不同；对最大等长扭矩、60°/s功率、坐立试验与起立行走计时未见明确效果。",
+        "confidence": 0.7,
+        "status": "draft",
+        "generated_at": "2026-11-30 07:33"
+      },
+      {
+        "pmid": "43077358",
+        "title": "Endurance Exercise Training Before Myocardial Infarction Reduces Decline of Myocardial Function in Old Mice.",
+        "discipline": "physiology",
+        "principle": "在20月龄老年小鼠中，心肌梗死前6周耐力跑台训练可减小并增厚梗死瘢痕、改善收缩功能（射血分数与每搏量）并保留梗死区与远程区心肌形变。",
+        "mechanism": "梗死前耐力训练可能增强心肌代偿能力，表现为梗死区FDG摄取增加、远程心肌增厚及径向形变增强，从而减轻梗死后左室重构与瘢痕变薄。",
+        "evidence_level": "B",
+        "evidence_note": "动物机制研究，老年（20月龄）C57BL/6小鼠随机分为运动组（n=11）与久坐组（n=12），6周跑台训练后永久结扎左前降支；样本为小鼠，不能直接外推至人类。",
+        "application": "可能倾向在老年个体心梗前保持耐力训练以增强心肌对缺血损伤的代偿储备；此为动物证据，人类应用需谨慎。",
+        "counterexample": "若梗死前无训练、训练周期过短或物种/年龄不同，保护效应可能不成立；左室扩张程度在两组相似，提示该训练未改变所有重构指标。",
+        "confidence": 0.65,
+        "status": "draft",
+        "generated_at": "2026-11-30 07:33"
+      },
+      {
+        "pmid": "42926218",
+        "title": "Creatine supplementation effects on cognition, sleep, and menopause symptoms in response to six weeks of high-intensity resistance training in perimenopausal females.",
+        "discipline": "nutrition",
+        "principle": "围绝经期女性在6周高强度抗阻训练期间补充一水肌酸，与安慰剂相比可提高Stroop测试时前额叶氧合、改善睡眠一致性并减少自报温度敏感天数。",
+        "mechanism": "肌酸补充可能通过增加磷酸肌酸缓冲与脑能量代谢支持前额叶氧合，并可能影响睡眠规律性与体温调节相关症状；具体机制在摘要中未阐明。",
+        "evidence_level": "B",
+        "evidence_note": "探索性随机对照研究，51名围绝经期女性分为肌酸（n=18）、安慰剂（n=20）与非训练对照（n=13），5天负荷+6周维持并配合每周两次渐进HIRT；样本较小、探索性分析、部分结局为自报。",
+        "application": "可能倾向在围绝经期女性高强度抗阻训练中考虑一水肌酸补充以支持前额叶氧合与睡眠一致性；不构成药物或诊断建议。",
+        "counterexample": "Stroop反应时改善随时间出现但无组间差异，提示认知行为表现未必因肌酸而额外获益；非训练对照与自报结局限制因果推断。",
+        "confidence": 0.6,
+        "status": "draft",
+        "generated_at": "2026-11-30 07:33"
+      },
+      {
+        "pmid": "42950575",
+        "title": "Open and closed-chain shoulder joint position sense: inter-day reliability and normative profiles in male contact sport athletes.",
+        "discipline": "anatomy",
+        "journal": "Journal of biomechanics",
+        "principle": "男性接触性运动运动员的开链肩关节位置觉测试具有中等重测信度（ICC 0.71-0.74），而闭链测试的信度取决于目标高度（低目标ICC 0.81，高目标ICC 0.49）。",
+        "mechanism": "开链任务以激光笔复现肱胸屈曲角度、无触觉目标，可能更多依赖关节位置觉；闭链任务在俯卧撑位以触觉目标复现位置，高目标时信度差可能反映任务难度或策略差异。",
+        "evidence_level": "B",
+        "evidence_note": "方法学信度研究，16名运动员完成两次测试评估重测信度，28名运动员建立常模；仅男性接触性运动运动员，样本小，闭链高目标信度差。",
+        "application": "可能倾向在肩关节位置觉评估中优先采用开链测试以获得可接受的重测信度；闭链测试宜选择低目标高度。",
+        "counterexample": "开链与闭链误差相关性弱至无，提示两者可能测量不同构念，不能互相替代；非优势臂开链信度较低（ICC 0.43-0.55）。",
+        "confidence": 0.7,
+        "status": "draft",
+        "generated_at": "2026-11-30 07:33"
+      },
+      {
+        "pmid": "42879811",
+        "title": "Where are the female participants in resistance training and muscle hypertrophy research? A review of gender/sex representation.",
+        "discipline": "physiology",
+        "principle": "在抗阻训练与肌肉肥大研究中，女性参与者代表性长期不足：570项研究中72.2%仅招募男性、11.0%仅女性、16.8%混合性别，且仅8.5%报告或考虑月经周期阶段。",
+        "mechanism": "研究招募与设计偏倚（男性为主、分子/活检分析在男性-only研究中更常见）限制了女性肥大反应证据的外推；月经周期报告不足进一步约束对女性生理波动的解释。",
+        "evidence_level": "A",
+        "evidence_note": "系统综述，纳入570项抗阻训练与肥大结局研究；为文献计量与代表性分析，非干预性研究，不能直接推断训练效果差异。",
+        "application": "可能倾向在解读抗阻训练肥大证据时注意性别代表性局限，并在未来研究设计中纳入女性与月经周期信息。",
+        "counterexample": "2020年后女性-only与混合性别研究略有增加，提示偏倚正在改善；摘要指出男女相对肥大与分子反应 broadly similar，性别差异未必在效应量上显著。",
+        "confidence": 0.8,
+        "status": "draft",
+        "generated_at": "2026-11-30 07:33"
+      },
+      {
+        "pmid": "43103401",
+        "title": "Hydration Status of Australian Athletes Presenting for a Total Body Composition Dual-Energy X-Ray Absorptiometry Scan and the Association With Body Composition.",
+        "discipline": "nutrition",
+        "principle": "在 instructed 为 euhydrated 的澳大利亚运动员中，23%-60%在全身DXA扫描时呈低水合状态（依USG参考范围而定），且USG与体成分指标仅呈弱正相关（r=0.074-0.153）。",
+        "mechanism": "赛前补水指令未能确保所有运动员达到正常水合；USG升高可能与体重控制类项目、性别与年龄等因素组合相关，而非单纯由体成分（如去脂体重）决定。",
+        "evidence_level": "B",
+        "evidence_note": "回顾性分析，4356次全身DXA扫描与时间匹配的USG测量；观察性设计，无法确定因果，USG参考范围选择影响低水合比例。",
+        "application": "可能倾向在DXA体成分评估前客观核查水合状态（如USG），而非仅依赖补水指令；体成分本身不宜作为水合状态的替代指标。",
+        "counterexample": "USG与体成分相关性弱，提示高USG不能简单归因于高去脂体重；季节未见影响，说明水合状态受多因素影响。",
+        "confidence": 0.7,
+        "status": "draft",
+        "generated_at": "2026-11-30 07:33"
+      },
       {
         "pmid": "43055231",
         "title": "Comparative Effects of Resistance Training and High-Intensity Interval Training on Body Composition, Metabolic Health, and Functional Strength in Overweight and Obese Adults: A 12-Week Randomized Controlled Trial.",
@@ -7224,5 +7309,5 @@
       }
     ]
   },
-  "built_at": "2026-11-29 02:45"
+  "built_at": "2026-11-29 23:33"
 }
