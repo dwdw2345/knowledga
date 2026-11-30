@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29",
-  "updated_at": "2026-11-29 10:45",
+  "updated": "2026-11-30",
+  "updated_at": "2026-11-30 11:03",
   "articles": [
     {
       "pmid": "42981778",
@@ -3175,6 +3175,62 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42823643/"
     },
     {
+      "pmid": "43107598",
+      "title": "Prevalence of Risk for Exercise Dependence: An Updated Systematic Review with Meta-Analysis.",
+      "journal": "Sports medicine (Auckland, N.Z.)",
+      "journal_issn": "0112-1642",
+      "discipline": "physiology",
+      "date": "2026-Nov-29",
+      "authors": "Adilson Marques, Tiago D Ribeiro, Miguel Peralta et al.",
+      "abstract": "BACKGROUND: Exercise dependence refers to maladaptive patterns of physical activity characterised by impaired control, persistence despite adverse consequences and withdrawal-like symptoms. Reported prevalence varies substantially across populations and instruments. OBJECTIVES: To update prevalence estimates of screening-based risk for exercise dependence and examine methodological and contextual sources of between-study variability. METHODS: A systematic review was conducted in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) 2020 guidelines. PubMed, Scopus, Web of Science, and databases accessed through the EBSCOhost platform, were searched for peer-reviewed studies published from 1 January 2018 to 12 August 2026. Eligible studies reported threshold-based prevalence estimates of exercise dependence, exercise addiction, or closely related maladaptive exercise constructs in individuals aged ≥ 15 years. Methodological quality was assessed using the Joanna Briggs Institute (JBI) checklist for prevalence studies. The primary synthesis was restricted to instruments from the Exercise Addiction Inventory (EAI) and Exercise Dependence Scale (EDS) families and used a random-effects binomial generalised linear mixed-effects model. A broader synthesis incorporating other eligible instruments was retained as an exploratory sensitivity analysis. Exploratory multi-variable meta-regression examined study-level moderators, with Holm correction across six global tests. RESULTS: The systematic review included 122 studies. The primary EAI/EDS meta-analysis comprised 85 studies contributing 87 independent effects, with 5443 screening-positive cases among 52,316 participants. Pooled prevalence was 9.4% (95% CI 7.9-11.0%), with very high heterogeneity (I2 = 97.4%) and a 95% prediction interval of 2.0-34.1%. Separate pooled estimates were 10.9% (95% CI 8.8-13.3%) for EAI-family measures and 7.7% (95% CI 6.0-9.8%) for EDS-family measures. The broader exploratory synthesis of 94 studies yielded 10.1% (95% CI 8.5-11.9%). Sensitivity analyses within the EAI/EDS dataset produced estimates close to the primary result. CONCLUSIONS: The primary EAI/EDS synthesis summarises questionnaire-defined screening risk across diverse populations, with substantial variation between study contexts. Interpretation requires attention to instrument family and the wide prediction interval. Positive questionnaire classifications should be seen as indicators of elevated risk that require further assessment, not as evidence of a clinically diagnosed disorder.",
+      "doi": "10.1007/s40279-026-02588-0",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43107598/",
+      "relevance": 8,
+      "matched": [
+        "exercise",
+        "physical activity"
+      ]
+    },
+    {
+      "pmid": "43106629",
+      "title": "Evaluation of the safe intake levels of L-alanine and DL-alanine in healthy men: a randomized, double-blind, placebo-controlled crossover trial.",
+      "journal": "European journal of clinical nutrition",
+      "journal_issn": "0954-3007",
+      "discipline": "nutrition",
+      "date": "2026-Nov-28",
+      "authors": "Hideki Matsumoto, Francois Blachier, Naoki Miura et al.",
+      "abstract": "BACKGROUND/OBJECTIVES: L-alanine, a dispensable amino acid, is widely consumed in foods and as a dietary supplement; however, evidence regarding its medium-term safety remains limited. This study aimed to determine the no-observed-adverse-effect level (NOAEL) of L-alanine and DL-alanine supplementation over 4 weeks. METHODS: In a randomized, double-blind, placebo-controlled, crossover trial, 60 healthy men were assigned to either an L-alanine or DL-alanine group. Within each group, participants received four of five dose levels (0, 3, 6, 9, or 12 g/day) in random order. Each intervention period lasted 4 weeks and was separated by a washout period of at least 2 weeks. Primary endpoints were clinical laboratory parameters, while secondary endpoints included the incidence of adverse events. Plasma amino acid profiles were assessed as exploratory outcomes. RESULTS: No clinically meaningful or statistically significant changes were observed in hematological, biochemical, or electrolyte parameters at any dose compared with placebo. No serious adverse events occurred, and the incidence of mild or moderate adverse events was comparable to placebo. Fasting plasma concentrations of L-alanine and other amino acids were unchanged following L-alanine supplementation. In contrast, plasma D-alanine levels increased dose-dependently after DL-alanine supplementation. CONCLUSIONS: Four-week supplementation with L-alanine or DL-alanine at doses up to 12 g/day is well tolerated and produced no adverse clinical or biochemical effects. These findings support 12 g/day as the NOAEL for healthy adult men under the conditions of this study. CLINICAL TRIAL REGISTRATION: The study was registered at the Japan Registry of Clinical Trials (jRCT1050240153).",
+      "doi": "10.1038/s41430-026-01846-8",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106629/",
+      "relevance": 5,
+      "matched": [
+        "diet",
+        "dietary",
+        "supplement",
+        "amino acid",
+        "food"
+      ]
+    },
+    {
+      "pmid": "43106617",
+      "title": "Motor control exercises versus general strength training for non-specific chronic low back pain: a systematic review and meta‑analysis of lumbopelvic neuromuscular properties.",
+      "journal": "BMC musculoskeletal disorders",
+      "journal_issn": "1471-2474",
+      "discipline": "fascia",
+      "date": "2026-Nov-28",
+      "authors": "Lina Öststorm, Ulrik Röijezon, Daniel Jansson et al.",
+      "abstract": "BACKGROUND: Motor control exercises (MCE) and general strength training (GST) are commonly prescribed for individuals with non-specific chronic low back pain (NSCLBP). Although both interventions may improve pain and disability, their comparative effects on lumbopelvic neuromuscular properties remain unclear. This systematic review and meta-analysis compared the effects of MCE and GST on morphology, neuromuscular coordination, movement performance, and posture in adults with NSCLBP. METHODS: PubMed, CINAHL, and SPORTDiscus were searched from inception to February 2026. Eligible studies were randomized controlled trials comparing MCE and GST (≥ 4 week duration) in adults with NSCLBP and reporting outcomes related to lumbopelvic morphology, neuromuscular coordination, movement performance, or spinal alignment and posture. Two reviewers independently screened studies, extracted data, assessed risk of bias using the Cochrane Risk of Bias 2 tool, and evaluated certainty of evidence using GRADE. Random-effects meta-analyses were performed when appropriate. RESULTS: Of 5603 identified records, 18 reports from 10 randomized controlled trials met the inclusion criteria. Thirty-nine outcome measures were identified, but only eight were assessed in two or more reports and were eligible for meta-analysis. Primary analyses showed statistically significant pooled effects favoring MCE for transversus abdominis activation capacity (MD = 3.41 mmHg) and trunk flexor endurance (MD = 8.83 s), but neither remained statistically significant with Hartung-Knapp-Sidik-Jonkman confidence intervals, and no significant between-group differences were identified for the other meta-analyzed outcomes. Narrative synthesis identified additional between-group differences favoring MCE for selected outcomes related to muscle morphology, movement control, strength, and postural control, although most outcomes were reported in single reports. The certainty of evidence was rated as very low across all outcomes due to risk of bias, inconsistency, indirectness, and imprecision. CONCLUSIONS: Although several outcomes showed statistically significant between-group differences favoring MCE, the certainty of evidence was very low, the pooled findings were not robust across sensitivity analyses, and most outcomes were assessed in single reports. Within-group improvements were frequently reported for both MCE and GST across multiple domains. High-quality trials are needed to clarify the consistency and clinical relevance of between-group differences between MCE and GST. PRE-REGISTRATION: International Prospective Register of Systematic Reviews (PROSPERO), January 18, 2025 (CRD42025631927).",
+      "doi": "10.1186/s12891-026-10803-2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106617/",
+      "relevance": 10,
+      "matched": [
+        "exercise",
+        "pain",
+        "training",
+        "performance"
+      ]
+    },
+    {
       "pmid": "43106065",
       "title": "Gastric rotation during human development: A critical reassessment of stomach morphogenesis and changing topographical relationships.",
       "journal": "Anatomical record (Hoboken, N.J. : 2007)",
@@ -4862,53 +4918,6 @@
         "morphology",
         "anatomical"
       ]
-    },
-    {
-      "pmid": "43075826",
-      "title": "A new specimen of Pterygornis dapingfangensis (Aves: Enantiornithes) with implications for early avian cranial morphology.",
-      "journal": "Anatomical record (Hoboken, N.J. : 2007)",
-      "journal_issn": "1932-8486",
-      "discipline": "anatomy",
-      "date": "2026-Nov-24",
-      "authors": "Min Wang, Zhiheng Li, Zhonghe Zhou",
-      "abstract": "Disarticulated fossil remains reveal critical anatomical details that are often obscured by the skeletal overlap and taphonomic flattening typical of articulated Mesozoic birds. Here, we report a nearly complete, fully disarticulated enantiornithine bird from the Lower Cretaceous Jiufotang Formation, northeastern China. The new specimen, which is referrable to Pterygornis dapingfangensis, reveals previously unknown morphologies and corroborates the presence of a fully fused pelvis in this species. Exquisitely preserved cranial elements demonstrate an ancestral non-avian theropod palatal architecture, characterized by well-developed basipterygoid processes, an elongate vomer bearing a broad premaxillary ramus, and a robust pterygoid with a caudally bifurcated quadrate ramus. This plesiomorphic palate morphology reinforces growing evidence that enantiornithines retained an akinetic skull, suggesting that the enantiornithine cranium was generally evolutionarily conservative.",
-      "doi": "10.1002/ar.70403",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43075826/",
-      "relevance": 6,
-      "matched": [
-        "morphology",
-        "kinetic",
-        "skeletal",
-        "anatomical"
-      ]
-    },
-    {
-      "pmid": "43075814",
-      "title": "The History of Anatomy Is Not Merely the History of Discovering the Human Body; It Is Also the History of How We Have Come to Know the Human Body.",
-      "journal": "Clinical anatomy (New York, N.Y.)",
-      "journal_issn": "0897-3806",
-      "discipline": "anatomy",
-      "date": "2026-Nov-24",
-      "authors": "R Shane Tubbs",
-      "abstract": "",
-      "doi": "10.1002/ca.70257",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43075814/",
-      "relevance": 0,
-      "matched": []
-    },
-    {
-      "pmid": "43074750",
-      "title": "May the haemodynamic force be with you: Promise and challenges in preclinical small rodent assessment.",
-      "journal": "The Journal of physiology",
-      "journal_issn": "0022-3751",
-      "discipline": "physiology",
-      "date": "2026-Nov-24",
-      "authors": "Alireza Kashef, Parashar D Bhatt, Renée A Gorman",
-      "abstract": "",
-      "doi": "10.1113/JP292798",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43074750/",
-      "relevance": 0,
-      "matched": []
     }
   ]
 }
