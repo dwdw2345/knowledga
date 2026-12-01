@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30",
-  "updated_at": "2026-11-30 11:03",
+  "updated": "2026-12-01",
+  "updated_at": "2026-12-01 18:20",
   "articles": [
     {
       "pmid": "42981778",
@@ -3175,6 +3175,260 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42823643/"
     },
     {
+      "pmid": "43113382",
+      "title": "Anatomical, radiological, and histological description of the urinary system of Fraser's dolphin (Lagenodelphis hosei).",
+      "journal": "Anatomical record (Hoboken, N.J. : 2007)",
+      "journal_issn": "1932-8486",
+      "discipline": "anatomy",
+      "date": "2026-Nov-30",
+      "authors": "William Delmiro, Nahuel Méndez, Belén Nin et al.",
+      "abstract": "Marine mammals face distinctive physiological challenges associated with life in the marine environment, particularly in maintaining water and electrolyte balance. Among the distinctive anatomical features of cetaceans are their highly lobulated, reniculate kidneys, which are composed of numerous individual reniculi. Despite the importance of renal morphology for understanding cetacean anatomy, detailed descriptions of the urinary system remain scarce for several species, particularly in the southwestern Atlantic. Fraser's dolphin (Lagenodelphis hosei) is an oceanic odontocete whose urinary system remains poorly documented. This study described its urinary anatomy, morphometry, histology, and topography using five specimens stranded on Uruguay's Atlantic coast. Dissection, morphometry, collecting system filling, radiography, and histology revealed paired, retroperitoneal kidneys with reniculi occurring individually or in groups of two or three, occasionally four. In one specimen, 790 reniculi were counted in the left kidney and 585 in the right; individual units predominated (61%), followed by groups of two (32%) and three (7%). Each renicule comprised cortex, sporta perimedullaris, and medulla, with arcuate arteries within the sporta perimedullaris. Renal papillae drained into separate calyces or common infundibula, converging into progressively larger collecting ducts and the ureter. The ureters arose at the caudal renal poles and followed retroperitoneal courses alongside extensive vascular plexuses. The bladder was fusiform, and the urethral course differed by sex, opening into the genital cleft in both sexes. These findings provide a morphological reference for comparative cetacean studies.",
+      "doi": "10.1002/ar.70416",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43113382/",
+      "relevance": 4,
+      "matched": [
+        "anatomical",
+        "morphology"
+      ]
+    },
+    {
+      "pmid": "43112802",
+      "title": "The Zavorsky Forecast: The 800 m World Record.",
+      "journal": "Journal of applied physiology (Bethesda, Md. : 1985)",
+      "journal_issn": "8750-7587",
+      "discipline": "physiology",
+      "date": "2026-Nov-30",
+      "authors": "Gerald S Zavorsky",
+      "abstract": "Historical 800-m results were analyzed to estimate when athletes run their fastest times, when the next world records might occur, and the fastest-time boundaries, termed statistical endpoints, suggested by statistical models. The historical results were checked against the World Athletics all-time lists and updated through September 20, 2026, yielding 9,864 men's and 2,645 women's performances by 1,022 and 373 athletes. Median age at the fastest listed performance was 24.1 years in men (middle 50%: 22.1-26.2) and 25.4 years in women (23.0-27.7). A generalized extreme-value model using each year's fastest time from 1976 onward projected the next men's record in 2034 (95% prediction interval 2027-2063), near 1:40.60. Starting in 1990, 1995, or 2000 gave median years of 2034-2039. Women's forecasts depended strongly on the years included: simulations from the 1976 model gave a 49.9% chance of a record by 2100, with a median year beyond 2100; later starts gave 2052, 2048, and 2040. Models of the fastest personal bests estimated statistical endpoints of 1:40.14 for men (95% confidence interval 1:37.75-1:40.88) and 1:51.64 for women (1:44.75-1:53.28). In repeated analyses of resampled data, 40% of men's endpoint estimates were below 100.00 seconds. Women's estimates were below 113.00 seconds in 86% of analyses starting in 1976 versus 46% starting in 1990. These percentages describe uncertainty in the estimates, not the chances that humans can achieve those times. The forecasts depend on the model and historical conditions; they do not establish physiological limits.",
+      "doi": "10.1152/japplphysiol.90166.2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43112802/",
+      "relevance": 3,
+      "matched": [
+        "performance",
+        "athlete"
+      ]
+    },
+    {
+      "pmid": "43112801",
+      "title": "Acute exercise couples circulating and cerebral lactate responses but dissociates cerebral lactate accumulation from relative FDG uptake.",
+      "journal": "Journal of applied physiology (Bethesda, Md. : 1985)",
+      "journal_issn": "8750-7587",
+      "discipline": "physiology",
+      "date": "2026-Nov-30",
+      "authors": "Faezeh Sohrabi, Pierre Berroir, Obai Bin Ka'b Ali et al.",
+      "abstract": "Acute exercise provides a physiological model for examining coordination among systemic lactate availability, cerebral lactate accumulation, and regional glucose-analog uptake in humans. Twenty-eight healthy, physically active adults contributed study data; paired regional analyses included 27 MRS pairs per region and 27 paired PET datasets. Cerebral lactate was measured in the posterior cingulate cortex (PCC) and supplementary motor area (SMA) using proton magnetic resonance spectroscopy processed with FID-A and quantified with TARQUIN. Regional 18F-fluorodeoxyglucose uptake was expressed as pons-normalized SUVR40. Exercise increased water-referenced apparent lactate in the PCC by 1.283 mM (95% CI 0.899-1.667; P=2.69×10-7) and in the SMA by 1.007 mM (0.675-1.339; P=1.33×10-6). When whole-blood lactate was interpolated to the timing of each regional MRS acquisition, the rest-to-exercise rise in blood lactate was associated with the corresponding cerebral lactate increase in both PCC (r=0.585; P=0.0013) and SMA (r=0.612; P=0.00069), without evidence of a region-by-lactate interaction. SUVR40 decreased in both regions, but individual cerebral lactate and SUVR40 changes were not associated. In contrast, the exercise-induced whole-blood lactate rise was inversely associated with SMA SUVR40 change, and this association remained significant after adjustment for exercise-intensity exposure. Total CO2 change was more strongly associated with the SMA response and attenuated the lactate coefficient in joint models. These findings distinguish systemic substrate availability, regional tissue metabolite pools, and relative FDG uptake as related but noninterchangeable components of the cerebral metabolic response to exercise.",
+      "doi": "10.1152/japplphysiol.90256.2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43112801/",
+      "relevance": 10,
+      "matched": [
+        "exercise",
+        "lactate",
+        "metabolic"
+      ]
+    },
+    {
+      "pmid": "43112800",
+      "title": "Feminizing hormone therapy in the male rat is not associated with reduced renal filtration or enhanced renal injury in response to renal ischemia/reperfusion.",
+      "journal": "Journal of applied physiology (Bethesda, Md. : 1985)",
+      "journal_issn": "8750-7587",
+      "discipline": "physiology",
+      "date": "2026-Nov-30",
+      "authors": "Jordan H Mallette, Breland F Crudup, Adrian Oudomrath Speyrer et al.",
+      "abstract": "Females exhibit less acute kidney injury (AKI) in response to renal ischemia-reperfusion (I/R) compared to males, findings attributed to estrogen. Whether estrogen supplementation in the male is renoprotective is controversial; the role of testosterone is also complex. Feminizing hormone therapy (FHT) in the male is associated with increased estrogen coupled to decreased testosterone but the effect of FHT on renal susceptibility is unknown. Thus, we hypothesized that FHT in the male is associated with enhanced renal injury and impaired renal function post-renal I/R versus control counterparts. Male Sprague Dawley rats were divided into Control or 17-β estradiol (E2) (5 mg/kg, sc) at 13 weeks of age, with castration (CTX) conducted two weeks later (E2+CTX), then subdivided into Sham or 18-minutes of bilateral renal I/R at 25 weeks of age (N=9 to 11/group). Urinary Kim-1 was elevated in Control-I/R and E2+CTX-I/R versus Sham counterparts 1-day post-I/R, indicative of AKI, whereas urinary NGAL was elevated only in E2+CTX-I/R, suggesting a differential effect; no differences were observed by 21-days post-I/R. Circulating creatinine was elevated in E2+CTX-I/R versus Control-I/R at 4-weeks post-I/R; urinary creatinine and lean mass were reduced. Urinary Cystatin C, a biomarker less affected by lean mass, was also reduced in E2+CTX-I/R; however, creatinine clearance adjusted to lean mass and direct measurement of glomerular filtration rate were unchanged. Collectively, these findings suggest that FHT does not enhance renal susceptibility to AKI after renal I/R, and that direct measurement of GFR is warranted to assess renal function in male rats exposed to FHT.",
+      "doi": "10.1152/japplphysiol.90289.2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43112800/",
+      "relevance": 6,
+      "matched": [
+        "hormone",
+        "injury"
+      ]
+    },
+    {
+      "pmid": "43112799",
+      "title": "Dependency of exercising leg muscle blood flow on COPD severity: a retrospective cohort study.",
+      "journal": "Journal of applied physiology (Bethesda, Md. : 1985)",
+      "journal_issn": "8750-7587",
+      "discipline": "physiology",
+      "date": "2026-Nov-30",
+      "authors": "Rasmus Garly Hansen, Milan Mohammad, Ronan M G Berg et al.",
+      "abstract": "Attenuated leg blood flow during single-leg knee-extensor (KEE) exercise impairs oxygen delivery to the contracting muscle in patients with chronic obstructive pulmonary disease (COPD) and may thereby limit peripheral exercise capacity. Here we hypothesized that leg blood flow (Q̇leg) during KEE is associated with COPD severity, measured both as forced expiratory volume in 1 sec (FEV1) and Global Initiative for Obstructive Lung Disease (GOLD) group. In this single-center retrospective cohort study, we included 108 individuals from 5 different studies (72 COPD patients and 36 healthy individuals). We used linear regression models to examine the relationship between GOLD group and FEV1 with Q̇leg. There was a significant overall association between GOLD group and Q̇leg (p<0.001), together with individual differences across GOLD groups during submaximal KEE (healthy group: 2.21 L/min (SD: 0.08); GOLD 1: 1.97 L/min (SD: 0.17); GOLD 2: 1.67 L/min (SD: 0.08); GOLD 3: 1.55 L/min (SD: 0.12); GOLD 4: 1.15 L/min (SD: 0.16)). There was a significant relationship between Q̇leg and FEV1 (p=0.002) after relevant adjustments such as age, height and pack years. The model indicated a 0.28 L/min decrease in Q̇leg during submaximal KEE for each liter decrease in FEV1. Our results indicate a linear decline in the perfusion of the exercising leg muscle with progressing COPD severity.",
+      "doi": "10.1152/japplphysiol.90086.2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43112799/",
+      "relevance": 3,
+      "matched": [
+        "exercise",
+        "oxygen"
+      ]
+    },
+    {
+      "pmid": "43112776",
+      "title": "Exploratory and confirmatory research in biomechanics: rethinking current practice.",
+      "journal": "Journal of biomechanics",
+      "journal_issn": "0021-9290",
+      "discipline": "anatomy",
+      "date": "2026-Nov-30",
+      "authors": "Massimiliano Ditroilo, Mark A Robinson, Barry T Gorman et al.",
+      "abstract": "In this perspective piece we discuss the practice of biomechanics research. We argue that, due to its nature with the richness of the data it generates, the field of biomechanics is well suited to conduct, and benefit from, exploratory research. This approach does not require hypothesis testing, employs data-driven statistical analyses and cannot make scientific claims. Its role is to generate research questions and hypotheses to be tested in a follow-up confirmatory study. While exploratory research is very valuable, it is not fully understood and celebrated. As a result, the vast majority of biomechanics papers are published as confirmatory studies, without meeting the requirements for confirmatory research. We highlight that hypothesis statements are very broad and vague (i.e. 'umbrella hypotheses'), a high number of variables are presented, and too many statistical tests are carried out, which ultimately render the studies inadequately severe. This practice also has the consequence of inflating type I and II error rates. We conclude by providing some recommendations. Researchers are encouraged to: a) embrace and appreciate the value of exploratory research for hypothesis generation; b) improve the way confirmatory research is carried out by reducing the number of hypotheses being tested; avoiding use of umbrella terms; ensuring alignment with dependent variables, statistical tests and outcomes. Biomechanics journals are advised to: a) adopt the 'exploratory research' paper category; b) encourage first and then require preregistration of confirmatory studies; c) require a data origin statement.",
+      "doi": "10.1016/j.jbiomech.2026.113710",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43112776/",
+      "relevance": 3,
+      "matched": [
+        "biomechanic"
+      ]
+    },
+    {
+      "pmid": "43112695",
+      "title": "Metabolic phenotypes and responses to Mediterranean diet are independent from nutrient-based dietary patterns in pediatric obesity and insulin resistance.",
+      "journal": "American journal of physiology. Endocrinology and metabolism",
+      "journal_issn": "0193-1849",
+      "discipline": "physiology",
+      "date": "2026-Nov-30",
+      "authors": "Giulia Fiore, Chiara Milanta, Giuseppe Daniele et al.",
+      "abstract": "Introduction: Whether pre-existing dietary habits influence the response to lifestyle interventions in pediatric obesity remains largely unexplored. This study identified retrospectively nutrient-based dietary patterns (DPs) before a Mediterranean diet (MedDiet) intervention and evaluated their association with subsequent metabolic outcomes in pediatric obesity. Methods: This prospective multicenter study enrolled 252 children and adolescents, aged 4-18 years with obesity (BMI-for-age >+2 SDS WHO growth charts) receiving a MedDiet-based lifestyle intervention in routine clinical care. Anthropometric, biochemical, and dietary assessments (food frequency questionnaire) were performed at baseline(T0) and after 12 months follow-up(T1). Nutrient-based DPs were identified using exploratory principal component analysis of 16 nutrient variables. Associations between baseline DP adherence z-scores and cardiometabolic outcomes were evaluated using prespecified multivariable regression models with correction for multiple testing. Results: After 12 months, BMI SDS decreased significantly (mean change -0.26±0.35, p<0.001), alongside significant improvements in waist-to-height ratio, insulin resistance and lipid profile. Three nutrient-based DPs were identified: High Fats and Animal Protein(DP1), High Complex Carbohydrates, Cholesterol and MUFA(DP2), and Plant-Based(DP3). In multivariable analyses, higher DP2 adherence was associated with higher baseline BMI SDS (adjβ=0.064, 95% CI 0.029 to 0.100; FDR q=0.029). However, no baseline DP z-score was independently associated with 12-month changes in cardiometabolic variables after covariate adjustment Conclusion: Baseline nutrient-based DPs showed limited associations with the initial metabolic phenotype, while improvements following the 12-month MedDiet intervention were independent of baseline DPs. These findings suggest that the benefits of MedDiet can be achieved across different baseline dietary profiles, independently from pre-existing nutrient patterns.",
+      "doi": "10.1152/ajpendo.90156.2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43112695/",
+      "relevance": 6,
+      "matched": [
+        "metabolic",
+        "resistance"
+      ]
+    },
+    {
+      "pmid": "43112691",
+      "title": "Targeting the Glucagon Receptor to Promote Energy Expenditure and Weight Loss.",
+      "journal": "American journal of physiology. Endocrinology and metabolism",
+      "journal_issn": "0193-1849",
+      "discipline": "physiology",
+      "date": "2026-Nov-30",
+      "authors": "Annie A Smelter, Edgar Hinostroza, Leandro C Freitas-Lima et al.",
+      "abstract": "Obesity and metabolic diseases, including Type 2 Diabetes, are global health challenges with significant morbidity and mortality. Despite the numerous lifestyle and pharmacological approaches to combat these conditions, long-term weight management remains challenging for many individuals due, at least in part, to homeostatic regulation of energy balance in response to caloric restriction. Newer weight loss drug classes, namely the glucagon-like peptide 1 (GLP-1) and glucose-dependent insulinotropic peptide (GIP) receptor agonist peptide agents, have proven to be reliable and effective for targeting the caloric intake side of the energy balance equation. Conversely, attempts to increase energy expenditure primarily with thermogenic agents have largely been unsuccessful, often due to modest efficacy and unacceptable adverse effects. Glucagon receptor (GCGR) agonists have emerged as potentially viable weight loss drugs for increasing energy expenditure with a tolerable side effect profile, particularly when used in combination with other incretin receptor agonists to augment weight loss, improve insulin sensitivity, and reduce hepatic steatosis. In this review article we critically evaluate the historical approach to weight-loss strategies and barriers to weight maintenance, before discussing how the unique properties of GCGR agonism to augment energy expenditure offer a novel approach to promote sustainable weight loss in combination with other incretin receptor peptide agonists.",
+      "doi": "10.1152/ajpendo.90089.2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43112691/",
+      "relevance": 1,
+      "matched": [
+        "metabolic"
+      ]
+    },
+    {
+      "pmid": "43112232",
+      "title": "Quadriceps Strength Testing Is the Most Critical Component in Return-to-Play Decision-Making in Athletes Recovering from ACL Reconstruction.",
+      "journal": "Medicine and science in sports and exercise",
+      "journal_issn": "0195-9131",
+      "discipline": "physiology",
+      "date": "2026-Nov-30",
+      "authors": "Devin K Kelly, Vaishnavi Vivek Chiddarwar, Joe M Hart",
+      "abstract": "",
+      "doi": "10.1249/MSS.0000000000004219",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43112232/",
+      "relevance": 4,
+      "matched": [
+        "strength",
+        "athlete"
+      ]
+    },
+    {
+      "pmid": "43111294",
+      "title": "Key Drivers of a National Rehabilitation Data Ecosystem to Support a Learning Health Network.",
+      "journal": "Physical therapy",
+      "journal_issn": "0031-9023",
+      "discipline": "fascia",
+      "date": "2026-Nov-30",
+      "authors": "Margaret A French, Bryan Bourcier, Matthew S Briggs et al.",
+      "abstract": "Rehabilitation providers face increasing pressure to demonstrate the value of their services to consumers, payers, and other health care providers by improving function, participation, and quality of life while reducing costs. Both providing and demonstrating value requires providers, health systems, and researchers to have access to high-quality data about rehabilitative care. Whereas electronic health records and advances in analytics have expanded opportunities to learn from routine clinical data, rehabilitation data remain poorly standardized, difficult to share across systems, and challenging to aggregate for large-scale learning. In this Perspective, the authors present a Key Driver Diagram (KDD) developed by a multidisciplinary team of clinicians, informaticians, researchers, and health system leaders to guide development of the data ecosystem needed to support a national rehabilitation Learning Health Network (LHN). Informed by learning health system principles, lessons from prior rehabilitation data initiatives, and expert consensus, the KDD identifies the infrastructure, processes, and partnerships required to support learning at scale. The KDD proposes a dynamic, national rehabilitation data ecosystem supported by three interdependent primary drivers: organizational readiness and capacity for adoption, an interoperable data framework, and sustained engagement and use. These drivers are further supported by secondary drivers and interventions that provide a framework for continuous learning and the generation of data-driven evidence. Achieving this vision will require coordinated action among clinicians, researchers, educators, health systems, professional organizations, payers, policymakers, patients, and families to accelerate the delivery of high-value rehabilitation.",
+      "doi": "10.1093/ptj/pzag135",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43111294/",
+      "relevance": 3,
+      "matched": [
+        "rehabilitation"
+      ]
+    },
+    {
+      "pmid": "43109243",
+      "title": "A case-control study on DNA methylation, microbiome profile, nutritional status and developmental outcomes of stunted and non-stunted children in Indonesia: a UKRI-GCRF Action Against Stunting Hub protocol paper.",
+      "journal": "The British journal of nutrition",
+      "journal_issn": "0007-1145",
+      "discipline": "nutrition",
+      "date": "2026-Nov-30",
+      "authors": "Umi Fahmida, Min Kyaw Htet, Dwi Yanti et al.",
+      "abstract": "Childhood stunting is a form of malnutrition that has long-term effects on individuals and societies. Despite continued gains in knowledge about the risk factors of stunting, particularly in the first 2 years of life, its complex multifactorial aetiology leaves a gap that prevents the effective prevention and treatment of stunting. Understanding the biological profile and developmental status of stunted and non-stunted children through the whole-child approach (physical, home, food and education components) within the shared values context would be essential to make further progress in our fight against stunting. This matched case-control study, conducted as part of the UK Research and Innovation Global Challenges Research Fund Action Against Stunting Hub, was carried out in East Lombok, West Nusa Tenggara, Indonesia. A total of 150 cases and 150 matched controls were recruited. Cases were defined as children with stunting (length-for-age Z-score (LAZ) < -2), and controls as non-stunted children (LAZ > -1·0), matched by age (within one month), sex and neighbourhood. Developmental outcomes were assessed using the Bayley Scales of Infant and Toddler Development (version 4). Assessments were conducted on epigenetic profiles, gut microbiota, micronutrient status, dietary intake and infant and young child feeding practices, morbidity, child physical activity, food security and food environment, water, sanitation and hygiene, psychosocial care, cultural shared values, maternal mental health and COVID-19-related indicators. The findings are expected to advance scientific understanding by identifying candidate biological markers and optimal indicators for better characterisation of stunting typologies, thereby informing more effective interventions.Trial registration:ClinicalTrials.gov (Identifier: NCT05779904). This study was registered on 22 March 2023.",
+      "doi": "10.1017/S0007114526108575",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43109243/",
+      "relevance": 8,
+      "matched": [
+        "nutrition",
+        "nutrient",
+        "diet",
+        "dietary",
+        "food",
+        "physical activity"
+      ]
+    },
+    {
+      "pmid": "43109240",
+      "title": "Comprehensive lipidomics reveals a decrease in myocardial acylcarnitines in response to elevated homocysteine in rabbits.",
+      "journal": "The British journal of nutrition",
+      "journal_issn": "0007-1145",
+      "discipline": "nutrition",
+      "date": "2026-Nov-30",
+      "authors": "Markus S Brunner, Thomas Züllig, Elisa Talker et al.",
+      "abstract": "CVD, the world's leading cause of death, cannot be sufficiently explained by established risk factors including hypercholesterolaemia. Elevated homocysteine (Hcy) is an independent risk factor for atherosclerosis, aggravates atherosclerosis in the presence of hypercholesterolaemia and strongly correlates with cardiovascular mortality. Here, we showed how elevated Hcy in the absence or presence of hypercholesterolaemia affects lipid composition in a rabbit model. Our data show that a diet deficient in vitamins and choline required for Hcy degradation (VCDD) leads to a decrease in myocardial acylcarnitine levels. These levels decrease further in response to combination of VCDD with intravenous injections of Hcy and show significant diet-independent negative correlation with plasma Hcy levels (P = 0·010). We also show that, while VCDD leads to a significant accumulation of triglycerides (TG) in blood cells and elevation of cholesteryl esters in the heart, combination of VCDD and high cholesterol diet leads to synergistic accumulation of cholesteryl esters in blood cells. Moreover, intravenous injections of Hcy into VCDD-fed rabbits resulted in significant accumulation of total fatty acids, significant decrease in TG and significant increases in free cholesterol, phosphatidylcholine, phosphatidylethanolamine, ceramide and acylcarnitine levels in blood cells compared to VCDD. Dysregulation of lipid metabolism, particularly a significant diet-independent negative correlation to myocardial acylcarnitines, suggests mechanisms by which elevated Hcy may contribute to CVD development and indicates the importance of maintaining normal plasma Hcy levels.",
+      "doi": "10.1017/S0007114526109349",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43109240/",
+      "relevance": 3,
+      "matched": [
+        "fat",
+        "diet",
+        "vitamin"
+      ]
+    },
+    {
+      "pmid": "43109231",
+      "title": "Nutritional risk in hospitalised adults: temporal trends, subgroup patterns and associated factors in a large retrospective cohort study.",
+      "journal": "The British journal of nutrition",
+      "journal_issn": "0007-1145",
+      "discipline": "nutrition",
+      "date": "2026-Nov-30",
+      "authors": "Yana Qi, Dongyu Mu, Jiajie Yu et al.",
+      "abstract": "Malnutrition and nutritional risk are common but often under-recognised among hospitalised adults, with major implications for prognosis and healthcare burden. This hospital-based retrospective cohort study aimed to characterise the prevalence, temporal trends, subgroup patterns and associated factors of nutritional risk in a large inpatient population. Between 2016 and 2023, consecutively admitted adult inpatients at a large tertiary referral hospital in China were screened within 48 h of admission using the Nutritional Risk Screening (NRS)-2002 tool (risk defined as NRS ≥ 3). Among 693 262 eligible inpatients, 19·7 % were at nutritional risk, with prevalence increasing from 12·8 % in 2016 to 21·5 % in 2023 (P for trend < 0·001). Nutritional risk was more frequently observed among older patients and those with higher comorbidity burden or abnormal inflammatory and nutritional biomarkers. Substantial heterogeneity was observed across diagnostic categories, with prevalence exceeding 90 % in severe pneumonia and 74·8 % in pancreatitis but remaining below 15 % in breast cancer and thyroid tumours. In multivariable analysis after excluding variables conceptually overlapping with NRS-2002 scoring domains, gastric cancer (OR = 3·12; 95 % CI: 2·99, 3·26), pancreatic tumour (OR = 2·87; 95 % CI: 2·59, 3·18), oesophageal cancer (OR = 2·23; 95 % CI: 2·10, 2·36) and colorectal cancer (OR = 2·12; 95 % CI: 2·06, 2·19) showed the strongest associations with nutritional risk. These findings demonstrate a substantial and increasing burden of nutritional risk among hospitalised adults and highlight diagnosis-specific vulnerability, supporting targeted nutritional screening and care.",
+      "doi": "10.1017/S0007114526108587",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43109231/",
+      "relevance": 3,
+      "matched": [
+        "nutrition"
+      ]
+    },
+    {
+      "pmid": "43108625",
+      "title": "Effect of Fermented Food Consumption on the Gut Microbiota and Intestinal Health Markers in Women: A Systematic Review of Randomized Trials.",
+      "journal": "Nutrition reviews",
+      "journal_issn": "0029-6643",
+      "discipline": "nutrition",
+      "date": "2026-Nov-30",
+      "authors": "Lyz Marques Portella, Maíra Dos Santos Garcia, Juliana Farias de Novaes et al.",
+      "abstract": "CONTEXT: Fermented foods may benefit gut microbiota and intestinal health, but evidence specifically addressing women remains limited. OBJECTIVE: To systematically review randomized controlled trials (RCTs) evaluating the effects of fermented food consumption on gut microbiota and intestinal health related markers outcomes in women. DATA SOURCES: A systematic search was conducted in the PubMed, Embase, Web of Science and Cochrane Library databases (September-October 2025), following PRISMA-P guidelines. DATA EXTRACTION: RCTs including women consuming any fermented food were eligible. Outcomes of interest included gut microbiota composition and diversity, short-chain fatty acids (SCFAs), stool characteristics, bowel function, intestinal permeability, and other gut health markers. DATA ANALYSIS: Eleven RCTs (n = 842 women; 2009-2025) investigated various fermented foods, including dairy products, kimchi, fermented soy products, bryndza cheese, red ginseng, and pickled vegetables. Most studies reported favorable microbiota modulation, with increases in Lactobacillus, Bifidobacterium, Lactococcus, Faecalibacterium prausnitzii, Roseburia faecis, and Bacteroides, alongside reductions in potentially unfavorable taxa, including Enterobacteriaceae, Clostridia, and Ruminococcus torques. Improvements were also observed in stool consistency, bowel frequency, digestive symptoms, SCFA production, and intestinal permeability. However, limited assessment of outcomes beyond microbiota composition restricted comparisons across studies. CONCLUSION: Fermented foods may favorably modulate gut microbiota and improve selected intestinal health markers in women. Nevertheless, heterogeneity in interventions, populations, and outcome assessments limits the consistency of findings. SYSTEMATIC REVIEW REGISTRATION: PROSPERO registration no. CRD420251144204.",
+      "doi": "10.1093/nutrit/nuag172",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43108625/",
+      "relevance": 4,
+      "matched": [
+        "food",
+        "fat"
+      ]
+    },
+    {
+      "pmid": "43108604",
+      "title": "Threshold variability in single human motor axons: Insights from low- and high-threshold motor units in amyotrophic lateral sclerosis patients, spinal muscular atrophy patients and controls.",
+      "journal": "The Journal of physiology",
+      "journal_issn": "0022-3751",
+      "discipline": "physiology",
+      "date": "2026-Nov-29",
+      "authors": "Isabelle A M Busman, Diederik J L Stikvoort García, Leandra A A Ros et al.",
+      "abstract": "Threshold variability holds fundamental single-cell information about axonal excitability properties but remains unexplored in different motor unit (MU) types in non-neurological controls and neurodegenerative diseases. We analysed thenar compound muscle action potential (CMAP) scans, from which individual MU responses were isolated. In total, we isolated 699 MUs ranging from low- to high-threshold and from normal to enlarged sizes from 358 CMAP scans in non-neurological controls, in amyotrophic lateral sclerosis (ALS) patients and in spinal muscular atrophy (SMA) patients. For each MU, we quantified the threshold variability by calculating the relative spread (RS - i.e. SD/mean), its size and threshold relative to the stimulus current range of each CMAP scan (S0-S100, %). RS was significantly increased in SMA (1.7%; 95% CI 1.5%-1.8%) compared to controls (1.4%; 95% CI: 1.2%-1.5%; P = 0.00735) and ALS (1.3%; 95% CI 1.2%-1.3%; P = 0.00162). MU sizes were significantly enlarged in SMA (321 µV; 95% CI 271-379 µV; P < 0.001) and ALS (250 µV; 95% CI 220-284 µV; P = 0.00308) compared to controls (176 µV; 95% CI 149-209 µV). From low- to high-threshold and across all groups, RS decreased significantly [ΔRS/(S100-S0) = -0.003; 95% CI -0.005 to -0.002, P < 0.001], and MU size increased significantly [ΔMU size/(S100-S0) = 0.011 (95% CI 0.009-0.013; P < 0.001]. Our findings indicate substantial variability in RS and MU sizes across low- to high-threshold MUs. This challenges the assumption of a constant threshold variability in certain MU number estimation techniques and provides a basis for future in vivo research on single-cell excitability. KEY POINTS: Amyotrophic lateral sclerosis (ALS) and spinal muscular atrophy (SMA) are devastating neurodegenerative diseases, known to affect motor neurone excitability. Threshold variability holds important information on the excitability of individual human motor units (MUs) but remains unexplored for different MU types in ALS and SMA. Compound muscle action potential (CMAP) scans from non-neurological controls and from ALS and SMA patients enable the study of a wide spectrum of single MUs, from low- to high-threshold and normal- to enlarged-sized units in healthy and diseased states. Threshold variability was higher in SMA compared to non-neurological controls and ALS, and MU sizes were enlarged in ALS and SMA compared to non-neurological controls with a general decreasing trend in threshold variability and an increasing trend in MU size from low- to high-threshold. These findings are important for MU estimation methods that rely on subsets of MUs and indicate differential (patho)physiological neurodegenerative excitability properties.",
+      "doi": "10.1113/JP291424",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43108604/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
       "pmid": "43107598",
       "title": "Prevalence of Risk for Exercise Dependence: An Updated Systematic Review with Meta-Analysis.",
       "journal": "Sports medicine (Auckland, N.Z.)",
@@ -3190,6 +3444,92 @@
         "exercise",
         "physical activity"
       ]
+    },
+    {
+      "pmid": "43110703",
+      "title": "A microfluidic device combining cyclic structural loading and fluid flow for bacterial biofilm studies.",
+      "journal": "Journal of biomechanics",
+      "journal_issn": "0021-9290",
+      "discipline": "anatomy",
+      "date": "2026-Nov-28",
+      "authors": "Margaux Blondel, Yara Abidine, Pascal Swider",
+      "abstract": "Understanding bacterial biofilm responses to mechanical stimuli is an important health issue for infections and clinical management. While the role of interstitial flow has been described in vitro, the response to structural stresses remains poorly understood. This study presents an innovative experimental methodology combining microfluidic and structural stimuli through the development of a device enabling simultaneous continuous fluid flow and cyclic mechanical loading. A PDMS microchip with a single microchannel was bonded to a PETG substrate and subjected to steady state cyclic bending. Finite element modelling was performed to characterize the mechanical environment within the microchannel. As a proof of concept, biofilm culture with P. aeruginosa tagged with a GFP mut3 protein was performed under static and cyclic loading conditions at 1 Hz and two time points, namely 24 and 48 h. Biofilm growth was assessed and differences in spatial distribution and fluorescence intensity were observed between static and dynamic conditions. Biological results presented should be interpreted as a proof of concept highlighting the potential of the approach. The platform suggested may be used for investigating bacterial biofilms under combined fluid and dynamic structural mechanical stimuli and offers opportunities for future mechanobiological investigations.",
+      "doi": "10.1016/j.jbiomech.2026.113707",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43110703/",
+      "relevance": 1,
+      "matched": [
+        "hip"
+      ]
+    },
+    {
+      "pmid": "43110701",
+      "title": "Influence of EMG-derived muscle activation patterns on estimated knee contact force during walking in patients with knee osteoarthritis.",
+      "journal": "Journal of biomechanics",
+      "journal_issn": "0021-9290",
+      "discipline": "anatomy",
+      "date": "2026-Nov-28",
+      "authors": "Momoko Yamagata, Masashi Taniguchi, Masahide Yagi et al.",
+      "abstract": "Muscle co-contraction in patients with knee osteoarthritis (KOA) may enhance joint stability; however, it may also increase knee contact force (KCF). Although musculoskeletal models are useful for estimating KCF, conventional optimization-based models may not adequately reproduce patient-specific co-contraction patterns. This study explored how muscle activity influences the magnitude and mediolateral distribution of KCF in patients with KOA. Sixty-five patients with KOA walked at a comfortable speed while kinematic, kinetic, and surface electromyographic (EMG) data were collected. EMG signals were recorded from the rectus femoris (RF), vastus lateralis (VL), biceps femoris (BF), and lateral gastrocnemius (LG). KCF-related measures were compared between the default and EMG-informed models incorporating EMG-derived activation patterns. Co-contraction indices (CCIs) for the VL-BF, VL-LG, RF-BF, and RF-LG pairs were calculated and correlated with model-dependent changes in KCF-related measures. The EMG-informed model significantly increased the first peak of total KCF but not the second peak. At the first KCF peak, both medial and lateral KCF were significantly greater in the EMG-informed model, with a greater increase in lateral KCF. The medial-to-total KCF ratio was significantly lower in the EMG-informed model, indicating a reduced medial contribution because lateral KCF increased more than medial KCF. VL-BF and VL-LG CCIs were positively associated with model-dependent increases in medial and lateral KCF and greater lateral than medial KCF increases. These findings suggest that estimated KCF magnitude and distribution in KOA are sensitive to incorporated muscle activation patterns.",
+      "doi": "10.1016/j.jbiomech.2026.113705",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43110701/",
+      "relevance": 10,
+      "matched": [
+        "muscle",
+        "knee",
+        "joint",
+        "kinematic",
+        "kinetic",
+        "skeletal"
+      ]
+    },
+    {
+      "pmid": "43110348",
+      "title": "Examination of anemia assessed using Hemoglobin and Hematocrit among individuals 5 to 90 years of age in NHANES Data 1999-2020.",
+      "journal": "The Journal of nutrition",
+      "journal_issn": "0022-3166",
+      "discipline": "nutrition",
+      "date": "2026-Nov-28",
+      "authors": "Laura P Hendrickson, Maria Elena D Jefferds, O Yaw Addo",
+      "abstract": "INTRODUCTION: Anemia is diagnosed using hemoglobin (Hb) or hematocrit (Hct), despite literature suggesting discordance between these measures. We compared anemia prevalence and diagnostic performance metrics for Hb versus Hct using National Health and Nutrition Examination Surveys 1999-March 2020 data for children 5-11y, adolescent girls and boys 12-17y, non-pregnant/non-lactating women 18-49y, pregnant women 15-49y, and other populations across the lifespan METHODS: In this cross-sectional study we present smoking-adjusted Hb and Hct anemia prevalence by population group and by race/ethnicity, sex, and poverty status, using Centers for Disease Control and Prevention anemia thresholds. We examined sensitivity, specificity, and positive and negative predictive values where Hb was considered the \"standard\" and Hct was considered the \"test.\" RESULTS: Anemia prevalence estimated using Hct was generally higher than prevalence using Hb. Sensitivity was 74.3% in children and 76.6-91.8% in other groups, ranging widely across race/ethnicity groups, for example from 66.3% (Non-Hispanic Black) to 86.1% (Non-Hispanic White) in children 5-11y. Specificity was above 96% for all groups. Positive predictive values for Hct were 44.3% in children, 63.8% in adolescent girls, 50.9% in adolescent boys, 76.1% in non-pregnant women, 57.0% in pregnant women and ranged from 58.3% to 80.7% in other populations. Negative predictive values were above 98% for all populations CONCLUSIONS: While Hct may have utility in ruling out anemia for all population groups based on specificity/negative predictive value, it is inconsistent across race/ethnicity groups and may miss around 10-25% of individuals who have anemia based on Hb, while also producing a high rate of false-positives.",
+      "doi": "10.1016/j.tjnut.2026.101960",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43110348/",
+      "relevance": 2,
+      "matched": [
+        "nutrition",
+        "performance"
+      ]
+    },
+    {
+      "pmid": "43110347",
+      "title": "Impact of Food Packaging Contaminants on Human Mesenchymal Stromal Cells (MSCs) Adipogenesis: A Narrative Review Focusing on Phthalates, PFAS, and Micro- and Nanoplastics.",
+      "journal": "The Journal of nutrition",
+      "journal_issn": "0022-3166",
+      "discipline": "nutrition",
+      "date": "2026-Nov-28",
+      "authors": "Jiangang Chen, Ling Zhao",
+      "abstract": "Obesity remains one of the most prevalent chronic health conditions in the US and around the world. It is well recognized that obesity development cannot be adequately explained by overeating or physical inactivity alone. Growing evidence supports a multifactorial etiology involving interactions among genetic, evolutionary, inflammatory, metabolic, environmental, and food-processing factors. Highly processed foods, whose intake has been associated with obesity and other chronic diseases, may contain high levels of food packaging-associated contaminants: phthalates, per- and polyfluoroalkyl substances (PFAS), and micro- and nanoplastics (MNP), as highlighted in the Scientific Foundation for the 2025-2030 Dietary Guidelines for Americans. While animal studies and the murine 3T3-L1 preadipocyte model have been used to establish causality between food-packaging contaminants and human obesity, these models have limited relevance to human obesity. Human primary mesenchymal stromal cells (MSCs) have been used to study obesogenic effects of environmental contaminants. In this review, we summarize studies using human MSCs (bone marrow-derived MSCs or adipose-derived MSCs) that examined the adipogenic potential of food-packaging-associated contaminants, including phthalates, PFAS, and micro/nanoparticles, published in the past two decades. Overall, these in vitro studies provide some evidence that exposure to these contaminants interferes with hMSC adipogenesis. However, we have also noted several limitations in these studies, specifically a lack of disclosure of basic information about donors such as age, sex, as well as health status; variability in adipogenic differentiation protocols; lack of cellular uptake kinetics and intracellular distribution studies; and lack of evaluation of co-exposure of these contaminants with other environmental chemicals, all of which should be considered for future studies.",
+      "doi": "10.1016/j.tjnut.2026.101961",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43110347/",
+      "relevance": 5,
+      "matched": [
+        "food",
+        "diet",
+        "dietary"
+      ]
+    },
+    {
+      "pmid": "43110346",
+      "title": "Reply to FA Massarani et al.",
+      "journal": "The Journal of nutrition",
+      "journal_issn": "0022-3166",
+      "discipline": "nutrition",
+      "date": "2026-Nov-28",
+      "authors": "Olivia Thomas, Adrienne Forsyth, Tansy Boggon et al.",
+      "abstract": "",
+      "doi": "10.1016/j.tjnut.2026.101957",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43110346/",
+      "relevance": 0,
+      "matched": []
     },
     {
       "pmid": "43106629",
@@ -3516,6 +3856,45 @@
         "fat",
         "body composition",
         "fat mass"
+      ]
+    },
+    {
+      "pmid": "43112790",
+      "title": "Lumbar posture differences in the lead-up to pain: A within-individual analysis of provocative and non-provocative real-world postures.",
+      "journal": "Gait & posture",
+      "journal_issn": "0966-6362",
+      "discipline": "anatomy",
+      "date": "2026-Nov-26",
+      "authors": "Frederick A McClintock, Andrew J Callaway, Carol J Clark et al.",
+      "abstract": "BACKGROUND: Low back pain (LBP) is highly prevalent and often provoked during sustained postures such as sitting and standing. However, little is known about lumbar posture behaviour immediately preceding naturally occurring pain episodes in real-world conditions. METHODS: Thirteen individuals with LBP were monitored during daily activities using a wearable three-accelerometer system in this exploratory study. Lumbar posture was continuously recorded and classified as sitting or standing. Posture profiles from normal periods were compared with those in the 5, 10, and 15 min preceding self-reported pain onset. RESULTS: Most individuals demonstrated no change in posture preceding pain events compared to posture during random pain-free periods of the same length. This indicates lumbar posture alone may not be a strong indicator of LBP. Where there were differences the nature and direction of change varied individually. CONCLUSION: Wearable monitoring revealed individualised lumbar posture distributions preceding pain, highlighting potential to inform personalised LBP management.",
+      "doi": "10.1016/j.gaitpost.2026.110716",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43112790/",
+      "relevance": 9,
+      "matched": [
+        "posture",
+        "lumbar",
+        "pain"
+      ]
+    },
+    {
+      "pmid": "43111013",
+      "title": "Static foot morphology does not fully characterize gait biomechanics: Additional information from dynamic foot measures in children with flexible flatfoot.",
+      "journal": "Gait & posture",
+      "journal_issn": "0966-6362",
+      "discipline": "anatomy",
+      "date": "2026-Nov-26",
+      "authors": "Yang Li, Yiying Li, Xiaoying Lu et al.",
+      "abstract": "BACKGROUND: Static measures remain central to pediatric flexible flatfoot (FFF) assessment, but how well they reflect gait biomechanics remains uncertain. RESEARCH QUESTION：: How well does static foot morphology characterize gait biomechanics in children with FFF, and what additional information is provided by dynamic foot measures? METHODS: This cross-sectional study included 224 children aged 6-12 years (FFF, n = 157; typically developing feet, n = 67). Static measures included the Foot Posture Index-6 and navicular height. Dynamic measures included medial longitudinal arch angle, navicular drop, and hindfoot angle at toe-off. Gait outcomes were grouped into four domains: spatiotemporal support, frontal-plane loading, sagittal-plane propulsion, and transverse-plane orientation. Group differences, multivariate associations, and incremental explanatory contributions of dynamic measures beyond static measures were examined. RESULTS: Despite marked between-group differences in foot measures (all p < 0.001), no gait-domain differences remained significant after Holm correction. Within FFF, static and dynamic measures were only partially related. Greater navicular drop was associated with greater peak ankle plantarflexion moment (standardized β = 0.342, 95% CI: 0.195-0.490) and peak positive ankle power (β = 0.332, 95% CI: 0.210-0.454). Greater hindfoot eversion at toe-off was associated with less hip internal rotation (β = -0.254, 95% CI: -0.385 to -0.123). Adding dynamic foot measures to models containing static measures increased the explained variance in several gait outcomes, particularly peak ankle plantarflexion moment (ΔR² = 0.103) and peak positive ankle power (ΔR² = 0.077). SIGNIFICANCE: Static foot morphology did not fully characterize gait biomechanics in children with FFF. Static and dynamic foot measures provide related but non-equivalent information, with dynamic measures contributing additional explanatory information beyond static assessment, particularly for sagittal-plane propulsion. Targeted dynamic assessment, especially of navicular drop, may complement static examination for more comprehensive biomechanical characterization.",
+      "doi": "10.1016/j.gaitpost.2026.110720",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43111013/",
+      "relevance": 15,
+      "matched": [
+        "biomechanic",
+        "gait",
+        "foot",
+        "morphology",
+        "hip",
+        "posture"
       ]
     },
     {
@@ -4544,379 +4923,6 @@
         "fat",
         "diet",
         "dietary"
-      ]
-    },
-    {
-      "pmid": "43079777",
-      "title": "Interaction between 3-SNP genetic risk score and lifestyle risk score on cardiovascular risk factors and the risk of lifetime ASCVD among overweight and obese women.",
-      "journal": "The British journal of nutrition",
-      "journal_issn": "0007-1145",
-      "discipline": "nutrition",
-      "date": "2026-Nov-25",
-      "authors": "Sahand Tehrani Fateh, Farideh Shiraseb, Viviane Z Rocha et al.",
-      "abstract": "Interaction between genetic variations and lifestyle risk factors has been shown to be associated with atherosclerotic CVD (ASCVD). This study for the first time sought to investigate this interaction on cardiovascular risk factors and the lifetime ASCVD risk in Iranian obese and overweight women. This study consisted of 256 overweight or obese women. The genetic risk score (GRS) included three genetic variations (CAV-1 rs3807992, CRY-1 rs2287161 and MC4R rs17782313), and each of them was genotyped using PCR-restriction fragment length polymorphism. Lifestyle risk score (LRS) consisting of dietary behaviour, physical activity, sleep quality, socio-economic status and waist-to-stature ratio was used to assess lifestyle risk factors associated with ASCVD, and the Bonferroni correction was also applied for multiple comparisons. Following Bonferroni correction for multiple comparisons using a family-wise approach (α = 0·0028 for interaction analyses), the interaction between high LRS and high GRS was not significantly associated with any assessed cardiovascular risk factor or lifetime ASCVD risk. The nominal P-values for these interactions were 0·040 (CRI-II), 0·038 (CHOLINDEX), 0·018 (TyG-BMI), 0·041 (TAG), 0·041 (AIP), 0·067 (HDL), 0·075 (LDL) and 0·077 (ASCVD lifetime risk), all of which exceeded the Bonferroni-adjusted significance threshold. In this exploratory, hypothesis-generating study, uncorrected analyses suggested preliminary nominally significant interactions. However, after adjusting for multiple comparisons, no definitive evidence of GRS × LRS interactions was observed. These findings require replication in larger, prospective cohorts.",
-      "doi": "10.1017/S0007114526108599",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43079777/",
-      "relevance": 3,
-      "matched": [
-        "diet",
-        "dietary",
-        "physical activity"
-      ]
-    },
-    {
-      "pmid": "43086817",
-      "title": "Treatment strategies for pediatric unicameral and aneurysmal bone cysts.",
-      "journal": "BMC musculoskeletal disorders",
-      "journal_issn": "1471-2474",
-      "discipline": "fascia",
-      "date": "2026-Nov-24",
-      "authors": "Beatrice Jung, Franziska Stiglmaier, Sven-Oliver Dietz et al.",
-      "abstract": "BACKGROUND: Treatment of unicameral bone cysts (UBCs) and aneurysmal bone cysts (ABCs) in pediatric patients remains heterogeneous. Although numerous surgical and minimally invasive treatment options have been described, little is known about the factors associated with therapeutic strategies in routine clinical practice. This study evaluated treatment patterns and factors associated with therapeutic strategies in pediatric bone cysts. METHODS: We retrospectively analyzed 42 pediatric patients treated for UBCs or ABCs at a tertiary referral center between 2016 and 2024. Demographic characteristics, cyst entity, anatomical location, pathological fractures, radiographic parameters, treatment modalities, recurrence, reoperation rates, complications, and radiological outcomes were assessed. Associations between cyst entity, anatomical location, pathological fracture, and therapeutic strategies were analyzed. RESULTS: Forty-two patients were included (22 UBCs and 20 ABCs). When anatomical location was categorized as humeral, femoral, or other, no significant difference was observed between UBCs and ABCs (Fisher-Freeman-Halton exact test, p = 0.547). Age at diagnosis, pathological fracture rate, therapeutic strategies, recurrence, and radiological outcomes also did not differ significantly between cyst entities. ESIN was associated with pathological fracture and anatomical location, whereas no significant association with cyst entity was detected. Active cysts were observed in younger patients, were located closer to the physis, had thinner cortical bone, and were more frequently associated with pathological fractures. Recurrence occurred in 10 patients, 5 patients sustained a refracture, and 21 underwent additional cyst-related surgical procedures, primarily as part of further cyst-directed treatment. CONCLUSION: In this cohort, therapeutic strategies were associated with anatomical and biomechanical characteristics, including anatomical location and pathological fracture, whereas no significant association with cyst entity was detected in this small cohort. No significant differences between UBCs and ABCs were detected in treatment patterns, recurrence rates, and radiological outcomes. These hypothesis-generating findings suggest that anatomical and biomechanical characteristics may be relevant to treatment decisions in pediatric bone cysts in addition to histological diagnosis. Given the retrospective design and unadjusted analyses, these associations should not be interpreted as evidence of causal or superior effects of individual treatment factors. CLINICAL TRIAL NUMBER: Not applicable.",
-      "doi": "10.1186/s12891-026-10774-4",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43086817/",
-      "relevance": 0,
-      "matched": []
-    },
-    {
-      "pmid": "43078501",
-      "title": "Pacemaker near 0.1 Hz: A functional framework co-ordinating neural, cardiovascular and visceral systems.",
-      "journal": "The Journal of physiology",
-      "journal_issn": "0022-3751",
-      "discipline": "physiology",
-      "date": "2026-Nov-24",
-      "authors": "Zoran Matić, Vincenzo Catrambone, Gaetano Valenza",
-      "abstract": "Oscillations near 0.1 Hz are associated with co-ordinated brain-body dynamics across neural, autonomic, cardiovascular, respiratory, gastrointestinal and peripheral systems. Although once dismissed as noise, these slow fluctuations are now recognized as key mediators of resonance across distributed functional axes, including brain-heart and brain-gut interactions. Here, we review multidisciplinary evidence demonstrating that 0.1 Hz oscillations emerge from hierarchical interactions among central pacemakers, baroreceptor feedback, vascular vasomotion and intrinsic organ oscillators. To illustrate, slow breathing at this frequency consistently enhances vagal activity, increases heart rate variability, stabilizes blood pressure and entrains brain and cerebrospinal fluid rhythms, linking autonomic regulation to cognitive and emotional processes. Collectively, we argue that 0.1 Hz represents a systems-level organizing frequency underlying dynamic integration of brain-body physiological and psychological (e.g. emotional, cognitive) processes. Understanding the role of these oscillations offers promising avenues for biofeedback, neuromodulation and clinical interventions especially aimed at improving neuroautonomic and psychophysiological functions.",
-      "doi": "10.1113/JP291384",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43078501/",
-      "relevance": 1,
-      "matched": [
-        "heart rate"
-      ]
-    },
-    {
-      "pmid": "43078486",
-      "title": "A sensitive subject: The role of carotid bodies in respiratory neuroplasticity.",
-      "journal": "The Journal of physiology",
-      "journal_issn": "0022-3751",
-      "discipline": "physiology",
-      "date": "2026-Nov-24",
-      "authors": "Antonio Mendes, Nicole A Struthers, Nasimi A Guluzade",
-      "abstract": "",
-      "doi": "10.1113/JP292631",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43078486/",
-      "relevance": 0,
-      "matched": []
-    },
-    {
-      "pmid": "43078485",
-      "title": "Drugs to treat chronic obstructive pulmonary disease and pulmonary fibrosis: What we currently have and how transient receptor potential mucolipin channel modulators could change therapy.",
-      "journal": "The Journal of physiology",
-      "journal_issn": "0022-3751",
-      "discipline": "physiology",
-      "date": "2026-Nov-24",
-      "authors": "Zala Serianz, Eva-Maria Weiden, Christian Grimm",
-      "abstract": "Endolysosomes harbour a diverse array of ion channels, transporters, pumps and exchangers that regulate the bidirectional flux of ions and solutes between the cytosol and the endolysosomal lumen. Among the principal families of non-selective Ca2+- and Na+-permeable cation channels localized to the endolysosomal system are the transient receptor potential mucolipin (TRPML) channels and the two-pore channels (TPCs). This review summarizes recent advances demonstrating pathophysiologically relevant roles of TRPML channels in pulmonary disease, with particular emphasis on their regulation of matrix metalloproteinases (MMPs) and the consequent effects on extracellular matrix (ECM) remodelling, including collagen and elastin homeostasis. Pharmacological activation of TRPML1 has been shown to promote the release of multiple MMPs, whereas genetic ablation of TRPML1 in mice results in reduced extracellular MMP levels, increased collagen deposition and the development of a fibrotic lung phenotype. In contrast, activation of TRPML3 enhances the endocytic uptake of MMPs, specifically the macrophage elastase MMP12. Accordingly, TRPML3-deficient mice exhibit increased extracellular elastin accumulation, and an emphysema-like lung phenotype. This phenotype is further aggravated following exposure to tobacco smoke, highlighting the protective role of TRPML3 in maintaining pulmonary ECM homeostasis under physiological and pathological conditions. Collectively, these findings identify TRPML channels as key regulators of ECM turnover through their complementary roles in the secretion and uptake of MMPs. Given the limited treatment options and absence of curative therapies for chronic obstructive pulmonary disease or lung fibrosis, pharmacological modulation of TRPML channel activity may offer new opportunities for treatment.",
-      "doi": "10.1113/JP292297",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43078485/",
-      "relevance": 0,
-      "matched": []
-    },
-    {
-      "pmid": "43078451",
-      "title": "Comparing the Effects of Small-Quantity Lipid-Based Nutrient Supplements and Micronutrient Powders on Early Child Growth Trajectories: A secondary analysis from a Cluster-Randomized Controlled Trial.",
-      "journal": "The American journal of clinical nutrition",
-      "journal_issn": "0002-9165",
-      "discipline": "nutrition",
-      "date": "2026-Nov-24",
-      "authors": "Solis Winters, Susana L Matias, Alan Hubbard et al.",
-      "abstract": "BACKGROUND: Micronutrient powders (MNP) and small-quantity lipid-based nutrient supplements (SQ-LNS) have been widely used on a global scale to complement infant diets, yet few studies directly compare their effectiveness on child growth. OBJECTIVE: We leverage longitudinal anthropometric data from a cluster-randomized trial in Guatemala to conduct a secondary analysis of the effect of SQ-LNS vs. MNP on early child growth trajectories. METHODS: In 76 communities in Baja Verapaz, Guatemala, 1720 households with pregnant women or children under 4.5 months old were randomly assigned to usual care (MNP; n=760), treatment 1 (SQ-LNS plus behavior change; n=546), or treatment 2 (MNP plus behavior change; n=414). Using a subset of longitudinal anthropometric data collected for children 6-36 months old in treatment households (n=816), we constructed Super-Imposition by Translation and Rotation (SITAR) length and weight trajectory models, which estimate a child's deviation from the sample average growth curve across three dimensions - size (cm/kg), timing (months), and velocity (%). Modified intent-to-treat effects of SQ-LNS vs. MNP on these three parameters were estimated with linear regression models. RESULTS: We found no differences in the effect of SQ-LNS on the size (length adjusted MD [95% CI]: -0.03 [-0.52,0.45]; weight: -0.09 [-0.23,0.05]), timing (length: 0.03 [-0.35,0.41]; weight: -0.35 [-0.87,0.18]), or velocity (length: 0.49 [-1.21,2.19]; weight: 1.41 [-1.23,4.05]) of length or weight trajectories compared to MNP. Results were similar for length-for-age difference, length-for-age z-score, and weight-for-length z-score. CONCLUSIONS: These findings suggest that supplementation with SQ-LNS provides no additional benefit on growth relative to MNP in this setting. Despite receiving both a behavior change intervention and supplementation with either SQ-LNS or MNP, the mean growth curves in our sample were far below the WHO reference curves, reinforcing the notion that supplementation alone is insufficient for addressing the many complex drivers of growth faltering. TRIAL REGISTRATION: ClinicalTrials.gov, NCT03399617 CLINICAL TRIALS REGISTRY NUMBER AND DATE: NCT03399617, January 28, 2018.",
-      "doi": "10.1016/j.ajcnut.2026.101642",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43078451/",
-      "relevance": 7,
-      "matched": [
-        "nutrient",
-        "supplement",
-        "diet"
-      ]
-    },
-    {
-      "pmid": "43078450",
-      "title": "Effects of daily wild blueberry consumption for 12 weeks on cardiometabolic health in middle-aged/older adults with above-normal blood pressure: results from a randomized clinical trial.",
-      "journal": "The American journal of clinical nutrition",
-      "journal_issn": "0002-9165",
-      "discipline": "nutrition",
-      "date": "2026-Nov-24",
-      "authors": "Nancy Ghanem, Sylvia Y Lee, Emily K Woolf et al.",
-      "abstract": "BACKGROUND: Evidence suggests wild blueberries (WBB) can improve vascular function. However, findings from randomized controlled trials are equivocal and limited, particularly among middle-aged and older adults with above-normal blood pressure (BP). OBJECTIVE: To evaluate the effects of daily consumption of freeze-dried WBB powder on endothelial function and other cardiometabolic health parameters in middle-aged and older adults with above-normal BP. METHODS: In a randomized, double-blind, placebo-controlled, parallel-arm trial, 52 postmenopausal women and men aged 40-75 y with elevated BP or stage 1-hypertension were randomized to consume 22 g/d freeze-dried WBB powder or an isocaloric placebo for 12 weeks. The primary outcome, endothelial function, was assessed as the endothelial function was assessed as reactive hyperemia index (RHI). Secondary outcomes included arterial stiffness, brachial and aortic hemodynamics, circulating biomarkers of cardiometabolic health, and gut microbiota composition. RESULTS: WBB consumption did not improve endothelial function or most cardiometabolic health parameters compared to placebo (P > 0.05). A treatment × time interaction was observed for aortic pulse pressure, which increased in WBB group relative to placebo (+3.0 mmHg; 95% CI 0.29, 5.67; P = 0.03); however, this isolated finding was not accompanied by adverse changes in other hemodynamic or arterial stiffness parameters. Several adverse within-group hemodynamic changes were observed in the placebo group but not the WBB group. Gut microbial α- and β-diversity did not change differentially between groups over time, although overall community composition differed modestly between groups. Exploratory analyses indicated baseline microbial richness was associated with improvements in endothelial function, particularly in the WBB group. CONCLUSIONS: Consumption of 22 g/d of freeze-dried WBB powder for 12 weeks did not improve endothelial function or other cardiometabolic health parameters in the current study. Baseline gut microbiota may contribute to inter-individual variability in response, highlighting the need for larger studies incorporating precision nutrition approaches. Clinical Trial Registration number in clinicaltrials.gov: NCT04530916.",
-      "doi": "10.1016/j.ajcnut.2026.101651",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43078450/",
-      "relevance": 1,
-      "matched": [
-        "nutrition"
-      ]
-    },
-    {
-      "pmid": "43078397",
-      "title": "Sorghum as a One Health Whole Grain Food System with Nutritional, Metabolic Health, Environmental and Sustainability Prospects.",
-      "journal": "The Journal of nutrition",
-      "journal_issn": "0022-3166",
-      "discipline": "nutrition",
-      "date": "2026-Nov-24",
-      "authors": "M D Khurshidul Zahid, Deepti Nigam, Shiva A Aghdam et al.",
-      "abstract": "Metabolic disorders are a growing global health concern highlighting the need for safe, affordable, and sustainable dietary approaches to support metabolic health. Sorghum is a climate-resilient, gluten-free cereal grain with considerable nutritional and functional potential, yet it remains underutilized in human diets. Its nutritional composition, including dietary fiber, proteins, essential nutrients, and bioactive phytochemicals, varies with genotype, growing conditions, and post-harvest processing, which may influence its health effects. Growing interest in food-based approaches to metabolic health has prompted investigation of sorghum and its bioactive constituents in relation to glycemic regulation, lipid metabolism, oxidative stress, inflammation, and gut microbiota modulation. Experimental studies suggest that sorghum-derived compounds may influence carbohydrate digestion, glucose metabolism, lipid-related pathways, and inflammatory responses. Animal studies have also reported changes in metabolic parameters and gut microbiota composition following sorghum-based dietary interventions. However, evidence from human studies remains limited, and findings vary according to sorghum genotype, processing methods, food formulation, dietary intake, study design, and participant characteristics. Differences in the bioavailability of bioactive compounds and the nutritional properties of sorghum products further complicate comparisons across studies. Beyond its potential metabolic effects, sorghum offers agricultural advantages related to climate resilience and opportunities to diversify food systems. However, sensory characteristics, processing requirements, consumer familiarity, and food acceptance remain important considerations for expanding its dietary use. This review critically examines sorghum's nutritional composition, bioactive constituents, and potential metabolic health effects of sorghum, while distinguishing findings from in vitro, animal, and human studies. It also discusses the influence of agricultural practices, post-harvest processing, and food applications on nutritional quality and consumer acceptance. Further well-designed human clinical trials using standardized sorghum products, defined dietary interventions, and clinically relevant outcomes are required to establish the extent of its metabolic health benefits and clarify its potential role in dietary strategies for chronic disease risk reduction.",
-      "doi": "10.1016/j.tjnut.2026.101953",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43078397/",
-      "relevance": 12,
-      "matched": [
-        "nutrition",
-        "food",
-        "nutrient",
-        "protein",
-        "carbohydrate",
-        "diet"
-      ]
-    },
-    {
-      "pmid": "43078134",
-      "title": "Carl L. Keen: A Career Devoted to Trace Element Nutrition, Developmental Biology, and the Vascular Health Benefits of Flavanols.",
-      "journal": "The Journal of nutrition",
-      "journal_issn": "0022-3166",
-      "discipline": "nutrition",
-      "date": "2026-Nov-24",
-      "authors": "Gerardo G Mackenzie, Sheri M Zidenberg-Cherr, D'Ann C Finley et al.",
-      "abstract": "",
-      "doi": "10.1016/j.tjnut.2026.101939",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43078134/",
-      "relevance": 2,
-      "matched": [
-        "nutrition"
-      ]
-    },
-    {
-      "pmid": "43077835",
-      "title": "Low-intensity cerebellar transcranial ultrasound stimulation modulates motor cortex excitability.",
-      "journal": "The Journal of physiology",
-      "journal_issn": "0022-3751",
-      "discipline": "physiology",
-      "date": "2026-Nov-24",
-      "authors": "Jean-François Nankoo, Nasem Raies, Anton Fomenko et al.",
-      "abstract": "Transcranial ultrasound stimulation (TUS) offers millimetre-scale spatial precision for targeting deep brain structures, yet its effects on human cerebellar-cortical circuits remain largely unexplored. We investigated whether low-intensity TUS targeting the right cerebellum could safely modulate corticospinal excitability in healthy human adults. In Experiment 1 (n = 15, 4 females), participants received 500 ms of right cerebellar TUS while motor-evoked potentials (MEPs), induced by transcranial magnetic stimulation of the left motor cortex, were recorded from the right first dorsal interosseous muscle at multiple timepoints. Participant-specific acoustic simulations showed that the -3 dB field was predominantly centred on right Crus II but extended to adjacent cerebellar structures, including the dentate nucleus. MEP amplitude was reduced relative to baseline at 450 ms during sonication (30% reduction) and at 550 ms immediately following sonication (37% reduction). In Experiment 2 (n = 16, 7 females), inactive sham measured across all timepoints showed temporal variation in MEP, but no individual timepoint differed significantly from baseline after correction. Real TUS at the 450 ms timepoint was tested against inactive sham, flip sham and active sham targeting primary visual cortex; real cerebellar TUS produced significantly greater suppression than all three control conditions. The 550 ms reduction observed in Experiment 1 was not tested against equivalent active sham conditions and therefore requires further validation. No adverse events occurred and modelled acoustic and thermal exposures remained within safety limits. These findings provide evidence that low-intensity cerebellar TUS can transiently modulate corticospinal excitability. KEY POINTS: Low-intensity transcranial ultrasound stimulation (TUS) of the right cerebellum transiently reduced contralateral motor cortex excitability in healthy adults. The strongest sham-controlled effect occurred 450 ms after sonication onset, when real cerebellar TUS produced greater motor-evoked potential suppression than inactive, flip and visual cortex active sham conditions. Acoustic modelling showed that the stimulated field was centred predominantly on right Crus II but extended into adjacent cerebellar structures, including lobule VI and the dentate nucleus. Exploratory regional exposure analyses did not identify Crus II, lobule VI or the dentate nucleus as the specific anatomical driver of the physiological effect. These findings support low-intensity cerebellar TUS as a non-invasive approach for probing cerebellar influences on corticospinal excitability while highlighting the need for further target-specific validation.",
-      "doi": "10.1113/JP291425",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43077835/",
-      "relevance": 0,
-      "matched": []
-    },
-    {
-      "pmid": "43077714",
-      "title": "Cardiopulmonary exercise testing quotients: Expanding the concept beyond peak V . O 2 Q .",
-      "journal": "Experimental physiology",
-      "journal_issn": "0958-0670",
-      "discipline": "physiology",
-      "date": "2026-Nov-24",
-      "authors": "Ben Knox-Brown, Joshua Barnes, Chris Harding et al.",
-      "abstract": "Interpretation of cardiopulmonary exercise testing (CPET) is limited by uncertainty regarding normal standards for key exercise parameters. Previously, we demonstrated that a quotient derived from a first percentile lower boundary for peak oxygen uptake (peak V . O 2 Q ) was prognostically informative. We hypothesised that similar lower-bound ('first percentile') values could be derived for other clinically important CPET parameters. We undertook retrospective analysis of CPET data from two UK tertiary centres between 2012 and 2024. First percentile values were derived for peak work rate, anaerobic threshold and end-exercise O2 pulse, overall and stratified by age and sex. Quotients were calculated as the measured value divided by the first percentile value. Associations with all-cause mortality were assessed using Cox proportional hazards models adjusted for age, sex and body mass index. Prognostic performance was compared with conventional percent predicted expressions using Harrell's C-statistics. Data from 1377 patients were included. First percentile values were 28 W for peak work rate, 6.5 mL kg- 1 min- 1 for anaerobic threshold, and 6.2 mL beat- 1 for males and 4.5 mL beat- 1 for females for O2 pulse. Lower quotient values were independently associated with increased all-cause mortality after adjustment for age, sex and body mass index, including peak work rate quotient [hazard ratio (HR) 1.38, 95% confidence interval (CI) 1.18-1.62], anaerobic threshold quotient (HR 1.48, 95% CI 1.10-1.98) and O2 pulse quotient (HR 2.38, 95% CI 1.54-3.69). Quotient measures demonstrated superior prognostic discrimination compared with conventional percent predicted expressions. Lower-bound values for multiple CPET parameters can be derived and used to generate physiologically meaningful quotient measures associated with survival.",
-      "doi": "10.1113/EP094073",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43077714/",
-      "relevance": 11,
-      "matched": [
-        "exercise",
-        "aerobic",
-        "anaerobic",
-        "oxygen",
-        "performance"
-      ]
-    },
-    {
-      "pmid": "43077702",
-      "title": "Enhancing blood glucose regulation through hypoxic conditioning: A role for microRNAs?",
-      "journal": "Experimental physiology",
-      "journal_issn": "0958-0670",
-      "discipline": "physiology",
-      "date": "2026-Nov-24",
-      "authors": "Chris Chow Li Tee, Mee Chee Chong, Wee Kian Yeo et al.",
-      "abstract": "Obesity- and metabolism-related disorders remain major global health concerns, largely driven by physical inactivity and impaired blood glucose regulation. Exercise training is a well-established strategy for improving metabolic health, and hypoxic conditioning, involving exposure to reduced oxygen availability at rest or during exercise, has emerged as a potential adjunct intervention to enhance metabolic adaptations. Hypoxic conditioning can improve blood glucose regulation, insulin sensitivity and body composition; however, the molecular mechanisms underpinning these responses remain incompletely understood. Circulating microRNAs (c-miRNAs), small non-coding RNAs involved in post-transcriptional gene regulation, have gained attention as potential mediators of exercise- and hypoxia-induced metabolic adaptations. This review summarises current evidence examining the effects of exercise performed in normoxia, passive hypoxic exposure and combined exercise and hypoxia on c-miRNA expression patterns implicated in blood glucose regulation. Existing evidence indicates that several c-miRNAs, including miR-486, miR-19b-3p, miR-21, miR-126, miR-204 and miR-206, can influence pathways related to glucose uptake, glycolysis, inflammation, angiogenesis and insulin signalling through mechanisms involving phosphoinositide 3-kinase/Akt and hypoxia-inducible factor-1α-related signalling. However, most mechanistic evidence is currently derived from in vitro and animal models, with relatively few human studies, particularly during combined exercise and hypoxia. Furthermore, inconsistencies in hypoxic dose, exercise modality and the timing of c-miRNA analysis limit current interpretation. Recent evidence supports c-miRNAs as plausible biomarkers and candidate mediators linking exercise, hypoxic exposure and metabolic regulation. Further direct mechanistic evidence in humans is required to clarify the physiological significance of c-miRNA responses and their potential as biomarkers and future therapeutic targets for optimising metabolic health.",
-      "doi": "10.1113/EP094270",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43077702/",
-      "relevance": 8,
-      "matched": [
-        "exercise",
-        "training",
-        "metabolic",
-        "metabolism",
-        "adaptation",
-        "oxygen"
-      ]
-    },
-    {
-      "pmid": "43077687",
-      "title": "Validity of a Consumer-Grade Bioelectrical Impedance Device for Body Composition Assessment Compared with a Three-Compartment Model in Recreationally Active Adults.",
-      "journal": "Applied physiology, nutrition, and metabolism = Physiologie appliquee, nutrition et metabolisme",
-      "journal_issn": "1715-5312",
-      "discipline": "physiology",
-      "date": "2026-Nov-24",
-      "authors": "Patrick G Saracino, Hannah K Eberhardt, Cecilia D Salas et al.",
-      "abstract": "This study aimed to validate a consumer multi-frequency bioelectrical impedance device against a 3-compartment (3C) model in recreationally active adults. Following an overnight fast and abstention from caffeine (12 h), alcohol (24 h), and strenuous exercise (24 h), participants underwent body composition assessment using a consumer multi-frequency bioelectrical impedance device (BIAH30; InBody Dial H30). A criterion 3C model was derived from body mass, body volume via air displacement plethysmography, and total body water via a validated multi-frequency bioelectrical impedance device. Fifty-five recreationally active participants (29M/26F; 22±4 years, 170.5±8.2 cm; 70.6±10.5 kg; 24.2±2.6 kg·m⁻²) completed the study. BF% (21.7±7.8% vs 19.9±7.8%) and FM (15.3±5.8 vs 14.0±5.8 kg) were higher with BIAH30 compared to 3C (p < 0.001), whereas FFM (55.5±10.6 vs 56.7±10.4 kg) was lower (p < 0.001). Bland-Altman analysis indicated mean biases of 1.9% (95% LOA: -4.0 to 7.7%), 1.3 kg (95% LOA: -2.7 to 5.3 kg), and -1.2 kg (95% LOA: -5.1 to 2.8 kg) for BF%, FM, and FFM, respectively, with no proportional bias. Lin's concordance correlation coefficient indicated moderate to strong agreement (CCC: 0.90-0.98). In conclusion, the InBody H30 demonstrated significant differences in BF%, FM, and FFM relative to 3C. Mean bias was small, no proportional bias was observed, and agreement was moderate to strong. However, 95% limits of agreement were wide, indicating notable individual variability. While the H30 may serve as a practical, low-cost option for group-level estimates or longitudinal tracking, it should not be considered interchangeable with multi-compartment models for precise individual-level measurement.",
-      "doi": "10.1139/apnm-2026-0163",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43077687/",
-      "relevance": 2,
-      "matched": [
-        "exercise"
-      ]
-    },
-    {
-      "pmid": "43077681",
-      "title": "Bone Health in Female Athletes Using Hormonal Contraceptives.",
-      "journal": "Applied physiology, nutrition, and metabolism = Physiologie appliquee, nutrition et metabolisme",
-      "journal_issn": "1715-5312",
-      "discipline": "physiology",
-      "date": "2026-Nov-24",
-      "authors": "Lauren A Burt, Kelly Drager, Emily Smith-Bregeda et al.",
-      "abstract": "The objectives of this study were to (1) report the prevalence and type of hormonal contraception (HC) use among Canadian elite and world-class athletes and (2) investigate associations between current HC use and bone density, microarchitecture and strength, accounting for sport type (endurance vs. non-endurance). Participants included 61 high performance athletes, mean age 24 years. Endurance-based sport affiliations include long-track speed skating (n=16), cross-country skiing (n=13) and biathlon (n=9). Non-endurance sports were ski cross (n=7), figure skating (n=6), luge (n=4), ski jumping (n=4), and combat sports (n=2). High-resolution peripheral quantitative computed tomography scans of the radius and tibia were acquired and outcome measures included bone mineral density, microarchitecture, geometry and bone strength. Questionnaires captured sport affiliation and reproductive health information. Two-way analysis of variance (ANOVA) was performed to examine the effects of current HC use (yes/no) and sport type (endurance/non-endurance) on bone variables. HC prevalence was 69% (n=42) and the majority of athletes used progestin only intrauterine devices (IUDs, n=29). No evidence of detrimental effects resulting from HC use was found in this cohort. Although some differences were observed between groups, no interaction effects remained significant after multiple-comparison correction and these findings should be interpreted with caution. Overall, the results do not support clinically meaningful differences in bone health between HC groups. These findings highlight the need for longitudinal research examining the effects of currently prevalent HC methods, particularly IUDs, on overall bone health and strength along with lifetime fracture risk in athletes.",
-      "doi": "10.1139/apnm-2026-0090",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43077681/",
-      "relevance": 8,
-      "matched": [
-        "athlete",
-        "strength",
-        "endurance",
-        "performance",
-        "sports"
-      ]
-    },
-    {
-      "pmid": "43077359",
-      "title": "Combined resistance and aerobic exercise in chronic kidney disease: An exploratory study of physical activity as a moderator of adaptations.",
-      "journal": "Experimental physiology",
-      "journal_issn": "0958-0670",
-      "discipline": "physiology",
-      "date": "2026-Nov-24",
-      "authors": "Jared M Gollie, Alice S Ryan, Michael O Harris-Love et al.",
-      "abstract": "Physical inactivity is common in chronic kidney disease (CKD) and might contribute to impaired skeletal muscle and physical function. Whether habitual physical activity (PA) influences adaptation to structured exercise in CKD remains unclear. We examined the effects of 6 weeks of combined flywheel resistance and aerobic exercise (FRE+AE) on neuromuscular and physical function and explored whether baseline self-reported PA moderated treatment response in older male Veterans with stages 3-4 CKD. Twenty-four participants were randomized to FRE+AE (n = 12) or health education (EDU; n = 12). Outcomes included vastus lateralis (VL MT) and rectus femoris (RF MT) muscle thickness, maximal voluntary isometric torque (MVIT), isokinetic knee-extensor power at 60° s- 1 and 180° s- 1, gait speed (GS), five-repetition sit-to-stand (STS) and timed up and go (TUG). Intervention effects were evaluated using baseline-adjusted linear regression, and baseline PA was examined as a continuous moderator. At 6 weeks, FRE+AE resulted in greater VL MT than EDU (adjusted difference, 3.31 mm; 95% confidence interval, 0.91-5.71; P = 0.010) and greater GS (0.17 m s- 1; 95% confidence interval, 0.07-0.26; P = 0.002). Treatment effects for RF MT (2.09 mm; P = 0.051) and isokinetic power at 180° s- 1 (28 W; P = 0.060) favoured FRE+AE but were not statistically significant after controlling for multiple comparisons. No clear treatment effects were observed for MVIT, power at 60° s- 1, STS or TUG. Baseline PA did not moderate treatment effects across outcomes. These findings demonstrate that short-term FRE+AE can improve VL MT and GS in older male Veterans with moderate-to-advanced CKD, whereas baseline habitual self-reported PA did not explain variation in treatment responsiveness.",
-      "doi": "10.1113/EP093682",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43077359/",
-      "relevance": 23,
-      "matched": [
-        "exercise",
-        "aerobic",
-        "resistance",
-        "adaptation",
-        "physical activity",
-        "power"
-      ]
-    },
-    {
-      "pmid": "43077358",
-      "title": "Endurance Exercise Training Before Myocardial Infarction Reduces Decline of Myocardial Function in Old Mice.",
-      "journal": "Medicine and science in sports and exercise",
-      "journal_issn": "0195-9131",
-      "discipline": "physiology",
-      "date": "2026-Nov-24",
-      "authors": "Cajetan Immanuel Lang, Robert Schenke, Sinan Schlüter et al.",
-      "abstract": "BACKGROUND: Pre-infarction endurance training reduces scar formation and adverse cardiac remodeling in rodents; however, evidence is largely restricted to young animals. Whether these benefits extend to aged individuals, the population most affected by myocardial infarction (MI), remains unclear. METHODS: We investigated the effects of 6 weeks of endurance exercise training prior to MI in aged mice (20 months). C57BL/6 mice were randomized to exercise (EX-MI, n=11; treadmill running 30 min/day, 5 days/week) or sedentary conditions (SED-MI, n=12). MI was induced by permanent ligation of the left anterior descending artery. FDG PET imaging was performed on days 5 and 7 post MI, and cardiac structure and function were evaluated by MRI at day 28. Histological analyses were performed ex vivo. RESULTS: Exercise training resulted in smaller and thicker infarct scars compared with sedentary controls. Despite similar lef t ventricular dilation, EX-MI mice showed significantly improved systolic function, with higher ejection fraction and stroke volume. This was supported by enhanced global longitudinal and radial strain rates. Likewise, regional deformation analysis demonstrated higher circumferential and radial strain within the scar. FDG uptake was increased in the infarct region at day 7. Additionally, remote myocardium was thicker and exhibited greater radial deformation in exercised animals. CONCLUSIONS: Our study shows that short time endurance exercise training in older mice prior to acute MI reduces post-MI left ventricular remodeling, scar size, and scar thinning. Myocardial contractility in both the remote and infarct areas were preserved by endurance training, potentially reflecting an enhanced compensatory capacity induced by pre-infarction exercise training.",
-      "doi": "10.1249/MSS.0000000000004217",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43077358/",
-      "relevance": 16,
-      "matched": [
-        "exercise",
-        "training",
-        "endurance",
-        "sedentary"
-      ]
-    },
-    {
-      "pmid": "43077275",
-      "title": "Fueling the vicious cycle between HIV and amphetamine use: How HIV Tat blunts dopamine transporter-mediated efflux to drive amphetamine escalation.",
-      "journal": "The Journal of physiology",
-      "journal_issn": "0022-3751",
-      "discipline": "physiology",
-      "date": "2026-Nov-24",
-      "authors": "Samuel J Mabry, Zachary Freyberg",
-      "abstract": "",
-      "doi": "10.1113/JP292942",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43077275/",
-      "relevance": 0,
-      "matched": []
-    },
-    {
-      "pmid": "43077131",
-      "title": "Qualitative and quantitative characterisation of smooth muscle in the human ​common bile duct.",
-      "journal": "Surgical and radiologic anatomy : SRA",
-      "journal_issn": "0930-1038",
-      "discipline": "anatomy",
-      "date": "2026-Nov-24",
-      "authors": "Aryan K Sharma, Jaimin P Chauhan, Abed M Zaitoun et al.",
-      "abstract": "PURPOSE: The distribution and abundance of smooth muscle within the human common bile duct (CBD) remain incompletely characterised, with previous studies relying predominantly on qualitative assessment. This study aimed to characterise smooth-muscle architecture within the human ​CBD using complementary qualitative assessment and semi-automated quantitative digital image analysis. METHODS: ​CBD specimens from 106 pancreaticoduodenectomies and 3 total pancreatectomies were stained for desmin, smooth muscle actin (SMA) and calretinin and analysed using QuPath ( https://qupath.github.io ). RESULTS: Desmin-positive smooth muscle was identified in all specimens and was predominantly scattered (44.0%) or interrupted (26.6%), while focal (25.7%) and continuous circumferential (3.7%) patterns were less frequent. Median desmin-positive area was 1.86% (IQR 1.17-2.79%), compared with 33.55% (IQR 25.96-43.54%) for SMA. Qualitative desmin classification demonstrated moderate concordance with quantitative desmin-positive area (ρ = 0.515, p < 0.001). Smooth-muscle abundance and distribution did not differ significantly between malignant and non-malignant specimens and were not associated with preoperative bilirubin or CBD wall thickness. Malignant specimens demonstrated greater CBD wall thickness than non-malignant specimens despite similar smooth-muscle abundance. CONCLUSIONS: These findings demonstrate that smooth muscle is consistently identifiable but predominantly sparse and discontinuously distributed within the surgically resected human ​CBD. Semi-automated digital image analysis provides an objective approach to its quantification; however, studies incorporating disease-free controls and functional assessment are required to determine the physiological significance of these findings.",
-      "doi": "10.1007/s00276-026-04068-6",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43077131/",
-      "relevance": 3,
-      "matched": [
-        "muscle"
-      ]
-    },
-    {
-      "pmid": "43077101",
-      "title": "Mapping lumbar artery perforators on routine contrast-enhanced abdominopelvic MDCT: distribution, morphology, and a coordinate-based perforator map in a Vietnamese population.",
-      "journal": "Surgical and radiologic anatomy : SRA",
-      "journal_issn": "0930-1038",
-      "discipline": "anatomy",
-      "date": "2026-Nov-24",
-      "authors": "Do Manh Hieu, Nguyen Van Phung",
-      "abstract": "PURPOSE: Imaging data on the lumbar artery perforators (LAPs) are limited and, for Vietnamese subjects, absent. We assessed whether contrast-enhanced abdominopelvic multidetector CT (MDCT) acquired for unrelated indications-with no extra imaging-can characterise LAP distribution and morphology and yield the first coordinate-based perforator map in this population. METHODS: We retrospectively analysed contrast-enhanced abdominopelvic MDCT of 108 subjects (216 hemi-backs) acquired for unrelated indications (256-detector scanner, 0.5 mm reconstruction). On multiplanar, maximum-intensity-projection, and volume-rendered images, each perforator was assigned a source level (LA1-LA4), a diameter at deep-fascia penetration, and cutaneous emergence coordinates on an Oxy system. Within-subject non-independence was handled with the intraclass correlation coefficient (ICC) and cluster-robust regression. RESULTS: Nine hundred seventy-seven perforators were identified. Diameter increased from LA1 to LA4 (LA4-LA1 difference 0.83 mm, 95% CI 0.72-0.95; overall mean 1.98 ± 0.54 mm), whereas number was non-monotonic-lowest at LA2 (n = 121, below LA1 n = 167) and rising sharply to LA3 (n = 247) and LA4 (n = 442). Diameter did not differ by side (p = 0.38) or sex (p = 0.90). The emergence point shifted toward the inter-iliac-crest line from LA1 to LA4 (p < 0.001), forming two paravertebral clusters densest in the lower lumbar region. Clustering was mild (ICC 0.056), leaving conclusions unchanged. CONCLUSION: Routine abdominopelvic MDCT can map lumbar artery perforators without additional imaging. LA3-LA4 are the dominant sources in number and calibre, comparable between sides and sexes; the resulting coordinate-based map-the first for a Vietnamese population-provides a reproducible search window for preoperative localisation, pending intraoperative validation.",
-      "doi": "10.1007/s00276-026-04055-x",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43077101/",
-      "relevance": 11,
-      "matched": [
-        "pelvic",
-        "lumbar",
-        "morphology",
-        "acl",
-        "fascia"
-      ]
-    },
-    {
-      "pmid": "43077098",
-      "title": "The tibiofibular syndesmosis needs clarification, not overcomplication.",
-      "journal": "Surgical and radiologic anatomy : SRA",
-      "journal_issn": "0930-1038",
-      "discipline": "anatomy",
-      "date": "2026-Nov-24",
-      "authors": "Xiuqi Liu, Mette Renate Andersen, Guillaume Cordier et al.",
-      "abstract": "",
-      "doi": "10.1007/s00276-026-04064-w",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43077098/",
-      "relevance": 0,
-      "matched": []
-    },
-    {
-      "pmid": "43077026",
-      "title": "Anastomosis between an extracranial C1/2-origin left posterior inferior cerebellar artery and the V4 segment of the vertebral artery diagnosed by magnetic resonance angiography.",
-      "journal": "Surgical and radiologic anatomy : SRA",
-      "journal_issn": "0930-1038",
-      "discipline": "anatomy",
-      "date": "2026-Nov-24",
-      "authors": "Atsumasa Toda, Akira Uchino, Yoko Usami et al.",
-      "abstract": "PURPOSE: To describe a case of a congenital anastomosis between the posterior inferior cerebellar artery (PICA) arising from the vertebral artery (VA) at the extracranial C1/2 level and the V4 segment of the VA, forming a large arterial ring involving the V3-V4 segments. METHODS: Magnetic resonance imaging (MRI), including magnetic resonance angiography (MRA), was performed in a 64-year-old man presenting with right lower-extremity weakness for evaluation of suspected cerebrovascular disease. MRI was performed using a 3-T scanner, and MRA was performed using the standard three-dimensional time-of-flight technique. RESULTS: MRI revealed no evidence of acute cerebral infarction. MRA demonstrated that the left PICA originated from the extracranial VA at the C1/2 level. A short but large anastomotic artery was identified between the left PICA and the V4 segment of the left VA, forming a large arterial ring involving the V3-V4 segments. The right VA and right PICA were normal in appearance. Other findings included a small aneurysm of the right internal carotid artery (ICA) and stenosis of the left ICA at its origin. CONCLUSION: To our knowledge, this is the first reported case of an anastomosis between an extracranial C1/2-origin PICA and the V4 segment of the VA diagnosed by MRA. Although a tiny anastomosis between these arteries may be detected by catheter angiography or cadaveric dissection, it may not be visualized on MRA because of its limited spatial resolution. In the event of occlusion of one channel of the arterial ring, the other channel and the anastomotic artery may serve as important collateral pathways.",
-      "doi": "10.1007/s00276-026-04054-y",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43077026/",
-      "relevance": 0,
-      "matched": []
-    },
-    {
-      "pmid": "43075938",
-      "title": "Cellular composition and morphology of the human nasal epithelium in the superior turbinate.",
-      "journal": "Anatomical record (Hoboken, N.J. : 2007)",
-      "journal_issn": "1932-8486",
-      "discipline": "anatomy",
-      "date": "2026-Nov-24",
-      "authors": "Daiana Yedgey, Victoria F Low, Maurice A Curtis",
-      "abstract": "The sense of smell is essential for environmental awareness, food safety, and quality of life, yet it is vulnerable to aging, environmental insults, viruses, and neurological disease. Our understanding of the cellular composition and morphology of the human nasal epithelium is heavily influenced by rodent studies or small biopsies from humans. The human nasal cavity contains three epithelial types: olfactory epithelium (OE), transitional epithelium (TE), and respiratory epithelium (RE). Epithelial types differ in the relative composition of olfactory sensory neurons (OSNs) and supporting cells. However, the intact human nasal mucosa has not been studied in detail. Here, we characterized the morphology of tissue from large en bloc specimens (>7 cm3) that included both cranial and facial aspects of the olfactory system of 13 embalmed human cadavers. Using histochemical stains, chromogenic and fluorescent immunohistochemistry with markers targeting cilia, sustentacular cells, basal cells, olfactory neurons, olfactory ensheathing cells, fibroblasts, and cell membranes, we assessed the epithelial morphology and continuity from OE through TE to RE. A custom image-analysis pipeline was developed to quantify epithelial thickness and delineate the epithelial subtypes. Our findings demonstrate distinct cellular compositions and structural organization across OE, TE, and RE, confirm variable OE thickness compared with RE, and highlight complex epithelial transitions not captured in small biopsies. This work provides an integrated anatomical and molecular characterization of the human nasal epithelium across its full anatomical extent, establishing a foundational reference for the study of aging, disease, and olfactory dysfunction.",
-      "doi": "10.1002/ar.70404",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43075938/",
-      "relevance": 4,
-      "matched": [
-        "morphology",
-        "anatomical"
       ]
     }
   ]
