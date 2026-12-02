@@ -1534,8 +1534,8 @@
     }
   ],
   "latest": {
-    "updated": "2026-12-01",
-    "updated_at": "2026-12-01 18:20",
+    "updated": "2026-12-03",
+    "updated_at": "2026-12-03 01:10",
     "raw_count": 300,
     "articles": [
       {
@@ -2384,6 +2384,27 @@
         ]
       },
       {
+        "pmid": "43118650",
+        "title": "Lower limb biomechanics in femoroacetabular impingement syndrome during walking and squatting: An updated systematic review and meta-analysis of spatiotemporal gait parameters.",
+        "journal": "Gait & posture",
+        "journal_issn": "0966-6362",
+        "discipline": "anatomy",
+        "date": "2026-Nov-26",
+        "authors": "Ángel González-De-La-Flor, Guillermo García-Pérez-De-Sevilla",
+        "abstract": "OBJECTIVE: To synthesize the evidence on lower limb biomechanics in individuals with femoroacetabular impingement syndrome (FAIS) during everyday functional tasks and to describe biomechanical outcomes after surgery during walking and squatting. METHODS: PubMed, Scopus, Web of Science, SPORTDiscus and CINAHL were searched (CRD42024602407). Studies reporting quantitative biomechanical outcomes in FAIS were included. Quality was assessed with design-specific adaptations of the Newcastle-Ottawa Scale and the Cochrane Risk of Bias 2 tool, and certainty of evidence with GRADE. Random-effects meta-analyses (Hedges' g) of spatiotemporal gait parameters compared untreated or preoperative FAIS with asymptomatic controls. RESULTS: Twenty-seven reports were included: 19 cross-sectional, six non-randomized longitudinal surgical cohorts and two secondary analyses of one randomized trial. Because reports may share participants, a unique participant total could not be established. Cross-sectional studies described recurrent but heterogeneous differences from asymptomatic controls in hip and pelvic kinematics, muscle force distribution and joint loading. Pooled estimates suggested lower walking velocity (k = 8; 152 FAIS, 139 controls; g = -0.54, 95% CI -1.16-0.09; I² = 83%) and shorter stride length (k = 4; 108 FAIS, 89 controls; g = -0.73, 95% CI -1.80-0.33; I² = 91%) in FAIS, but both were imprecise, heterogeneous and compatible with no difference. Patient-reported outcomes improved after surgery, whereas biomechanical changes were variable. Certainty of evidence was very low for observational outcomes and low for the randomized comparison of arthroscopy and physiotherapist-led care. CONCLUSIONS: Recurrent but heterogeneous biomechanical differences have been reported in FAIS during functional tasks, but their magnitude and clinical importance remain uncertain. Pooled spatiotemporal estimates did not exclude the absence of a difference. Improved patient-reported outcomes after surgery do not by themselves establish biomechanical recovery, and the postoperative course of biomechanics remains uncertain.",
+        "doi": "10.1016/j.gaitpost.2026.110717",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43118650/",
+        "relevance": 11,
+        "matched": [
+          "biomechanic",
+          "gait",
+          "muscle",
+          "joint",
+          "hip",
+          "kinematic"
+        ]
+      },
+      {
         "pmid": "43103400",
         "title": "Acute Metabolic Responses to High-Intensity Dragon Boat Competition in Elite Female Athletes: A Urine Metabolomics Study.",
         "journal": "International journal of sports physiology and performance",
@@ -2541,6 +2562,26 @@
         ]
       },
       {
+        "pmid": "43114024",
+        "title": "Associations of Lumbosacral Transitional Vertebral Phenotypes With Cervicothoracic and Thoracolumbar Segment Variants on Whole-Spine Computed Tomography.",
+        "journal": "Clinical anatomy (New York, N.Y.)",
+        "journal_issn": "0897-3806",
+        "discipline": "anatomy",
+        "date": "2026-Nov-30",
+        "authors": "Rukan Matsar Öz, Muhammed Akif Deniz",
+        "abstract": "We aimed to determine whether associations between lumbosacral transitional vertebral (LSTV) phenotypes and other spinal segment variants differ by C7 morphology and T12 versus L1 costal morphology on whole-spine CT. This retrospective single-center study included 1933 patients from 14,610 screened spinal CT examinations. Whole-spine enumeration assessed C7 morphology, Park-defined thoracolumbar transitional vertebrae (TLTV), level-specific T12 and L1 costal morphology, and rib-bearing segment count. Primary age- and sex-adjusted models compared structural LSTV (Castellvi II-IV or bilateral complete lumbarization; n = 293) with no LSTV (n = 1468); Castellvi Type I (n = 172) was analyzed separately. Structural LSTV was associated with cervical rib (adjusted odds ratio [aOR], 3.23; 95% CI, 1.73-6.00), Park-defined TLTV (aOR, 3.88; 95% CI, 2.95-5.11), T12 rib hypoplasia/aplasia (aOR, 6.18; 95% CI, 4.54-8.40), and L1 costal variant (aOR, 1.77; 95% CI, 1.19-2.65), but not with an elongated C7 transverse process. T12 rib hypoplasia/aplasia occurred in 43.9% of sacralization and 0% of lumbarization, whereas L1 costal variants occurred in 2.5% and 55.6%, respectively. Castellvi Type I showed a different pattern of associations. After exclusion of 16 bilateral complete lumbarization cases, the associations with the L1 costal variant and 13 rib-bearing segments were no longer significant, whereas the associations with cervical rib, Park-defined TLTV, T12 rib hypoplasia/aplasia, and 11 rib-bearing segments remained significant. Overall, associations of spinal segment variants differed by C7 morphology, thoracolumbar level, and lumbosacral phenotype. Despite similar overall Park-defined TLTV prevalence, sacralization and lumbarization showed markedly different level-specific costal patterns; Park-defined TLTV and T12/L1 costal phenotypes overlapped but were not interchangeable. These patterns support level-specific costal phenotyping and careful whole-spine enumeration while distinguishing numerical designation from broader regional morphologic identity.",
+        "doi": "10.1002/ca.70263",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43114024/",
+        "relevance": 10,
+        "matched": [
+          "spine",
+          "thoracic",
+          "lumbar",
+          "spinal",
+          "morphology"
+        ]
+      },
+      {
         "pmid": "43112801",
         "title": "Acute exercise couples circulating and cerebral lactate responses but dissociates cerebral lactate accumulation from relative FDG uptake.",
         "journal": "Journal of applied physiology (Bethesda, Md. : 1985)",
@@ -2655,26 +2696,6 @@
           "training",
           "athlete",
           "strength"
-        ]
-      },
-      {
-        "pmid": "43079905",
-        "title": "Dietary chlorogenic acid modulates lipid partitioning in yellow catfish (Pelteobagrus fulvidraco): enhancing intramuscular fat with reduced visceral deposition.",
-        "journal": "The British journal of nutrition",
-        "journal_issn": "0007-1145",
-        "discipline": "nutrition",
-        "date": "2026-Nov-25",
-        "authors": "Ying-Jia Chi, Meng-Ru Li, Heng-Yang Cui et al.",
-        "abstract": "Modern intensive aquaculture faces excessive lipid deposition, visceral fat accumulation compromises fish health and reduces yield. Strategic lipid repartitioning from visceral depots towards intramuscular fat may improve product quality and metabolic health. This study investigated the effects and mechanisms of chlorogenic acid (CGA) in modulating lipid partitioning in yellow catfish (Pelteobagrus fulvidraco). Fish were fed a control diet, high-fat diet (HFD), CGA diet or HFD supplemented with CGA (0·4 g·kg-1) for 8 weeks. Using MRI-based three-dimensional lipid quantification, we demonstrated that HFD preferentially increased inedible fat while reducing the proportional of lipid deposition in edible tissues, mainly muscle. In contrast, CGA supplementation significantly reduced visceral fat content and increased absolute amount and proportional distribution of lipid in muscle. Consistently, CGA significantly increased muscle TAG content, supporting enhanced neutral lipid accumulation in muscle. Meanwhile, CGA significantly increased PUFA levels in muscle lipids (P < 0·05), contributing to an improved n-3/n-6 PUFA ratio. Transcriptomic analysis revealed tissue-specific regulatory mechanisms: in visceral fat, CGA promoted lipolytic gene expression and suppressed lipogenic gene expression; in muscle, CGA activated pathways related to fatty acid elongation and TAG biosynthesis, accompanied by upregulation of pparγ and its target genes. These findings suggest that supplementation with 0·4 g·kg-1 CGA may modulate lipid partitioning in yellow catfish under the present experimental conditions, by reducing visceral lipid deposition while enhancing muscle lipid accumulation and quality, highlighting its potential as a nutritional approach to improve product value and metabolic health for this aquaculture species.",
-        "doi": "10.1017/S0007114526109568",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43079905/",
-        "relevance": 10,
-        "matched": [
-          "fat",
-          "diet",
-          "dietary",
-          "nutrition",
-          "supplement"
         ]
       },
       {
@@ -3212,27 +3233,6 @@
         ]
       },
       {
-        "pmid": "43079900",
-        "title": "Planetary Health Diet adherence only partially correlates with healthy eating principles in the European context.",
-        "journal": "The British journal of nutrition",
-        "journal_issn": "0007-1145",
-        "discipline": "nutrition",
-        "date": "2026-Nov-25",
-        "authors": "Agustin Ramiro Miranda, Joseph Meunier, Anant Jani et al.",
-        "abstract": "Dietary shifts towards more sustainable dietary patterns are increasingly encouraged to promote both human and environmental health. The Planetary Health Diet (PHD) offers a reference framework for such transitions; however, its correlation with diet quality across diverse European populations remains underexplored. This study aimed to assess the extent to which adherence to the PHD aligns with three principles of a healthy diet (i.e. adequacy, balance and moderation) across six European countries. Nationally representative dietary data (post-2013) from Estonia, France, the Netherlands, Portugal, Switzerland and the UK (n 12 641 adults) were harmonised to estimate food and nutrient intakes based on ≥2 non-consecutive 24-h recalls. Adherence to the PHD was evaluated using three indices: World Index for Sustainability and Health, EAT-Lancet Diet Index and EAT-Lancet Index. Nutrient adequacy was assessed using the mean probability of adequacy for eighteen micronutrients, while balance and moderation were evaluated according to established macronutrient, Na and saturated fat thresholds. Weighted multivariable regression models were applied to explore associations. Probabilities of nutrient adequacy varied by sex, age and country. Between-country differences in PHD adherence were observed across all three indices, with large within-country variability. In general, PHD adherence was associated with greater nutrient adequacy and better compliance with saturated-fat recommendations, but associations were weak and varied across countries, nutrients and PHD indices. These findings suggest that adherence to the PHD only partially reflects healthy eating principles in Europe, highlighting the need for considering regional dietary patterns and population-specific nutritional priorities when applying the PHD.",
-        "doi": "10.1017/S0007114526109556",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43079900/",
-        "relevance": 8,
-        "matched": [
-          "diet",
-          "nutrition",
-          "nutrient",
-          "fat",
-          "dietary",
-          "food"
-        ]
-      },
-      {
         "pmid": "42962273",
         "title": "Effect of Energy Restriction Combined with Probiotic Supplementation on Body Weight and Adiposity-Related Parameters in Adults with Overweight or Obesity: A Systematic Review and Meta-Analysis of Randomized Clinical Trials.",
         "journal": "Nutrition reviews",
@@ -3563,44 +3563,6 @@
           "diet",
           "dietary",
           "protein"
-        ]
-      },
-      {
-        "pmid": "43079901",
-        "title": "Complementary-feeding patterns, dietary diversity and linear growth among children aged 6-23 months in forty low- and middle-income countries.",
-        "journal": "The British journal of nutrition",
-        "journal_issn": "0007-1145",
-        "discipline": "nutrition",
-        "date": "2026-Nov-25",
-        "authors": "Zhixin Liu, Xing Lin Feng",
-        "abstract": "Dietary diversity is widely used to assess complementary-feeding quality, but it may not fully reflect variation in diet composition relevant to child growth. We aimed to identify complementary-feeding patterns across forty low- and middle-income countries, examine their correspondence with minimum dietary diversity (MDD) and assess their associations with child linear growth. We analysed nationally representative Demographic and Health Surveys conducted between 2015 and 2024. Latent class analysis of the eight WHO/UNICEF food groups identified feeding patterns among 165 348 children aged 6-23 months. MDD was defined as consumption of at least five of the eight food groups during the previous 24 h. Associations with length-for-age z-score (LAZ) and stunting were assessed using linear regression and modified Poisson regression with robust se, respectively. Four patterns emerged: Diverse (8·8 %), Dairy-oriented (27·5 %), Plant-forward (34·3 %) and Breastmilk-dominant (29·4 %), with prevalence varying across countries. Overall, 24·3 % met MDD. Among those who did not, 38·8 % were Breastmilk-dominant, 37·9 % Plant-forward and 23·3 % Dairy-oriented. Compared with Diverse, Plant-forward and Breastmilk-dominant patterns were associated with lower LAZ and higher stunting prevalence. Dairy-oriented did not differ detectably in either outcome despite lower MDD attainment. These findings indicate that MDD non-attainment encompasses distinct dietary compositions with different growth associations. Pattern-based assessment could complement MDD monitoring by distinguishing the forms of complementary feeding underlying low dietary diversity.",
-        "doi": "10.1017/S0007114526109490",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43079901/",
-        "relevance": 7,
-        "matched": [
-          "diet",
-          "dietary",
-          "food"
-        ]
-      },
-      {
-        "pmid": "43079783",
-        "title": "Randomised arachidonic acid and DHA supplementation in very preterm infants: evidence for incorporation into plasma lipids using the natural abundance variation of 13C.",
-        "journal": "The British journal of nutrition",
-        "journal_issn": "0007-1145",
-        "discipline": "nutrition",
-        "date": "2026-Nov-25",
-        "authors": "Virgilio Carnielli, Anna Sartori, Ariadna Witte Castro et al.",
-        "abstract": "The objective was to test the bioavailability of long-chain PUFA (LCPUFA) supplements containing arachidonic acid (ARA) and DHA using 13C natural variation of dietary lipids. Thirty-three preterm infants were studied: 12 on standard of care (SOC) without LCPUFA supplements and twenty-one received LCPUFA supplements. Of the supplemented infants, ten received ARA120 (ARA 120 mg/kg body weight (bw) and DHA 60 mg/kg bw), and eleven ARA160 (ARA 160 mg/kg bw and DHA 80 mg/kg bw). Supplementation started as soon as enteral nutrition was tolerated and continued until 36 weeks Post Menstrual Age (PMA); median [Q1, Q3] supplementation days 46 [39, 63]. Plasma phospholipid (PL) fatty acids were measured by GC and isotope ratio MS. The 13C:12C ratio(δ13C) of the LCPUFA supplements was different from the infants' plasma baseline (-12·7 v - 29·0 for ARA and -11·2 v - 28·0 for DHA). At baseline, no differences in PL-DHA or PL-ARA δ13C were observed among study groups. At 36 weeks' PMA, PL-ARA mol% was higher in ARA160 than ARA120, and both exceeded SOC. PL-DHA mol% was higher in ARA160 than in ARA120 and SOC, while ARA120 did not differ significantly from SOC. Supplement-derived ARA represented 55·7 ± 12·9% of the plasma PL ARA pool in ARA120 v 59·1 ± 15·5% in ARA160 (P = 0·127), and supplement-derived DHA was 42·3 ± 11·1% v 48·3 ± 15·5%, respectively (P = 0·054), for plasma PL DHA. We conclude that LCPUFA supplementation increased plasma PL ARA and DHA mol% values. Natural abundance showed that by 36 weeks PMA, 40 to 60 % of PL LCPUFA was derived from the supplement.",
-        "doi": "10.1017/S0007114526108514",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43079783/",
-        "relevance": 7,
-        "matched": [
-          "supplement",
-          "nutrition",
-          "fat",
-          "diet",
-          "dietary"
         ]
       },
       {
@@ -3966,6 +3928,65 @@
           "hip",
           "skeletal",
           "sports"
+        ]
+      },
+      {
+        "pmid": "43118760",
+        "title": "Anterior trunk leaning increases in recreational but not competitive male runners during a near-maximal 10-km run but is not associated with positive joint work redistribution.",
+        "journal": "Journal of biomechanics",
+        "journal_issn": "0021-9290",
+        "discipline": "anatomy",
+        "date": "2026-Nov-30",
+        "authors": "Luca Braun, Carlo von Diecken, Laila Sikeler et al.",
+        "abstract": "During prolonged running, changes in anterior trunk leaning (ATL) may influence joint work redistribution and differ between recreational and competitive runners. This secondary analysis examined changes in ATL and lower limb joint work during a near-maximal 10-km run and associations between ATL changes and joint work redistribution. Twenty-five male runners (13 recreational [RR], 12 competitive [CR]) completed a near-maximal 10-km treadmill run. ATL and sagittal-plane ankle, knee, and hip joint work were analyzed. Cumulative joint work accounted for the number of strides required to cover 1000 m. From 1 to 10 km, ATL increased in RR (+1.27°; p = 0.001), with no evidence of change in CR (+0.06°; p = 0.872; Distance × Group, p = 0.028). Cumulative positive ankle work decreased (RR: -7.9%; CR: -4.4%), whereas knee (RR: +3.7%; CR: +5.3%) and hip work increased (RR: +9.6%; CR: +5.6%). Cumulative negative hip work increased only in RR (+12.2%). Positive joint work shifted from distal to proximal joints in both groups, with greater redistribution in RR (Distance × Group, p = 0.013). Across individuals, ATL changes were not associated with positive joint work redistribution (p = 0.489); an exploratory analysis suggested an association with negative joint work redistribution (p = 0.049), without evidence of a group interaction. Thus, ATL increased in recreational runners, but group differences cannot be separated from speed and duration. ATL changes were not associated with positive joint work redistribution. As this was a secondary analysis, statistical power to detect small associations may have been limited.",
+        "doi": "10.1016/j.jbiomech.2026.113716",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43118760/",
+        "relevance": 6,
+        "matched": [
+          "joint",
+          "hip",
+          "knee",
+          "ankle"
+        ]
+      },
+      {
+        "pmid": "43118759",
+        "title": "Neuromechanical coupling between ground reaction torque and distal kinematics in ballistic strikes: A Granger causality approach.",
+        "journal": "Journal of biomechanics",
+        "journal_issn": "0021-9290",
+        "discipline": "anatomy",
+        "date": "2026-Nov-30",
+        "authors": "Johan Robalino, Márcio Fagundes Goethel, João Paulo Vilas-Boas",
+        "abstract": "Ballistic strikes require integrating propulsive forces with distal stabilization, yet traditional zero-dimensional analyses assume simplified, unidirectional energy transfer. This study investigated directional neuromechanical coupling between distal kinematics (velocity, v) and support kinetics (net vertical ground reaction torque, Tz). Karate athletes (N = 12) performed maximal-velocity strikes across anterior-oriented (AOS), symmetrical lateral (SLS), and posterior-weighted stances (PWS) to manipulate inter-limb load distributions. Continuous trajectories were evaluated via one-dimensional Statistical Parametric Mapping (SPM1D, α = 0.05). Dynamic directional coupling was quantified using sliding-window Granger Causality, validated by a supermajority consensus algorithm. SPM1D identified significant suprathreshold clusters (p < 0.001), revealing severe kinetic limitations in SLS (peak Tz: 0.67 ± 0.24 Nm/kg; vmax: 5.96 ± 0.89 m/s) compared to AOS (peak Tz: 1.39 ± 0.73 Nm/kg; vmax: 6.41 ± 0.99 m/s), with PWS exhibiting intermediate mechanics (peak Tz: 0.85 ± 0.31 Nm/kg; vmax: 6.15 ± 0.74 m/s). Crucially, dynamic causal modeling revealed a temporally asymmetric, biphasic architecture. The pre-peak acceleration phase exhibited consistent ground-driven Bottom-Up dominance (Tz → v), reflecting anticipatory pelvic anchoring. Following peak velocity (∼49-50%), causality inverted to a Top-Down regime (v → Tz), demonstrating terminal deceleration is an active, effector-guided modulation of ground mechanics. The mechanically restricted SLS induced a fragmented causal profile with oscillatory bursts, contrasting with the sustained flow of AOS and the polarized interaction of PWS. These findings establish that ballistic neuromechanics operate as a highly structured, bidirectional causal interplay, providing a rigorous mathematical framework for evaluating kinetic chain integrity.",
+        "doi": "10.1016/j.jbiomech.2026.113714",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43118759/",
+        "relevance": 6,
+        "matched": [
+          "kinematic",
+          "kinetic",
+          "pelvic",
+          "athlete"
+        ]
+      },
+      {
+        "pmid": "43118758",
+        "title": "Running speed reorganizes lower-limb coordination patterns during stance: Vector coding and continuous relative phase analyses.",
+        "journal": "Journal of biomechanics",
+        "journal_issn": "0021-9290",
+        "discipline": "anatomy",
+        "date": "2026-Nov-30",
+        "authors": "Alethéa Gomes Nardini, Edinilson Bertoldo da Silva, Thiago Toshi Teruya et al.",
+        "abstract": "Running speed requires coordinated adaptations across lower-limb joints; however, how speed influences joint power-angle and inter-joint coordination during mechanically distinct stance subphases remains poorly understood. We examined lower-limb coordination during absorption and propulsion using three-dimensional kinematic and kinetic data from 31 runners on a treadmill at 2.5, 3.5, and 4.5 m/s from a public dataset. Modified vector coding quantified inter-joint angle-angle and joint power-angle coordination; joint power and angle were normalized before power-angle coupling calculation. Continuous relative phase (CRP) quantified the angle-power temporal relationship as mean absolute phase separation. Speed effects were examined using linear mixed-effects models with Holm adjustment. Increasing speed altered coordination differently across joints and stance subphases. During absorption, inter-joint coordination showed reduced in-phase and increased proximal-dominant modes, while ankle power-angle parallel coordination increased. During propulsion, parallel coordination increased at the hip and ankle but decreased at the knee. Mean absolute CRP showed no significant speed effect during absorption, whereas a significant joint × speed interaction occurred during propulsion, with decreasing phase separation at the hip and ankle and a descriptive increase at the knee. Overall, increasing running speed produced joint- and stance-phase-specific changes in lower-limb coordination. Vector coding revealed redistribution among coordination modes, while CRP identified joint-dependent changes in angle-power phase separation, particularly during propulsion. These complementary measures characterize distinct aspects of coordination adaptation to running speed.",
+        "doi": "10.1016/j.jbiomech.2026.113713",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43118758/",
+        "relevance": 6,
+        "matched": [
+          "joint",
+          "hip",
+          "knee",
+          "kinematic",
+          "kinetic",
+          "ankle"
         ]
       },
       {
@@ -4906,23 +4927,6 @@
           "hip",
           "morphology",
           "pain"
-        ]
-      },
-      {
-        "pmid": "43079789",
-        "title": "Association between maternal food addiction and anaemia among mothers and their children living in socially vulnerable situations.",
-        "journal": "The British journal of nutrition",
-        "journal_issn": "0007-1145",
-        "discipline": "nutrition",
-        "date": "2026-Nov-25",
-        "authors": "Luiz Gonzaga Ribeiro Silva-Neto, Risia Cristina Egito de Menezes, Thays Lane Ferreira Dos Santos et al.",
-        "abstract": "The objective of this study was to evaluate the association between food addiction (FA) and the presence of anaemia in mother-child pairs living in socially vulnerable situations. This population-based cross-sectional study was conducted in urban slums and communities in Maceió, Alagoas, Brazil, between 2020 and 2021. A total of 401 mother-child dyads (children aged 6-59 months) were evaluated. Children of both sexes were included. FA was identified using the mYFAS 2·0 questionnaire, validated for Portuguese. Anaemia was determined based on Hb concentration. Poisson regression models with robust variance estimates were used, adjusted for socio-demographic variables, nutritional status and lifestyle factors. The prevalence of maternal FA was 21·4 %, whereas anaemia was observed in 64·8 % of mothers and 50·1 % of children. The presence of maternal FA was associated with a 41 % higher prevalence of anaemia among women (prevalence ratio = 1·41; 95 % CI: 1·05, 1·89; p = 0·020) and a 25 % higher prevalence of anaemia among their children (prevalence ratio = 1·25; 95 % CI: 1·08, 1·46; p = 0·003). These findings highlight the potential relevance of behavioural factors related to eating in the context of anaemia among mothers and children living in socially vulnerable situations. Further longitudinal studies are needed to investigate the temporal relationship between maternal FA and anaemia in mothers and their children.",
-        "doi": "10.1017/S0007114526109337",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43079789/",
-        "relevance": 4,
-        "matched": [
-          "food",
-          "nutrition"
         ]
       },
       {
@@ -7422,5 +7426,5 @@
       }
     ]
   },
-  "built_at": "2026-12-01 10:20"
+  "built_at": "2026-12-02 17:11"
 }
