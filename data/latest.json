@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03",
-  "updated_at": "2026-12-03 01:10",
+  "updated": "2026-12-04",
+  "updated_at": "2026-12-04 05:17",
   "articles": [
     {
       "pmid": "42981778",
@@ -3175,6 +3175,24 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42823643/"
     },
     {
+      "pmid": "43125867",
+      "title": "Effects of physical exercise intervention on gait parameters in adult male inmates of a semi-open correctional facility.",
+      "journal": "Journal of biomechanics",
+      "journal_issn": "0021-9290",
+      "discipline": "anatomy",
+      "date": "2026-Nov-30",
+      "authors": "Jacek Wąsik, Michalina Błażkiewicz, Jakub Kacprzak et al.",
+      "abstract": "This study evaluated changes in gait parameters following a three-month supervised physical activity program among adult male inmates of a semi-open correctional facility. Forty-six participants initially enrolled, and complete post-pre data from 37 participants were included in the final analysis. Gait was assessed using the BTS G-Sensor inertial measurement system. Pre-post differences were examined using the Wilcoxon signed-rank test with Holm-Bonferroni correction. Effect sizes were quantified using matched-pairs rank-biserial correlation, and bootstrap 95% confidence intervals were calculated for relative percentage changes. Exploratory multiple linear regression and principal component analysis (PCA) were also performed. The largest changes were observed in the temporal parameters of the left lower limb. Left stance phase decreased from 59.1% (57.2-61.0) to 57.3% (56.2-58.8), whereas left swing phase increased from 40.9% (38.6-42.9) to 42.7% (41.2-43.8). Unadjusted analyses indicated differences in both parameters (p = 0.01 and p = 0.02, respectively), with matched-pairs rank-biserial correlations of - 0.45 and 0.41, respectively. However, none of the gait parameters remained statistically significant after Holm-Bonferroni correction. Regression analyses revealed no significant associations between age, body mass, height, and changes in the selected gait parameters. PCA, based on changes in left stance phase, symmetry coefficient, and right Gait Quality Index, showed that the first component explained 63.9% of the total variance, while the first two components explained 88.0%. The findings suggest possible changes in temporal gait organization; however, given the absence of a control group and the lack of statistically significant results after correction, they should be interpreted as exploratory.",
+      "doi": "10.1016/j.jbiomech.2026.113711",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43125867/",
+      "relevance": 6,
+      "matched": [
+        "gait",
+        "exercise",
+        "physical activity"
+      ]
+    },
+    {
       "pmid": "43118760",
       "title": "Anterior trunk leaning increases in recreational but not competitive male runners during a near-maximal 10-km run but is not associated with positive joint work redistribution.",
       "journal": "Journal of biomechanics",
@@ -4909,23 +4927,6 @@
         "diet",
         "nutrition",
         "dietary",
-        "physical activity"
-      ]
-    },
-    {
-      "pmid": "43079909",
-      "title": "Cruciferous vegetable intake and dementia risk in community-dwelling Japanese people aged 40-74 years: a 13-year cohort study.",
-      "journal": "The British journal of nutrition",
-      "journal_issn": "0007-1145",
-      "discipline": "nutrition",
-      "date": "2026-Nov-25",
-      "authors": "Madoka Nishigawa, Yumi Watanabe, Kaori Kitamura et al.",
-      "abstract": "Cruciferous vegetables containing isothiocyanates and indoles have been suggested to be associated with a reduced risk of dementia, but supporting evidence is scarce. The present cohort study aimed to determine whether cruciferous vegetable intake is associated with dementia risk in middle-aged and older adults. Participants were 13 203 Japanese people aged 40-74 years. Data were collected using a self-administered questionnaire. The predictor was cruciferous vegetable intake, and the outcome was newly diagnosed dementia using the Long-Term Care Insurance database. Covariates included age, sex, marital status, education level, occupation, BMI, total physical activity, smoking, alcohol consumption, coffee/green tea consumption, energy-adjusted non-cruciferous vegetable, fruit, dairy products, and fish intake and disease history. Information on food intake was obtained with a validated FFQ, with adjustments made for energy using the residual method. Hazard ratios (HR) were calculated using a Cox proportional hazards model. The mean age of participants was 59·1 years (sd 9·3). During a mean follow-up of 13·3 years, 1048 cases of dementia were observed. Lower cruciferous vegetable intake was associated with a higher dementia risk (P for trend = 0·0127), with an increased risk in the lowest intake quartile (HR = 1·28, 95 % CI: 1·04-1·59) than in the highest quartile (reference) after adjustment for covariates, including non-cruciferous vegetable intake. This association tended to be stronger in the younger subgroup of <65 years (HR = 1·91, 95 % CI: 1·24-2·94) than in the older subgroup of ≥65 years (P for interaction = 0·0856). In conclusion, lower cruciferous vegetable intake is associated with an increased risk of dementia in middle-aged and older people.",
-      "doi": "10.1017/S0007114526109477",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43079909/",
-      "relevance": 2,
-      "matched": [
-        "food",
         "physical activity"
       ]
     }
