@@ -385,6 +385,91 @@
         "nutrition",
         "food"
       ]
+    },
+    {
+      "pmid": "42458706",
+      "title": "Bite force estimates and morphological correlations of jaw muscles in parrots.",
+      "journal": "Anatomical record (Hoboken, N.J. : 2007)",
+      "journal_issn": "1932-8486",
+      "discipline": "anatomy",
+      "date": "2026-Dec",
+      "authors": "Ana Carolina L Faillace, Arin Berger, Marcelo Ismar S Santana et al.",
+      "abstract": "Parrots (Order: Psittaciformes) are renowned for their high bite force (BF) and morphological correlates thereof, including a highly mobile skull and two unique mandibular adductor muscles-m. pseudomasseter and m. ethmomandibularis, with the former being hypothesized to increase force output. High BF has been hypothesized to relate to their generally high seed and grain consumption. However, both in vivo and anatomical BF estimates for this group are limited, and the few empirical studies that exist found no relation between BF and diet in these birds. BF can be anatomically estimated via analysis of the physiological cross-sectional area (PCSA) of each masticatory muscle combined with biomechanical modeling of the skull. Simple single-joint models, based on mammalian mechanics, may not be adequate for application to the complex parrot skull. To this end, we performed sharp dissection and then used chemical digestion in nitric acid to collect masticatory muscle fiber data across a broad sample of 27 species. We then analyzed three biomechanical models of BF estimation as well as possible dietary correlates of the resulting estimates. Our results confirm that parrots do indeed have high BF abilities (up to 242 N in the largest species) and that muscle mass, PCSA, and BF scaled positively against body mass. As previously observed, dietary mechanical properties showed no significant correlation to BF. The two biomechanical models that reflect the more elaborate jaw movements possible in birds estimated greater BF than the simpler mammalian-like model and should be validated with future in vivo BF experiments.",
+      "doi": "10.1002/ar.70288",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42458706/",
+      "relevance": 6,
+      "matched": [
+        "muscle",
+        "joint",
+        "biomechanic",
+        "anatomical"
+      ]
+    },
+    {
+      "pmid": "43133786",
+      "title": "What Is Gape?",
+      "journal": "Journal of morphology",
+      "journal_issn": "0362-2525",
+      "discipline": "anatomy",
+      "date": "2026-Dec",
+      "authors": "R W P Kissane",
+      "abstract": "'Gape' is widely used to describe mastication, yet linear separation between landmarks and angular rotation of the mandible are geometrically distinct quantities. Using X-ray Reconstruction of Moving Morphology of a pig feeding I illustrates how marker placement can alter gape trajectories and estimated phase durations despite identical underlying jaw movements, demonstrating why linear measures cannot be assumed to represent mandibular pitch.",
+      "doi": "10.1002/jmor.70207",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43133786/",
+      "relevance": 1,
+      "matched": [
+        "morphology"
+      ]
+    },
+    {
+      "pmid": "43132076",
+      "title": "Quadriceps Size, Contractile Function, and Tissue Quality in a Transgender Man Compared to Cisgender Controls Following Unilateral Lower Limb Suspension.",
+      "journal": "Journal of applied physiology (Bethesda, Md. : 1985)",
+      "journal_issn": "8750-7587",
+      "discipline": "physiology",
+      "date": "2026-Dec-03",
+      "authors": "Jack McArdle, Jordan Hughes, Masafumi Uchiumi et al.",
+      "abstract": "UNLABELLED: Despite efforts to diversify spaceflight crews, microgravity-induced muscle remodeling in transgender people has not been characterized. PURPOSE: To compare quadriceps strength, morphology and contractile function pre- and post-unilateral lower limb suspension (ULLS) in a transgender man (TGM) with cisgender controls. METHODS: Seven cisgender women (CW), five cisgender men (CM), and one TGM taking gender affirming hormone therapy (GAHT; 50mg·wk-1 testosterone cypionate) completed 13d ULLS using crutches and shoes including a 5cm stack on one side. Maximal voluntary isometric contraction (MVIC) and interpolated twitch (ITT) were completed pre- and post-ULLS. Bilateral MRI and diffusion tensor imaging (DTI; 21 six-mm slices) centered on the mid-femur were performed post-ULLS. Z-scores were used to compare TGM with cisgender controls. RESULTS: MVIC was lower and limb asymmetry was greater post- vs. pre-ULLS. Peak twitch torque (PTT) and twitch Rate of Torque Development (RTD) were not significantly different pre- vs. post-ULLS. MVIC, PTT, and RTD for TGM fell between those of CM and CW. Twitch potentiation responses were more comparable between TGM and CM than CW (PTT z-scores: 0.36 and 0.86; RTD z-scores: 0.57 and 1.20). Quadriceps cross-sectional area (CSA) was lower in the unloaded limb. Quadriceps CSA for TGM fell between those of CM and CW. TGM limb CSA asymmetry was more comparable to CM than CW proximally (z-scores: 0.65 and 1.39) and more comparable to CW than CM distally (z-scores: 0.93 and 2.17). DTI properties were not significantly different between limbs, but values for TGM were more comparable to CW than CM (z-scores: 0.16 vs. 0.77). CONCLUSIONS: The intermediate strength response in TGM may reflect influences of muscle morphology, potentiation, and tissue microstructure which may be differently affected by biological sex and GAHT.",
+      "doi": "10.1152/japplphysiol.90084.2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43132076/",
+      "relevance": 2,
+      "matched": [
+        "strength",
+        "hormone"
+      ]
+    },
+    {
+      "pmid": "43132043",
+      "title": "Hepatic stellate cell deletion of RECK exacerbates western diet feeding-induced MASH in mice.",
+      "journal": "American journal of physiology. Endocrinology and metabolism",
+      "journal_issn": "0193-1849",
+      "discipline": "physiology",
+      "date": "2026-Dec-03",
+      "authors": "Taylor J Kelty, Ryan J Dashek, Alexa A Krause et al.",
+      "abstract": "Metabolic dysfunction-associated steatotic liver disease (MASLD) is the leading cause of chronic liver disease in the United States, with prevalence continuing to rise alongside obesity, metabolic dysfunction, and type 2 diabetes. Effective therapies to prevent or reverse disease progression remain limited. Reversion Inducing Cysteine Rich Protein with Kazal Motifs (RECK), an extracellular matrix regulator, has emerged as a key modulator of hepatic inflammation and fibrosis. We previously demonstrated that hepatocyte-specific RECK overexpression protects against Western diet (WD)-induced liver injury, whereas loss of hepatocyte-specific RECK exacerbates disease. Although RECK is highly expressed in hepatic stellate cells (HSCs), the predominant cell type driving fibrosis, the role of HSC-specific RECK in MASLD progression remains undefined. To address this, we generated a novel HSC-specific Reck knockout mouse model and complemented these studies with adenoviral RECK overexpression in primary murine HSCs to determine therapeutic efficacy. The Cre-lox-mediated Reck deletion in HSCs exacerbated WD-induced histological and molecular markers of inflammation and fibrosis and enhanced EGFR signaling. In contrast, RECK overexpression in primary HSCs attenuated HSC activation and reduced markers of fibrosis. Collectively, these findings identify a previously unrecognized, cell type-specific role for RECK in HSCs and support RECK induction as a promising therapeutic strategy to limit MASLD progression.",
+      "doi": "10.1152/ajpendo.90143.2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43132043/",
+      "relevance": 2,
+      "matched": [
+        "metabolic",
+        "injury"
+      ]
+    },
+    {
+      "pmid": "43133283",
+      "title": "Correction: Continuous mechanical compression-induced intervertebral disc degeneration and pain in the caudal spine in rats.",
+      "journal": "BMC musculoskeletal disorders",
+      "journal_issn": "1471-2474",
+      "discipline": "fascia",
+      "date": "2026-Dec-04",
+      "authors": "Fei Chen, Na Li, Junjie Pu et al.",
+      "abstract": "",
+      "doi": "10.1186/s12891-026-10722-2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43133283/",
+      "relevance": 2,
+      "matched": [
+        "pain"
+      ]
     }
   ]
 }
