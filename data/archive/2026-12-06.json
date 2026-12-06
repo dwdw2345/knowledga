@@ -1,0 +1,165 @@
+{
+  "updated": "2026-12-06",
+  "articles": [
+    {
+      "pmid": "43138901",
+      "title": "Spectral analysis of sensory system contributions to postural control in children with Charcot-Marie-Tooth disease.",
+      "journal": "Gait & posture",
+      "journal_issn": "0966-6362",
+      "discipline": "anatomy",
+      "date": "2026-Dec-03",
+      "authors": "F Varcin, M Martel, A Pouliot-Laforte et al.",
+      "abstract": "BACKGROUND: Children with Charcot-Marie-Tooth (CMT) disease often experience postural instability and an increased risk of falls compared with their peers, which may limit participation in physical activity and contribute to a more sedentary lifestyle. There is a need to better understand the underlying sources of instability in this population to develop and adapt effective rehabilitation strategies during childhood. This study aims to investigate the contribution of sensory systems in maintaining a quiet standing posture in children with CMT. METHOD: Stabilometric parameters were analysed in fifty-six children, divided into a typically developing (TD) group and a CMT group, under two conditions (eyes open and eyes closed). Power spectrum analysis was performed to evaluate postural sway within frequency bands commonly associated with visual (<0.3 Hz), vestibular (0.3-1 Hz), and somatosensory (1-3 Hz) control mechanisms RESULT: Children with CMT exhibited greater instability than their peers, as reflected by increased centre of pressure sway area and mean velocity. The magnitude of the power spectrum in both groups showed differences between conditions for low and medium frequencies in the anteroposterior direction, with only the CMT group showing a shift toward higher frequencies. Only the TD group showed differences in the mediolateral direction between low and medium frequencies without vision. CONCLUSION: Children with CMT demonstrate altered postural control compared with TD peers, characterised by greater instability and distinct frequency-dependent adaptations in centre of pressure oscillations. These findings suggest impaired sensory integration and reduced efficiency of sensory reweighting during quiet standing, particularly under reduced visual conditions.",
+      "doi": "10.1016/j.gaitpost.2026.110721",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138901/",
+      "relevance": 3,
+      "matched": [
+        "posture",
+        "physical activity",
+        "rehabilitation"
+      ]
+    },
+    {
+      "pmid": "43138900",
+      "title": "Gait variability during treadmill and overground concrete and grass running.",
+      "journal": "Gait & posture",
+      "journal_issn": "0966-6362",
+      "discipline": "anatomy",
+      "date": "2026-Dec-01",
+      "authors": "Ben D M Jones, Jon Wheat, Kane Middleton et al.",
+      "abstract": "BACKGROUND: Gait variability research has largely been limited to treadmill running despite differences in biomechanics between treadmill and overground running. Wearable devices enable the collection of stride-time and sacral acceleration gait variability measures during overground running. However, research comparing gait variability between running surfaces is sparse. RESEARCH QUESTION: What differences in running gait variability are observed between treadmill running and overground running on concrete and grass surfaces? METHODS: Thirty-one recreational runners completed running trials on a treadmill, an overground concrete course and an overground grass course. Stride times and sacral acceleration signals were obtained using Loadsol® insoles and Blue Trident IMUs. Stride-time variability was calculated using the coefficient of variation (CV) and detrended fluctuation analysis (DFA). Sacral acceleration regularity was quantified using sample entropy. Linear mixed effects models were used to estimate the effects of running surface and measurement device on these variability measures. RESULTS: Stride-time CV was greater during concrete (+0.347%, p < 0.001) and grass (+0.188%, p < 0.001) running compared to treadmill running. Stride-time DFA-α was lower during concrete running (-0.033, p = 0.005) but not different during grass running compared to treadmill running. Sacral acceleration sample entropy was greater during concrete running (+0.023, p < 0.001) but not different during grass running compared to treadmill running. The magnitude of these surface effects was typically small to moderate. SIGNIFICANCE: Gait variability measures collected from treadmill running should be generalised to overground running with caution. Furthermore, differences in gait variability between treadmill and overground running are specific to the variability measure and the running environment.",
+      "doi": "10.1016/j.gaitpost.2026.110722",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138900/",
+      "relevance": 4,
+      "matched": [
+        "gait",
+        "biomechanic"
+      ]
+    },
+    {
+      "pmid": "43138899",
+      "title": "A probabilistic framework for interpreting muscle activation timing in clinical gait analysis.",
+      "journal": "Gait & posture",
+      "journal_issn": "0966-6362",
+      "discipline": "anatomy",
+      "date": "2026-Dec-03",
+      "authors": "Ching Hang Chiu, Julie Stebbins, Amy Zavatsky et al.",
+      "abstract": "INTRODUCTION: Dynamic electromyography (EMG) during gait analysis is commonly interpreted by comparing muscle activation timing with reference onset-offset windows derived from healthy individuals. However, these fixed windows do not represent variability across reference participants or individual strides, potentially affecting recognition of atypical activation. This study introduces a probabilistic framework incorporating both sources of variability. METHODS: Lateral gastrocnemius and tibialis anterior EMG were analysed in 18 typically developing (TD) children and one child with cerebral palsy (CP), using 12 strides per participant. TD activation prevalence was calculated as the proportion of children showing activation in more than half of their strides at each gait-cycle timepoint. Active/inactive state agreement quantified the within-participant consistency of activation states across strides during stance and swing. Sensitivity analyses examined the effect of methodological choices on reference coverage (percentage of the gait cycle meeting a TD prevalence cut-off) and reclassification (regions flagged as potentially atypical by conventional timing bands but not the proposed framework). RESULTS: Of the activation timepoints identified as potentially atypical by conventional timing bands, 50% for gastrocnemius and 68% for tibialis anterior were not flagged by the proposed framework, reflecting activation also observed in TD children or inconsistently expressed across CP strides. Compared with TD, the CP case showed greater consistency in whether muscles were active or inactive across strides during stance (gastrocnemius: 0.97 vs TD IQR 0.67-0.81; tibialis anterior: 0.96 vs TD IQR 0.55-0.65), but lower agreement during swing (0.52 vs TD IQR 0.73-0.97 and 0.64 vs TD IQR 0.77-0.93, respectively). Activation thresholds and prevalence cut-offs influenced recognition of atypical activation, while fewer retained strides increased classification variability. Reference coverage remained relatively stable in leave-one-out analyses. CONCLUSION: The probabilistic framework complements conventional timing bands by incorporating reference variability and stride-to-stride activation consistency, although its clinical validity remains to be established.",
+      "doi": "10.1016/j.gaitpost.2026.110723",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138899/",
+      "relevance": 6,
+      "matched": [
+        "muscle",
+        "gait"
+      ]
+    },
+    {
+      "pmid": "43139011",
+      "title": "Home-based heat therapy in post-menopausal women with hypertension. II. Effect on peripheral vascular function.",
+      "journal": "Journal of applied physiology (Bethesda, Md. : 1985)",
+      "journal_issn": "8750-7587",
+      "discipline": "physiology",
+      "date": "2026-Dec-04",
+      "authors": "Rauchelle E Richey, Amy M Moore, Ysabella I Ruiz-Pick et al.",
+      "abstract": "Hypertension is a major risk factor for cardiovascular events that disproportionately affects post-menopausal women compared to men. Despite the widespread use of anti-hypertensive medications, blood pressure remains poorly controlled in many of these women. Hypertension and aging contribute to vascular dysfunction, further increasing cardiovascular event risk. Therefore, developing pragmatic alternative or adjuvant treatments to improve peripheral vascular function is critical to enhancing cardiovascular health in this population. We tested the hypothesis that compared with sham, home-based heat therapy would improve vascular function in post-menopausal women with hypertension. Women were randomly assigned to sham (N = 25) or heat therapy (N = 24). Participants immersed their lower legs (∼33 cm) in circulated water baths at either 42 °C (heat therapy) or 35 °C (sham) for 45 minutes, four times per week, for 8 weeks. Vascular function (arterial stiffness, flow-mediated dilation, post-occlusive reactive hyperemia, vasodilation following ischemic handgrip exercise, glyceryl trinitrate-mediated dilation, and cutaneous thermal hyperemia) were assessed pre and post intervention. All indices of vascular function did not differ across time for sham or heat therapy (P ≥ 0.07 for all). These findings suggest that home-based lower leg heat therapy does not improve vascular function in post-menopausal women with hypertension.",
+      "doi": "10.1152/japplphysiol.90356.2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139011/",
+      "relevance": 2,
+      "matched": [
+        "exercise"
+      ]
+    },
+    {
+      "pmid": "43139009",
+      "title": "AMPKα2β2γ3 activation is necessary for contraction-induced insulin sensitization of skeletal muscle.",
+      "journal": "American journal of physiology. Endocrinology and metabolism",
+      "journal_issn": "0193-1849",
+      "discipline": "physiology",
+      "date": "2026-Dec-04",
+      "authors": "Nicolai S Henriksen, Nicolas O Eskesen, Kohei Kido et al.",
+      "abstract": "BACKGROUND: Peripheral insulin resistance is a cornerstone of the etiology of various metabolic diseases. A single bout of exercise enhances muscle insulin sensitivity. The muscle-related molecular mechanisms underlying this phenomenon are not fully understood. Further, effective pharmacological agents that trigger the \"exercise-induced muscle insulin sensitization path\" are sought for. Here, we investigated the role of AMPKγ3 in the regulation of muscle insulin sensitivity by muscle contractions. METHODS: The hind limbs of anesthetized wild-type and AMPKγ3 knock-out (KO) mice were either subjected to electrically induced contractions or left as sham-operated controls. Upon contraction cessation, m. extensor digitorum longus (EDL) were excised and incubated in tissue baths to recover for three hours. Subsequently, submaximal insulin-stimulated muscle glucose uptake was quantified as a measure of insulin sensitivity and molecular signaling responses were profiled in EDL muscles from AMPKγ3 KO and wild-type muscle. RESULTS: Prior contraction increased the insulin sensitivity of EDL muscles from wild-type but not AMPKγ3 KO mice. Molecular signaling indicated that prior contraction potentiated insulin-stimulated phosphorylation of TBC1D4 Ser595 in an AMPKγ3-dependent manner. This site-specific regulation was further supported by significant correlations between changes in Ser595 phosphorylation and glucose uptake. CONCLUSION: AMPKγ3 is necessary for prior contractions to improve insulin sensitivity in EDL muscle. Activation of AMPKα2β2γ3 during contraction enhances subsequent insulin-stimulated phosphorylation of TBC1D4 to promote glucose uptake.",
+      "doi": "10.1152/ajpendo.90047.2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139009/",
+      "relevance": 4,
+      "matched": [
+        "exercise",
+        "metabolic",
+        "resistance"
+      ]
+    },
+    {
+      "pmid": "43139022",
+      "title": "Does Playing and Training at Different Altitudes Influence Match Physical Demands in Professional Football?",
+      "journal": "International journal of sports physiology and performance",
+      "journal_issn": "1555-0265",
+      "discipline": "physiology",
+      "date": "2026-Dec-03",
+      "authors": "Andrés López-Sagarra, Miguel Lorenzo-Martínez, Luis Suárez-Arrones et al.",
+      "abstract": "PURPOSE: This study aimed to examine whether match venue altitude was associated with match physical demands and to assess whether these associations differed according to the altitude of the players' training environment in professional football during official competition. METHODS: A total of 4914 individual match observations from 591 players competing in Mexico's top 2 professional leagues were analyzed. Match physical demands were tracked with 10-Hz Global Navigation Satellite System units and categorized into sea level (SL; <500 m), low altitude (LA; 500-2000 m), and moderate altitude (MA; 2000-3000 m). Total distance, moderate-speed running, high-speed running (HSR), high-intensity accelerations and decelerations, and player load were analyzed using linear mixed models adjusted for contextual factors (ie, match location, outcome, ball possession, and effective playing time). RESULTS: Matches played at MA showed lower total distance, moderate-speed running, HSR, high-intensity accelerations and decelerations, and player load than those played at SL (all P < .001, effect size = 0.24-0.66) and lower moderate-speed running, HSR, high-intensity accelerations and decelerations, and player load than those played at LA (all P < .001, effect size = 0.30-0.48). Among SL-trained players, total distance and HSR were lower at MA than at SL (P ≤ .001, effect size = 0.45-0.58), whereas these differences were not observed among MA-trained players. CONCLUSIONS: Overall, these findings suggest that altitude is associated with lower match physical demands, with the clearest reductions emerging above 2000 m. These findings support further investigation of altitude-specific preparation strategies for teams competing at MA.",
+      "doi": "10.1123/ijspp.2026-0326",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139022/",
+      "relevance": 6,
+      "matched": [
+        "training"
+      ]
+    },
+    {
+      "pmid": "43139020",
+      "title": "3000-m Race Speed Is Equivalent to Peak Treadmill Speed But Overestimates Maximal Aerobic Speed in National-Level Male Distance Runners.",
+      "journal": "International journal of sports physiology and performance",
+      "journal_issn": "1555-0265",
+      "discipline": "physiology",
+      "date": "2026-Dec-03",
+      "authors": "Lorenzo Budel, Francesca Nardello, Samuel D'Emanuele et al.",
+      "abstract": "PURPOSE: Laboratory- and race-derived speeds are commonly used to prescribe aerobic training in runners, yet they may differ in the relative contribution of aerobic and anaerobic energy systems. This study compared 3000-m race speed (s3K) with maximal aerobic speed (MAS) and peak treadmill speed (vPeak) in national-level male distance runners and examined whether these relationships differed between middle- and long-distance runners. METHODS: Thirty male runners completed an official indoor 3000-m race, and a laboratory visit within 14 days. MAS and vPeak were determined during an incremental treadmill test. Athletes were analyzed as a whole sample and then stratified by competitive profile (middle distance, n = 14; long distance, n = 16). Agreement between s3K and laboratory-derived speeds was assessed using 2 one-sided tests of equivalence (bounds: ±0.6 km·h-1) and Bland-Altman analyses; subgroup differences in discrepancy were tested with mixed analysis of variance. RESULTS: In the whole sample, MAS was not equivalent to s3K (bias: -1.04 km·h-1; 90% CI of mean difference: -1.25 to - 0.82; 95% limits of agreement: -2.37 to 0.30 km·h-1), whereas vPeak was equivalent to s3K (bias: -0.05 km·h-1; 90% CI, -0.15 to 0.06; 95% limits of agreement: -0.69 to 0.60 km·h-1). MAS discrepancy was greater in middle-distance than long-distance athletes (mean difference: 1.08 km·h-1, 95% CI, 0.64 to 1.51; P < .001), whereas vPeak discrepancy did not differ between groups (P = .492). CONCLUSIONS: s3K should not be used as a direct surrogate for MAS, particularly in middle-distance runners, because it may lead to overly intense aerobic interval prescription. Coaches should select the reference metric according to the training objective and the athlete's profile.",
+      "doi": "10.1123/ijspp.2026-0202",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139020/",
+      "relevance": 7,
+      "matched": [
+        "aerobic",
+        "training",
+        "anaerobic",
+        "athlete"
+      ]
+    },
+    {
+      "pmid": "43139178",
+      "title": "Multi-metabolite scores of dietary fiber intake and associations with liver cancer risk: a metabolomic study and nested case-control analysis.",
+      "journal": "The American journal of clinical nutrition",
+      "journal_issn": "0002-9165",
+      "discipline": "nutrition",
+      "date": "2026-Dec-04",
+      "authors": "Fiona C Malcomson, Sang Kyu Lee, Cody Z Watling et al.",
+      "abstract": "BACKGROUND: Higher self-reported dietary fiber intake has been associated with lower liver cancer risk. OBJECTIVES: We aimed to identify objectively measured multi-metabolite scores of dietary fiber intake and to estimate associations with liver cancer risk. METHODS: Serum metabolites were measured in 702 Interactive Diet and Activity Tracking in AARP (IDATA) participants using ultrahigh-performance liquid chromatography with tandem mass spectrometry. Least Absolute Shrinkage and Selection Operator (LASSO) regression was used to construct multi-metabolite scores for total, soluble, and insoluble fiber intake, collected using the Diet History Questionnaire II, in the training set (80% of data); prediction performance was evaluated in the testing set (20%). Multi-metabolite scores were applied to pre-diagnostic serum metabolite data from 749 cases and 749 matched controls from prospective cohort studies in the Liver Cancer Pooling Project (LCPP). Multivariable-adjusted conditional logistic regression was used to estimate odds ratios (ORs) and 95% CIs for multi-metabolite score tertiles and incident liver cancer. RESULTS: For total, soluble, and insoluble fiber multi-metabolite scores, 20, 4, and 24 metabolites were selected, respectively. Correlations between self-reported fiber intake and multi-metabolite scores in training and testing sets were 0.62 and 0.61 for total, 0.70 and 0.69 for soluble, and 0.62 and 0.58 for insoluble fiber intake, respectively, in IDATA. Within the LCPP, participants in the highest multi-metabolite score tertile had lower odds of developing liver cancer for total (ORT3vsT1:0.64; 95% CI:0.45-0.91), soluble (ORT3vsT1:0.57, 95% CI:0.39-0.83), and insoluble (ORT3vsT1:0.66; 95% CI:0.47-0.93) fiber. CONCLUSIONS: Multi-metabolite scores for fiber intake were inversely associated with liver cancer incidence in a large prospective analysis of US adults. TRIAL REGISTRATION: The IDATA Study is registered on ClinicalTrials.gov (NCT03268577): https://clinicaltrials.gov/study/NCT03268577.",
+      "doi": "10.1016/j.ajcnut.2026.101664",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139178/",
+      "relevance": 11,
+      "matched": [
+        "diet",
+        "dietary",
+        "fiber",
+        "training",
+        "performance"
+      ]
+    },
+    {
+      "pmid": "43140073",
+      "title": "Acute caffeine ingestion and reaction time-related cognitive performance in athletes: a systematic review and multilevel meta-analysis.",
+      "journal": "Journal of the International Society of Sports Nutrition",
+      "journal_issn": "1550-2783",
+      "discipline": "nutrition",
+      "date": "2026-Dec-30",
+      "authors": "Lele Yang, Zhikai Qin, Chengbin Wang et al.",
+      "abstract": "OBJECTIVE: This study aimed to systematically evaluate the effects of acute caffeine supplementation on reaction time-related cognitive performance in athletes and to explore potential moderators of these effects. METHODS: Following PRISMA guidelines, PubMed, Web of Science, Embase, and the Cochrane Library were systematically searched. Both randomized parallel-group controlled trials and randomized crossover trials comparing acute caffeine supplementation with placebo or control conditions without caffeine in athletes were eligible for inclusion. Reaction time was the primary outcome, and accuracy and task score were secondary outcomes. Three-level random-effects models were used to pool standardized mean differences (Hedges' g) while accounting for multiple effect sizes nested within studies. Heterogeneity was summarized using multilevel I2 and prediction intervals. Influence analyzes and study-level leave-one-out analyzes were conducted to assess robustness. Exploratory subgroup analyzes and separate univariable linear three-level meta-regressions were used to examine categorical and continuous moderators, respectively. The certainty of evidence was evaluated using the GRADE framework. RESULTS: Twenty-four studies were included. Caffeine was associated with shorter reaction time (SMD = -0.624, 95% CI -0.944 to -0.304, P < 0.001), although heterogeneity was substantial (total I2 = 84.9%; prediction interval, -2.093 to 0.844). Accuracy (SMD = -0.249, 95% CI -0.602 to 0.104, P = 0.162) and task-score estimates (SMD = -0.463, 95% CI -1.161 to 0.235, P = 0.168) were imprecise. Exploratory moderator analyzes did not provide consistent evidence of a dose-related pattern; although a dose-category subgroup difference was observed, continuous-dose meta-regression was not statistically significant. The certainty of evidence was very low for all outcomes. CONCLUSIONS: Acute caffeine ingestion may shorten reaction time in athletes, but the very low certainty and substantial heterogeneity limit confidence in this association and do not establish a consistent improvement in overall cognitive performance. Faster responses alone should not be interpreted as better decision-making, particularly given the imprecise estimates for accuracy and task performance. Future well-powered trials should use sport-specific tasks and assess reaction time and accuracy together.",
+      "doi": "10.1080/15502783.2026.2770929",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140073/",
+      "relevance": 10,
+      "matched": [
+        "caffeine",
+        "athlete",
+        "performance",
+        "supplement"
+      ]
+    }
+  ]
+}
