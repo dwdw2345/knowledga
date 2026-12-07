@@ -13,7 +13,7 @@
       "latest_articles": 237,
       "raw_articles": 300,
       "fascia_lines": 6,
-      "agent_drafts": 40
+      "agent_drafts": 46
     }
   },
   "disciplines": [
@@ -6862,8 +6862,93 @@
     ]
   },
   "agent_drafts": {
-    "updated": "2026-11-30 07:33",
+    "updated": "2026-12-07 11:54",
     "items": [
+      {
+        "pmid": "43111013",
+        "title": "Static foot morphology does not fully characterize gait biomechanics: Additional information from dynamic foot measures in children with flexible flatfoot.",
+        "discipline": "anatomy",
+        "principle": "在儿童柔韧性扁平足中，静态足形态指标（Foot Posture Index-6、舟骨高度）不能完全解释步态生物力学；动态足指标（舟骨下降、离地时后足外翻角）对踝跖屈力矩与踝正功率具有增量解释力。",
+        "mechanism": "舟骨下降增大反映内侧纵弓在负重下的动态塌陷，与更大的踝跖屈峰值力矩和踝正功率相关；离地时后足外翻增大与较小的髋内旋相关，提示足部动态运动学与近端关节力学存在关联。",
+        "evidence_level": "B",
+        "evidence_note": "横断面研究，224名6-12岁儿童（柔韧性扁平足157名，典型发育足67名）；组间足部测量差异显著但Holm校正后步态域差异不显著；动态指标对踝跖屈力矩（ΔR²=0.103）和踝正功率（ΔR²=0.077）有增量解释；摘要未报告纵向或干预数据。",
+        "application": "在儿童柔韧性扁平足的评估中，可能倾向于将动态足部测量（舟骨下降、离地后足外翻）与静态形态测量结合使用，而非仅依赖静态指标推断步态负荷。",
+        "counterexample": "当静态与动态足部指标高度一致或步态任务不涉及明显踝跖屈推进时，动态指标的增量信息可能不成立；摘要中组间步态域差异经校正后不显著，提示静态形态差异未必转化为步态差异。",
+        "confidence": 0.7,
+        "status": "draft",
+        "generated_at": "2026-12-07 11:54"
+      },
+      {
+        "pmid": "43103333",
+        "title": "Biomechanical impact of flexible flatfoot on lower limb function during countermovement jumping in children.",
+        "discipline": "anatomy",
+        "principle": "儿童柔韧性扁平足在反向纵跳中表现为跳跃高度降低、踝跖屈角速度与踝峰值功率下降以及前足/后足/拇趾活动受限，且跳跃表现与踝活动度相关而非与足弓塌陷严重度相关。",
+        "mechanism": "推进期踝跖屈角速度与踝功率降低提示踝关节推进能力受限；前足、后足与拇趾运动受限提示足部节段间活动减少；足部运动学改变相对程度大于近端关节，说明力学改变集中在足踝环节。",
+        "evidence_level": "B",
+        "evidence_note": "横断面研究，75名6-12岁儿童（柔韧性扁平足41名，典型发育足34名），三维运动分析与测力台；相关分析显示跳跃表现与足弓塌陷严重度无关而与踝活动度更相关；摘要未报告干预或纵向随访。",
+        "application": "对柔韧性扁平足儿童的运动训练，可能倾向于关注踝活动度与足部节段活动性，而非仅以足弓塌陷程度作为跳跃能力判断依据。",
+        "counterexample": "在非跳跃类或低冲击任务中，上述足踝推进受限模式可能不成立；摘要为横断面相关，不能推断因果关系。",
+        "confidence": 0.7,
+        "status": "draft",
+        "generated_at": "2026-12-07 11:54"
+      },
+      {
+        "pmid": "43085583",
+        "title": "Ultra-Endurance Exercise Modifies Microbiota-Associated Amino Acid Metabolites Concurrent with Signs of Gut Barrier Injury.",
+        "discipline": "nutrition",
+        "journal": "The Journal of nutrition",
+        "principle": "完成100英里超马拉松后，肠道菌群相关的芳香族氨基酸代谢产物谱发生改变（血清芳基乙酸类升高、芳基乳酸类降低，粪便色胺与吲哚升高而循环中降低），同时循环I-FABP与LPS-BP升高。",
+        "mechanism": "极端耐力运动后肠道上皮损伤标志物（I-FABP、LPS-BP）升高，伴随微生物芳香族氨基酸代谢向芳基乙酸/苯乙酸途径偏移及色氨酸衍生物在粪便与循环间的分布改变，提示肠道屏障损伤与微生物代谢改变同时发生。",
+        "evidence_level": "B",
+        "evidence_note": "单次超马拉松前后自身对照研究，2022年Western States Endurance Run参与者n=40，16S rRNA测序与靶向LC-MS；菌群α/β多样性未变；摘要为观察性前后比较，无法确定因果，且摘要末尾被截断。",
+        "application": "在超耐力运动营养策略中，可能倾向于关注肠道屏障保护与微生物代谢产物监测，而非仅关注菌群组成；具体营养干预需进一步研究。",
+        "counterexample": "在非极端耐力运动或较短距离运动后，该代谢产物与屏障标志物模式可能不成立；观察性设计不能排除饮食、脱水等混杂因素。",
+        "confidence": 0.55,
+        "status": "draft",
+        "generated_at": "2026-12-07 11:54"
+      },
+      {
+        "pmid": "42965620",
+        "title": "Neuromechanical associations in vertical jump adaptation after plyometric training: a multivariate meta-analysis.",
+        "discipline": "physiology",
+        "principle": "增强式训练可提高垂直跳表现、垂直刚度与跟腱刚度，但垂直刚度与垂直跳表现的关联方向随跳跃类型不同：反向纵跳为正相关（r=0.51），落地跳为负相关（r=-0.72）。",
+        "mechanism": "垂直刚度与跟腱刚度适应可能有利于依赖拉长-缩短周期的反向纵跳表现，但在以落地跳为代表的高冲击任务中，较高刚度可能与不同的力学需求相冲突，导致关联方向相反。",
+        "evidence_level": "A",
+        "evidence_note": "多变量meta分析，纳入29项随机对照试验，遵循PRISMA，使用GRADE评估证据确定性；跳跃类型对垂直刚度-跳表现关联的调节作用显著（p=0.003），干预时长调节不显著。",
+        "application": "在增强式训练计划设计中，可能倾向于根据目标跳跃任务（反向纵跳 vs 落地跳）区别看待刚度适应，而非将刚度提升视为对所有跳跃任务一致有益。",
+        "counterexample": "当跳跃任务不依赖拉长-缩短周期或干预时长差异较大时，刚度-表现关联可能不同；meta分析基于汇总数据，个体反应存在差异。",
+        "confidence": 0.8,
+        "status": "draft",
+        "generated_at": "2026-12-07 11:54"
+      },
+      {
+        "pmid": "42956284",
+        "title": "Dimensionality Reduction of Full-Body Strength-Power Metrics to Identify Distinct Strength Domains in Elite Rugby Union Athletes.",
+        "discipline": "physiology",
+        "principle": "在职业橄榄球运动员中，18项全身力量-功率测试指标可降维为6个力量域：上肢推、上肢拉、下肢等长、下肢动态、下肢反应性和相对力量域，共同解释上肢73%、下肢79%的方差。",
+        "mechanism": "等长域主要由100和200毫秒早期发力驱动而非峰值力；动态域由大重量深蹲速度定义并与反向纵跳高度呈反向关系，反映负荷-速度差异；反应性域由触地时间和反向纵跳深度塑造；相对域由落地跳高度和反向纵跳动量定义，体现体重对弹道力表达的影响。",
+        "evidence_level": "B",
+        "evidence_note": "探索性因子分析，20名职业男性橄榄球运动员完成4项上肢和5项下肢等长、动态与反应性力量测试；样本量小，仅限单一项目人群，摘要未报告信效度验证。",
+        "application": "在力量-功率测试组合选择中，可能倾向于按力量域而非单一测试覆盖不同维度，以减少冗余指标并针对特定域设计训练。",
+        "counterexample": "在非职业橄榄球人群或不同训练背景运动员中，因子结构可能不同；小样本探索性分析结果需验证性研究确认。",
+        "confidence": 0.6,
+        "status": "draft",
+        "generated_at": "2026-12-07 11:54"
+      },
+      {
+        "pmid": "42962457",
+        "title": "Transfemoral bone-anchored limbs alter joint-load-line offset during walking.",
+        "discipline": "anatomy",
+        "principle": "与接受腔假肢相比，股骨经骨锚定假肢（BAL）在步行支撑期使截肢侧地面反作用力线相对髋关节中心更偏内侧、完整侧更偏外侧。",
+        "mechanism": "地面反作用力线相对髋、膝关节中心的位置影响关节生物力学与动态稳定性；BAL改变假肢悬吊方式后，力线相对髋关节更靠近，可能减少额状面为髋稳定所需的代偿策略。",
+        "evidence_level": "B",
+        "evidence_note": "方便样本17名单侧股骨截肢者，在BAL植入前和植入后12个月两个时间点采集步行运动捕捉数据；样本量小、非随机，摘要未报告临床结局。",
+        "application": "在股骨截肢者的假肢选择与步态康复中，可能倾向于考虑BAL对力线偏移和额状面代偿策略的影响，而非仅关注接受腔适配。",
+        "counterexample": "在非步行任务、不同残肢条件或不同假肢对线参数下，力线偏移模式可能不同；小样本前后对照不能排除时间效应。",
+        "confidence": 0.6,
+        "status": "draft",
+        "generated_at": "2026-12-07 11:54"
+      },
       {
         "pmid": "43077359",
         "title": "Combined resistance and aerobic exercise in chronic kidney disease: An exploratory study of physical activity as a moderator of adaptations.",
@@ -7427,5 +7512,5 @@
       }
     ]
   },
-  "built_at": "2026-12-07 02:58"
+  "built_at": "2026-12-07 03:54"
 }
