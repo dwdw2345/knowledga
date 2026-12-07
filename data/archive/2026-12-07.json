@@ -1,0 +1,153 @@
+{
+  "updated": "2026-12-07",
+  "articles": [
+    {
+      "pmid": "42204577",
+      "title": "Morphofunctional effects of captivity on the microanatomy of the talus bone in a wild ungulate (Sus scrofa).",
+      "journal": "Journal of anatomy",
+      "journal_issn": "0021-8782",
+      "discipline": "anatomy",
+      "date": "2026-Dec",
+      "authors": "Roman Ocaña, Thomas Cucchi, Camille Bader et al.",
+      "abstract": "Captive environments induce plastic and adaptive phenotypic changes to the inner and outer anatomy of vertebrate bones. However, the respective effects of these changes are not well documented. This study examines the impact of captivity on the microanatomy of the talus, an ankle bone that lacks muscular attachment but is involved in supporting the body weight during locomotion. This study focuses on the wild boar (Sus scrofa) as a wild ungulate model and on an experimental setting through which these wild boars experienced different mobility patterns during their growth: 20 lived in their natural habitat, while 21 were born in the wild but raised in captivity, either in a large enclosure (10) or in a stable (11). We quantitatively investigated the microanatomical structure of their talus using 3D cartographies of compact bone thickness and five microanatomical parameters, while describing the distribution of compact bone and the trabecular network from the cartographies and virtual sections. While the absolute thickness of compact bone remains similar regardless of the mobility context, specimens that have been raised in captivity have tali with greater bone density and a tighter network of bone trabeculae but a lower relative maximum thickness of compact bone. Our results show that captivity induces a plastic response in the bone microanatomy, which could therefore serve as a valuable indicator of the early process of domestication of wild boars and, more generally, wild ungulates in the bioarchaeological records.",
+      "doi": "10.1111/joa.70181",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42204577/",
+      "relevance": 6,
+      "matched": [
+        "bone",
+        "muscular",
+        "ankle",
+        "anatomical"
+      ]
+    },
+    {
+      "pmid": "43142799",
+      "title": "Gait asymmetry in adolescents with idiopathic scoliosis during immersive virtual-environment treadmill walking: A three-dimensional gait analysis.",
+      "journal": "Gait & posture",
+      "journal_issn": "0966-6362",
+      "discipline": "anatomy",
+      "date": "2026-Dec-05",
+      "authors": "Baoai Wu, Qingke Li, Zhiqiang Xu et al.",
+      "abstract": "OBJECTIVE: To characterize gait asymmetry in adolescents with idiopathic scoliosis (AIS) during immersive virtual-environment (IVE) treadmill walking and to explore whether low interlimb asymmetry can coexist with bilateral differences in absolute gait mechanics. METHODS: Twenty AIS participants aged 10-18 years and 20 controls aged 10-18 years underwent three-dimensional gait analysis during self-selected-speed IVE treadmill walking. Mixed-effects models included participant random intercepts and centred walking speed. Unsigned asymmetry index (AI) values were recalculated from unrounded data, with Benjamini-Hochberg false-discovery-rate correction within analysis families. Stride length was omitted from the revised analysis because it is mathematically related to alternating step lengths; height-normalised step length was retained. RESULTS: Walking speed was similar between groups (AIS 1.091 ± 0.058 m/s; controls 1.098 ± 0.043 m/s; P = 0.646). The right knee valgus moment was lower in AIS (β = -0.0595 N·m/kg, 95% CI -0.0858 to -0.0333; P < 0.001; q = 0.000678). Other FDR-significant contrasts included lower ankle sagittal ROM bilaterally, lower left hip sagittal ROM, higher pelvic transverse ROM, lower right ankle dorsiflexion moment and lower hip abduction moments bilaterally. None of the 23 AI comparisons or Cobb-AI correlations survived correction. Bilateral lower knee valgus moments do not establish clinical abnormality or confirm symmetric pseudo-normalisation (SPN). CONCLUSION: Combining AI with bilateral absolute biomechanics may offer an exploratory framework. The data do not establish SPN as a confirmed pathological phenomenon. Larger independent studies using matched reference limits and waveform-based analyses are needed.",
+      "doi": "10.1016/j.gaitpost.2026.110726",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142799/",
+      "relevance": 8,
+      "matched": [
+        "gait",
+        "hip",
+        "knee",
+        "biomechanic",
+        "pelvic",
+        "ankle"
+      ]
+    },
+    {
+      "pmid": "43142750",
+      "title": "Modeling Marathon Performance on the Basis of Course and Weather: Evidence from the World Marathon Majors.",
+      "journal": "Journal of applied physiology (Bethesda, Md. : 1985)",
+      "journal_issn": "8750-7587",
+      "discipline": "physiology",
+      "date": "2026-Dec-05",
+      "authors": "Benedikt Meixner, Billy Sperlich",
+      "abstract": "Aim: To examine World Marathon Majors as natural experiments and quantify how environmental factors, course characteristics, and the modern marathon era after introduction of advanced footwear technology shape elite front-end marathon performance. Methods: Official race results, GPX-derived course characteristics, and reanalysis-based environmental data were analyzed for each sex and race-edition across six World Marathon Majors (Berlin, Boston, Chicago, London, New York, Tokyo). Performance was defined as winner, podium, top-5, and top-10 mean finishing times. Generalized additive models estimated associations between wet bulb globe temperature (WBGT), wind, precipitation, radiation, route characteristics, sex, and a post-2017 period indicator. Models were validated using grouped cross-validation and holdout testing at the race-edition level, with robustness assessed across outcome definitions, sexes, and selected sex interactions. Results: WBGT was the most consistent environmental predictor, with performance being best under cool-to-mild conditions and progressively slower as heat load increased. Route-aligned wind and precipitation also meaningfully predicted performance, whereas shortwave radiation showed less stable effects across outcomes. Course differences were evident across venues: the two higher-ascent courses were substantially slower than the other four, among which differences were small and narrowed with outcome depth. Sex-specific analyses revealed broadly similar patterns overall, with one exception: precipitation was associated with larger performance losses in women than men. Conclusion: World-class marathon performance reflects the interaction between athlete capacity and a course-environment system. Race-day environmental conditions, course characteristics, and post-2017 period are associated with when and how elite performance becomes visible. Record-level and Elite marathon times should therefore be interpreted within this context.",
+      "doi": "10.1152/japplphysiol.90261.2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142750/",
+      "relevance": 7,
+      "matched": [
+        "performance",
+        "athlete"
+      ]
+    },
+    {
+      "pmid": "43142749",
+      "title": "Lactational Metformin Exposure Programs Offspring Intestinal Microbiome.",
+      "journal": "American journal of physiology. Endocrinology and metabolism",
+      "journal_issn": "0193-1849",
+      "discipline": "physiology",
+      "date": "2026-Dec-05",
+      "authors": "Adala Sarayu, Ethridge Alexander D, Carlson Zach et al.",
+      "abstract": "Our previous studies demonstrated that exposing mouse dams to metformin during gestation programmed male and female offspring to be leaner with a higher proportion of small adipocytes in the perigonadal white adipose tissue. We found that as young adults, male but not female offspring, had an improvement in glucose tolerance and an increase in insulin secretion in response to glucose in vivo. In this study, we aimed to characterize changes in offspring intestinal microbiome composition, intestinal morphology, and related molecular markers following maternal metformin treatment during lactation and examine their associations with previously observed metabolic phenotypes. Using a C57BL/6 model, we administered metformin to dams from the day of delivery of a litter until postnatal day 21. We analyzed the stool microbiome of dams, neonates and adults to determine if there were changes in the intestinal microbiome that accompanied the altered metabolic phenotypes and found that metformin exposure programmed offspring to have a change in the stool microbiota. We also analyzed offspring intestinal gene expression and histopathology. In the metformin group, we found indications of improved intestinal health including increased villi length and a thickened mucus layer along with changes in tight junction gene expression. This data demonstrates long-term intestinal programming of offspring associated with maternal exposure to metformin during lactation and could provide an explanation for the protective metabolic phenotypes we observed in offspring.",
+      "doi": "10.1152/ajpendo.90204.2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142749/",
+      "relevance": 1,
+      "matched": [
+        "metabolic"
+      ]
+    },
+    {
+      "pmid": "43143119",
+      "title": "Egg Supplementation did not improve Fecal mRNA Markers of Intestinal Inflammation and Regeneration in Moderately Malnourished Children.",
+      "journal": "The Journal of nutrition",
+      "journal_issn": "0022-3166",
+      "discipline": "nutrition",
+      "date": "2026-Dec-05",
+      "authors": "Kevin B Stephenson, Alex Greenfeld, Michaela G Ryan et al.",
+      "abstract": "BACKGROUND: Environmental enteric dysfunction (EED) is characterized by intestinal inflammation and impaired barrier function. Eggs contain essential amino acids and bioactive compounds that may aid in gut repair. OBJECTIVES: This secondary analysis compared host intestinal mRNA expression while receiving either daily egg supplementation or corn flour. METHODS: Participants with moderate wasting received either 15 g/d whole egg powder or 15 g/d of isoenergetic corn flour placebo for 24 wk. All children received supplementary food for wasting, micronutrient supplementation, and malaria chemoprophylaxis. Fresh stool specimens were collected at 6, 12, and 24 wk after enrollment. Primary outcomes were seven fecal mRNA transcripts quantified by droplet digital PCR at wk 24. RESULTS: Of 461 children aged 6 to 30 mo enrolled in the parent trial, 192 (42%) were included in this sub-study (105 egg, 87 corn); 138 had stool samples available at wk 24 (69 per group). The difference in transcript expression, egg - corn (95% CI), for CDX1 was -0.006 (-0.016, 0.005), MUC12 0.038 (-0.088, 0.164), REG1A 0.010 (-0.041, 0.060), CD53 -0.011 (-0.063, 0.039), HLA-DRA 0.016 (-0.029, 0.064), S100A8 -0.022 (-0.773, 0.873) and TNF -0.003 (-0.010, 0.004). Egg supplementation did not alter expression of any of the seven fecal mRNA transcripts or composite regeneration or inflammation domain scores at 6, 12, or 24 wk. CONCLUSIONS: Egg powder supplementation for 24 wk did not alter fecal mRNA expression of intestinal regeneration or inflammation markers. These molecular findings are consistent with the observed absence of clinical benefit seen with egg supplementation. This trial was registered at clinicaltrials.gov as NCT06002438.",
+      "doi": "10.1016/j.tjnut.2026.101970",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143119/",
+      "relevance": 6,
+      "matched": [
+        "supplement",
+        "nutrient",
+        "amino acid",
+        "food"
+      ]
+    },
+    {
+      "pmid": "43143118",
+      "title": "Higher Dietary Manganese Intake Is Associated With Lower Odds of Stroke in Older US and Chinese Adults.",
+      "journal": "The Journal of nutrition",
+      "journal_issn": "0022-3166",
+      "discipline": "nutrition",
+      "date": "2026-Dec-05",
+      "authors": "Wenxin Li, Hao Liang, Lanlan Wu et al.",
+      "abstract": "BACKGROUND: Evidence on the association between dietary manganese intake and stroke among older adults remains limited and inconsistent. This study examined this association in older US and Chinese adults and explored whether it varied by cardiovascular-kidney-metabolic (CKM) syndrome status. METHODS: This study included 10,322 participants from the National Health and Nutrition Examination Survey (NHANES) and 3,378 participants from a community-based cohort in Shenzhen, China. Dietary manganese intake was assessed using two 24-hour dietary recalls in NHANES and a food frequency questionnaire in Shenzhen. Stroke history in NHANES was self-reported; incident stroke in Shenzhen was ascertained through the city surveillance system. Multivariable logistic regression, restricted cubic spline (RCS) models, and subgroup analyses were used to examine associations. RESULTS: In fully adjusted models, dietary manganese intake was inversely associated with stroke in NHANES (Q4 vs. Q1 OR = 0.660, P-trend < 0.001) and with incident stroke in Shenzhen (Q4 vs. Q1 OR = 0.611, P-trend = 0.025). RCS analyses indicated a nonlinear association in NHANES (P for nonlinearity = 0.005) and an inverse linear association in Shenzhen (P for overall association = 0.031). The association did not significantly differ by CKM status in Shenzhen (P for interaction = 0.643). Subgroup analyses showed modification by age and gender in NHANES, also by gender in CKM syndrome subgroup and BMI in without CKM syndrome subgroup. CONCLUSION: Higher dietary manganese intake was associated with lower odds of stroke in NHANES and lower odds of incident stroke in the Shenzhen cohort. These observational findings do not establish causality and require confirmation in further studies.",
+      "doi": "10.1016/j.tjnut.2026.101975",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143118/",
+      "relevance": 8,
+      "matched": [
+        "diet",
+        "dietary",
+        "nutrition",
+        "food"
+      ]
+    },
+    {
+      "pmid": "43143117",
+      "title": "Letter to Editor: Gaps in Maternal Nutrition Literacy in Rural Indonesia: Implications for Positive Feeding Practices and Stunting Prevention.",
+      "journal": "The Journal of nutrition",
+      "journal_issn": "0022-3166",
+      "discipline": "nutrition",
+      "date": "2026-Dec-05",
+      "authors": "Andi Ratu Boelqiah Assaad, Geby Lestari, Fatimah Karuniawati et al.",
+      "abstract": "",
+      "doi": "10.1016/j.tjnut.2026.101972",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143117/",
+      "relevance": 2,
+      "matched": [
+        "nutrition"
+      ]
+    },
+    {
+      "pmid": "43143547",
+      "title": "Enriched eggs as a sustainable approach to enhance omega-3 status in elite athletes.",
+      "journal": "Journal of the International Society of Sports Nutrition",
+      "journal_issn": "1550-2783",
+      "discipline": "nutrition",
+      "date": "2026-Dec-30",
+      "authors": "Matthew P Hooks, Sharon M Madigan, Frank Thielecke et al.",
+      "abstract": "BACKGROUND: Omega-3 (n-3) dietary intakes have consistently been shown to be insufficient in the athletic population. The current randomized controlled trial investigated n-3 enriched eggs as a food first strategy to improve elite athletes' n-3 status and subjective recovery-stress outcomes. METHODS: The current study investigated the impact of consuming n-3 enriched eggs on omega-3 index (O3I) and subjective recovery-stress scores (RESTQ-Sport-36). Seventeen elite athletes were randomly assigned to consume either fourteen n-3 enriched eggs weekly which equates to ~250 mg DHA daily (n = 8) or fourteen non-enriched eggs (n = 9) for eight weeks. RESULTS: The median O3I increased significantly in the n-3 enriched group (4.45% to 6.13%; p = 0.012; r = 0.89) whereas the non-enriched group experienced a non-significant decrease (4.91% to 4.72%; p > 0.05). There was a large inter-individual variability in the O3I response to the n-3 dose (range 0.74%-2.23%). Mean change in subjective total stress differed significantly (p = 0.03) between the n-3 enriched (-0.24 ± 0.30) and non-enriched groups (0.13 ± 0.28), however the small absolute change did not correspond to change in the overall Likert scale rating, indicating limited practical significance. CONCLUSIONS: The n-3 enriched eggs provide a feasible and practical food first approach for elite athletes looking to improve their O3I but are likely insufficient as a standalone strategy to achieve an optimal O3I (>8%) and elicit performance and recovery benefits. Additional dietary or supplemental sources of n-3 PUFA should be utilized to enable athletes to reach the desirable O3I and elicit n-3 specific recovery benefits.",
+      "doi": "10.1080/15502783.2026.2770960",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143547/",
+      "relevance": 11,
+      "matched": [
+        "omega-3",
+        "athlete",
+        "diet",
+        "dietary",
+        "supplement",
+        "food"
+      ]
+    }
+  ]
+}
