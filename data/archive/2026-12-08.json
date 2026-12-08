@@ -1,0 +1,445 @@
+{
+  "updated": "2026-12-08",
+  "articles": [
+    {
+      "pmid": "42452807",
+      "title": "Three-dimensional digital analysis of musteloid masticatory muscle architecture.",
+      "journal": "Anatomical record (Hoboken, N.J. : 2007)",
+      "journal_issn": "1932-8486",
+      "discipline": "anatomy",
+      "date": "2026-Dec",
+      "authors": "Cassidy E Davis, Edwin Dickinson, Madison Manzo et al.",
+      "abstract": "Masticatory muscle architectural properties (i.e., fascicle length [FL] and physiological cross-sectional area [PCSA]) relate to an animal's diet. However, the traditional gross dissection approach to evaluating them destroys the three-dimensional relationships between and within muscles. Recent advances in three-dimensional analytical approaches, particularly diffusible iodine-based contrast-enhanced computed tomography (DiceCT), have been used to evaluate, in primates, both traditional and in situ variables, including tortuosity and fascicular orientation-which can inform the interpretation of a muscle's position on the length-tension curve and its vector of pull, respectively. To evaluate this method's applicability in carnivorans, we used DiceCT to analyze the masticatory musculature of seven dietarily diverse members of the superfamily Musteloidea. Digitally reconstructed muscle masses corresponded to gross dissection values from conspecifics in all but one specimen, a discrepancy we attribute to intraspecific body size variation. Digitally derived FL and PCSA values also broadly agreed with previously reported dissection-based values. No architectural variables (FL, PCSA, or muscle mass) showed consistent correlations with diet in this small sample. As seen in primates, fascicular orientation revealed an anterior-vertical-posterior division among musteloid masseteric components. Tortuosity values also displayed functionally coherent trends: abductors exhibited the lowest tortuosity at occlusion, while the temporalis components showed the highest, aligning with hypothesized gape-dependent activation sequences, for example, the \"triplet\" motor pattern. These findings demonstrate that DiceCT reliably reproduces traditional architectural variables while revealing additional aspects of muscle structure that relate to important functional activation patterns supporting the broader utility of DiceCT for comparative musculoskeletal research across Mammalia.",
+      "doi": "10.1002/ar.70271",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42452807/",
+      "relevance": 5,
+      "matched": [
+        "muscle",
+        "hip",
+        "skeletal"
+      ]
+    },
+    {
+      "pmid": "43148225",
+      "title": "Multi-dimensional quantification of gait kinematics and kinetics in individuals with hemiplegia during exoskeleton-assisted training.",
+      "journal": "Journal of biomechanics",
+      "journal_issn": "0021-9290",
+      "discipline": "anatomy",
+      "date": "2026-Dec-01",
+      "authors": "Jing Li, Shuang Zhao, Zhikai Yu et al.",
+      "abstract": "Robot-assisted gait training generates dense joint angle and torque records, but how much of such records reflects the patient rather than the device is rarely examined. We retrospectively analysed hip and knee angle and torque signals (about 62.6 Hz) from 40 participants (8 neurologically intact controls, 12 with left and 20 with right hemiplegia) recorded during lower-limb exoskeleton-assisted training and compared 15 endpoints across groups. Joint kinematics were nearly identical: median range of motion differed by at most 0.53° at any joint (all p(FDR) ≥ 0.157), and signed left-right differences had the same sign in all 40 participants, including controls (hip +1.5 to +1.7°, knee -3.7 to -4.3°), indicating a device-related offset rather than a hemiplegia-specific asymmetry. Two endpoints survived correction, both larger in controls (p(FDR) = 0.001): the coefficient of variation of gait-cycle duration (2.08 ± 5.30 %, versus 0.12 ± 0.02 % and 0.12 ± 0.03 % in left and right hemiplegia) and the leave-one-out RMSE of individual curves from the group mean (1.52 ± 1.76°, versus 0.42 ± 0.18° and 0.43 ± 0.14°); both persisted without one irregular control. Cycle durations in patients were almost fixed, consistent with device-imposed timing. In an exploratory post-hoc analysis, hip torque amplitude was about 34 % higher in patients than in controls (17.2 ± 4.7 vs 12.8 ± 2.6 N·m; p = 0.011, not corrected across the main endpoint family). Under these conditions, exoskeleton-recorded joint angles carried little group-specific information, whereas torque amplitude is a candidate for prospective testing.",
+      "doi": "10.1016/j.jbiomech.2026.113718",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148225/",
+      "relevance": 15,
+      "matched": [
+        "kinematic",
+        "kinetic",
+        "gait",
+        "training",
+        "joint",
+        "hip"
+      ]
+    },
+    {
+      "pmid": "43148224",
+      "title": "Quantitative local assessment of CFD pressure dynamics in a robotic forearm-hand model of front crawl swimming.",
+      "journal": "Journal of biomechanics",
+      "journal_issn": "0021-9290",
+      "discipline": "anatomy",
+      "date": "2026-Dec-06",
+      "authors": "Mathias Samson, Raphaël Guignabel, Shigetada Kudo et al.",
+      "abstract": "We evaluated an unsteady Reynolds-averaged Navier-Stokes (URANS) volume-of-fluid (VOF) k-ω SST CFD model against dynamic pressure measurements from 24 piezoresistive sensors mounted on a robotic forearm-hand model of front crawl swimming. Nineteen kinematic conditions yielded 456 sensor-condition signal-to-signal comparisons stratified by surface, segment and angular window. Agreement was assessed using Pearson's r, Lin's concordance correlation coefficient (CCC), root mean square error (RMSE), normalised RMSE (NRMSE) and bias. Experimental repeatability was high (median NRMSErep = 5.4%), providing a benchmark against which CFD-experiment discrepancies were assessed. Agreement was strongly surface-dependent. Palmar agreement was highest on the hand (r = 0.719, CCC = 0.647, bias = - 15 Pa) and lower on the forearm (r = 0.526, CCC = 0.447, bias = - 16 Pa). Across conditions, agreement showed a strong descriptive association with the kinematic dimensionless ratio Vc/(Lω), higher at lower values, degrading as the ratio approached unity. A complementary analysis (multiple regression, partial correlation, additive-noise simulation) associated this dependence predominantly with the kinematic regime rather than a signal-to-noise artefact. Dorsal pressures were poorly reproduced, particularly on the forearm (r = 0.085): mean bias was + 298 Pa (hand) and + 255 Pa (forearm), with systematic underestimation of suction (> 90% of dorsal pairs) and phase-dependent disagreement at 40°-90°. These results support cautious use of the URANS-VOF model for palmar pressure timing analyses within the tested kinematic domain, but not for spatial interpolation across the segment or net-force estimation involving dorsal suction. This signal-to-signal framework is transferable to CFD evaluations in aquatic biomechanics.",
+      "doi": "10.1016/j.jbiomech.2026.113730",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148224/",
+      "relevance": 2,
+      "matched": [
+        "biomechanic",
+        "kinematic"
+      ]
+    },
+    {
+      "pmid": "43148223",
+      "title": "Neural network estimation of human cartilage properties from indentation testing.",
+      "journal": "Journal of biomechanics",
+      "journal_issn": "0021-9290",
+      "discipline": "anatomy",
+      "date": "2026-Dec-03",
+      "authors": "Nurkeldi Iznat, Elizabeth Clarke, Ashvin Thambyah et al.",
+      "abstract": "Optimization approaches combined with finite element simulations are traditionally used to estimate cartilage mechanical properties from experimental data; however, they may not identify the true material properties, e.g., a local optimization algorithm may yield a solution that depends on the initial guess. As an alternative method, a neural network-based framework was proposed in the present study for the estimation of cartilage material properties governed by a fibril-reinforced poromechanical model. Synthetic creep indentation data were generated using finite element simulations across a wide range of tissue properties and indentation geometries. Two sequence-based neural networks, long short-term memory and transformer architectures, were trained to map displacement-time or creep responses and geometric parameters to the underlying material properties. The trained models were then evaluated with experimental data of 146 human cartilage specimens from multiple joints including knee, elbow and finger joints. The material parameters thus obtained were examined by comparing the finite element simulated creep response to the experimental curve. When the discrepancy exceeded a predefined threshold, the simulated responses were incorporated as additional training data in a feedback loop to improve model predictions-This feedback process enabled sufficient training data to be established gradually from a relatively small initial dataset, which was particularly beneficial when computational demands were high. Both neural network models streamlined the extraction of cartilage properties from large experimental datasets by replacing traditional iterative curve-fitting procedures without requiring an initial guess selection, although the transformer demonstrated slightly superior performance.",
+      "doi": "10.1016/j.jbiomech.2026.113717",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148223/",
+      "relevance": 8,
+      "matched": [
+        "cartilage",
+        "joint",
+        "knee",
+        "elbow",
+        "training",
+        "performance"
+      ]
+    },
+    {
+      "pmid": "43148441",
+      "title": "Femoral derotation osteotomy is associated with greater improvement in pelvic asymmetry after equinus or equinovarus correction in unilateral cerebral palsy.",
+      "journal": "Gait & posture",
+      "journal_issn": "0966-6362",
+      "discipline": "anatomy",
+      "date": "2026-Dec-04",
+      "authors": "Mauro César de Morais Filho, Cátia M Kawamura, Marcelo H Fujino et al.",
+      "abstract": "BACKGROUND: Equinus correction (EC) and equinovarus correction (EVC) may influence pelvic asymmetry (PA) in unilateral cerebral palsy (CP). However, whether combined treatment including femoral derotation osteotomy (FDO) is associated with greater improvement in PA than foot correction alone remains unclear. RESEARCH QUESTION: Is foot correction combined with FDO associated with greater improvement in transverse-plane PA than foot correction alone in patients with unilateral CP? METHODS: We retrospectively reviewed patients with unilateral CP who underwent at least two gait analyses and received FDO, foot correction (EC/EVC), or both after the baseline assessment. The final cohort included 83 patients: 11 underwent FDO + EC, 14 had FDO + EVC, 24 received isolated EC, and 34 underwent isolated EVC. Baseline demographics, clinical and kinematic parameters were analyzed before and after intervention, and results were compared according to procedures performed. RESULTS: The reduction of PA in coronal plane (5.0° vs. 0.6°, p = 0.008), transverse plane PA (13.7° vs. 2.0°, p < 0.001) and internal hip rotation (IHR) in kinematics (15.6° vs. 5.3°, p = 0.001) was significantly greater when FDO was combined with EC and EVC versus isolated EC and EVC. Transverse plane PA and IHR reductions were similar between EC and EVC groups. When foot correction was performed without FDO, transverse plane PA decreased by 3.9° after EC and 0.7° after EVC (p = 0.330). After adjustment, combined treatment including FDO was associated with lower postoperative transverse-plane PA (β=-8.00°; p = 0.017) and coronal-plane PA (β=-4.08°; p = 0.009) but not mean IHR (β=-4.49°; p = 0.206). SIGNIFICANCE: Foot correction alone yielded limited PA improvement, whereas treatment including FDO was associated with greater improvement in appropriately selected children with unilateral CP. However, causal conclusions cannot be established because of the retrospective design and the substantial baseline differences between treatment groups.",
+      "doi": "10.1016/j.gaitpost.2026.110724",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148441/",
+      "relevance": 7,
+      "matched": [
+        "pelvic",
+        "hip",
+        "kinematic",
+        "gait",
+        "foot"
+      ]
+    },
+    {
+      "pmid": "42566134",
+      "title": "Understanding Anterior Cruciate Ligament Adaptation: Structural, Mechanical, and Healing Considerations.",
+      "journal": "Sports medicine (Auckland, N.Z.)",
+      "journal_issn": "0112-1642",
+      "discipline": "physiology",
+      "date": "2026-Dec",
+      "authors": "Oskar K Staniucha, Samantha M Birse, Daniel E Ferris et al.",
+      "abstract": "The anterior cruciate ligament (ACL) is both a passive stabiliser and an active mechanoresponsive tissue. Emerging evidence demonstrates that its morphology, material properties, and microstructure adapt to the mechanical milieu imposed by habitual activity, targeted exercise, and surrounding musculature. This narrative review synthesises animal and human evidence on ACL mechanobiology, highlighting how loading parameters, maturational timing, and neuromuscular context shape ligament structure, function, and injury risk. At the molecular level, the ACL responds to mechanical loading through differential collagen isoform expression, matrix remodelling, and angiogenic signalling. These processes are further modulated by sex and maturation, with males typically demonstrating greater upregulation of type I collagen, whereas females synthesise comparatively less. Regional vascularity also influences adaptive capacity, potentially constraining remodelling within the mid-substance, where injury most frequently occurs. Animal ligament research shows that endurance and resistance training can increase stiffness, tensile strength, and cross-sectional area, while human studies report ligament hypertrophy in athletes who begin high-load training during adolescence. Conversely, chronic underloading leaves the ACL undersized, whereas poorly directed or chaotic overload fosters micro-damage accumulation and fatigue failure. Integrating resistance training with variable and sport-specific movement practice enhances ligament resilience and reduces initial and reinjury risk. Collectively, the ACL should be regarded as a mechanoresponsive tissue the capacity of which is determined by the interplay of morphology, vascularity, mechanotransduction, sex, maturation, and load history. An integrated load-adaptation-injury framework is proposed to guide future research and optimise clinical prevention and rehabilitation strategies.",
+      "doi": "10.1007/s40279-026-02498-1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42566134/",
+      "relevance": 16,
+      "matched": [
+        "adaptation",
+        "exercise",
+        "training",
+        "strength",
+        "hypertrophy",
+        "endurance"
+      ]
+    },
+    {
+      "pmid": "43148921",
+      "title": "Distinct electrophysiological signatures reveal neuronal heterogeneity in the mouse fasciola cinereum.",
+      "journal": "The Journal of physiology",
+      "journal_issn": "0022-3751",
+      "discipline": "physiology",
+      "date": "2026-Dec-07",
+      "authors": "Salvatore Incontro, Lijun Guo, Miles Dryden et al.",
+      "abstract": "The fasciola cinereum (FC) is a small, conserved hippocampal subregion whose cellular properties remain poorly understood. Anatomically positioned between dorsal CA1 and the third ventricle, the FC receives diverse cortical and subcortical inputs but is often excluded from hippocampal circuit models. Here, we performed ex vivo whole-cell patch-clamp recordings in mouse hippocampal slices to define the intrinsic and synaptic properties of FC neurons. We found that FC neurons are electrophysiologically and morphologically distinct from neighbouring CA1 and CA2 pyramidal cells, exhibiting reduced intrinsic excitability and enhanced after-hyperpolarizations. These properties are strongly shaped by potassium conductances, with Kv2 (KCNB) and Kv7 (KCNQ) channels contributing to the suppression of firing. We found that FC neurons span a continuum of intrinsic excitability that is structured by variability in potassium channel-mediated conductances and is inversely coordinated with excitatory synaptic input, such that less excitable neurons receive stronger synaptic drive. Together, these findings establish a mechanistic framework in which intrinsic membrane properties and synaptic input are co-organized across the FC population, providing new insight into how this understudied hippocampal region may contribute to the regulation of neural excitability. KEY POINTS: The fasciola cinereum (FC) is a small and poorly understood hippocampal subregion that has recently been implicated in hippocampal-related function and seizure activity. Here we show that neurons in the FC are morphologically and functionally distinct from cells in neighbouring CA1 and CA2 hippocampal subregions, and find substantial physiological diversity of FC neurons, including differences in firing behaviour, membrane properties and intrinsic excitability. Pharmacological analyses show that Kv2 and Kv7 potassium channels play a key role in shaping the intrinsic properties of FC neurons. Less excitable FC neurons receive stronger excitatory synaptic input, revealing an inverse relationship between intrinsic membrane excitability and synaptic drive. These findings identify the FC as a physiologically specialized hippocampal subregion and provide a foundation for understanding its role in hippocampal function and neurological disease.",
+      "doi": "10.1113/JP291823",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148921/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43144985",
+      "title": "iTEPs: A potential window into cortical circuit dysfunction.",
+      "journal": "The Journal of physiology",
+      "journal_issn": "0022-3751",
+      "discipline": "physiology",
+      "date": "2026-Dec-06",
+      "authors": "Vaibhavi Guru, Nivethida Thirugnanasambandam",
+      "abstract": "",
+      "doi": "10.1113/JP292719",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144985/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43148773",
+      "title": "Acute e-cigarette aerosol effects on lung mechanics: Promising signal, but what must be resolved before it informs asthma counselling?",
+      "journal": "Experimental physiology",
+      "journal_issn": "0958-0670",
+      "discipline": "physiology",
+      "date": "2026-Dec-07",
+      "authors": "Usama Saarim, Hazrat Ali",
+      "abstract": "",
+      "doi": "10.1113/EP094589",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148773/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43148558",
+      "title": "Match-Running Activities Are Inappropriate Metrics to Assess Intervention Effectiveness in Team Sports.",
+      "journal": "International journal of sports physiology and performance",
+      "journal_issn": "1555-0265",
+      "discipline": "physiology",
+      "date": "2026-Dec-07",
+      "authors": "Daniel Bok, Martin Buchheit, Pavle Mikulić et al.",
+      "abstract": "BACKGROUND: The development of player-tracking technology led to an increase in studies performed under ecological conditions. As soccer is a highly complex activity, it precludes utilization of match-running activity data as valid indicators of physiological capacities and overall physical fitness rendering these variables inappropriate for evaluating the effectiveness of training or supplemental interventions. PURPOSE: This commentary highlights the lack of cause-and-effect relationship between match-running activities and physical capacity-because match running is primarily driven by tactical context, not physical fitness-by summarizing the current literature regarding validity, variability, usefulness, and sensitivity of match high-intensity running activity data. CONCLUSIONS: Physical fitness does not drive match running and it is not associated with match success. Due to this low content and construct validity high-speed running and sprinting cannot be used as indicators of physical fitness or to detect the effects of any intervention targeting physical capacity. While physical fitness underpins players' ability to execute game actions, improvements in physical fitness cannot be directly linked to match winning or losing through any simple cause-and-effect mechanism. Additionally, very high match-to-match variability of these variables is often much greater than the changes in physical capacities captured by the training intervention or supplementation, rendering their usefulness as marginal and sensitivity as poor. Standardized soccer game simulation protocols, while seemingly more ecologically valid, also lack content validity rendering their utilization for investigating intervention effectiveness limited as well. Therefore, basic physical tests are the best option for assessment of changes in physical fitness following an intervention.",
+      "doi": "10.1123/ijspp.2026-0444",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148558/",
+      "relevance": 5,
+      "matched": [
+        "sports",
+        "training",
+        "sprint"
+      ]
+    },
+    {
+      "pmid": "43148138",
+      "title": "Effects of Exercise Training Modalities on Cardiometabolic Risk Markers Associated with Metabolic Syndrome in Adult Women: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+      "journal": "Applied physiology, nutrition, and metabolism = Physiologie appliquee, nutrition et metabolisme",
+      "journal_issn": "1715-5312",
+      "discipline": "physiology",
+      "date": "2026-Dec-07",
+      "authors": "Gregg S Mallett, Antonella Schwarz, Alyssa Parten",
+      "abstract": "Metabolic syndrome (MetS) comprises a cluster of cardiometabolic abnormalities that increase the risk of cardiovascular disease and type 2 diabetes. This systematic review and meta-analysis compared the effects of combined training (CT), endurance training (ET), or resistance training (RT) on cardiometabolic risk markers associated with MetS in adult women. Electronic databases were searched for intervention studies published between 2005 and 2025 reporting pre- and post-intervention measurements of total cholesterol (TC), high-density lipoprotein cholesterol (HLD-c), low-density lipoprotein cholesterol (LDL-c), triglycerides (TGs), fasting glucose (FG), fasting insulin (FI), homeostatic model assessment of insulin resistance (HOMA-IR), glycated hemoglobin (HbA1c), or C-reactive protein (CRP) were eligible. Nineteen studies involving 701 women were included. Based on the studies reporting baseline characteristics, participants had a weighted mean age of 45.7 ± 9.6 years (n = 630), height of 161.5 ± 5.8 cm (n = 147), body mass of 63.8 ± 10.6 kg (n = 147), and body mass index of 28.6 ± 4.6 kg/m2 (n = 272). Combined training produced the most consistent improvements in cardiometabolic risk markers, particularly TGs (SMD = -0.95; 95% CI: -1.74 to -0.17; p < 0.01). Resistance training significantly reduced FG compared with control (SMD = -0.67, 95% CI: -0.98 to -0.36, p < 0.05), although between-study heterogeneity was moderate (I2 = 67%). Overall, structured exercise improves several cardiometabolic risk markers associated with metabolic syndrome in women, although the magnitude of benefit differs by exercise modality. This review was registered in the PROSPERO database (CRD42025642546).",
+      "doi": "10.1139/apnm-2026-0056",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148138/",
+      "relevance": 17,
+      "matched": [
+        "exercise",
+        "training",
+        "metabolic",
+        "endurance",
+        "resistance"
+      ]
+    },
+    {
+      "pmid": "43148836",
+      "title": "Combined fish oil and fermentable fiber supplementation substantially remodel the circulating lipidome in a randomized trial in older healthy adults.",
+      "journal": "The American journal of clinical nutrition",
+      "journal_issn": "0002-9165",
+      "discipline": "nutrition",
+      "date": "2026-Dec-07",
+      "authors": "Sandi L Navarro, Lisa Levy, Phoebe Woods et al.",
+      "abstract": "BACKGROUND: Dietary fiber and long-chain n-3 polyunsaturated fatty acids (PUFA) may influence pathways implicated in colorectal cancer (CRC) risk through complementary effects on host metabolism and gut ecology. However, evidence from controlled human interventions remains limited. METHODS: We conducted a randomized, controlled, crossover trial in 27 healthy adults aged 50-75 y, comparing 30 d of soluble corn fiber plus n-3 fatty acid-rich fish oil (SCF+FO) to a comparator (maltodextrin plus corn oil; MD+CO) on fasting plasma lipidomics and metabolomics profiles. There was a minimum of a 60-d washout period between interventions. Linear mixed models and complementary linear discriminant analysis were used to evaluate intervention effects, and lipid ontology facilitated biological insight. RESULTS: Of the 790 lipid species analyzed, 393 were statistically significantly different at a false discovery rate (FDR) <0.05. Concentrations of 7 of the 20 lipid classes were statistically significantly different, with ceramides [β (SE), -0.259 (0.034)], triglycerides [-0.457 (0.080)], phosphatidylcholines [-0.129 (0.034)], and phosphatidylethanolamines [-0.116 (0.038)] lower after the active intervention SCF+FO, and lactosylceramides [0.212 (0.043)], sphingomyelins [0.094 (0.027)], and hexosylceramides [0.121 (0.038)] higher. Of the 166 aqueous metabolites, five were significantly different (FDR<0.05) between interventions, with glucuronate, N-carbamoyl-β-alanine, and cholecalciferol higher after SCF+FO, and adenylosuccinate and phenylpyruvic acid lower. CONCLUSION: SCF+FO substantially remodeled the circulating lipidome, particularly triglycerides and sphingolipids involved in energy storage, inflammation, and insulin signaling. These findings provide novel evidence from a randomized controlled intervention that combined dietary fiber and n-3 PUFA induce broad changes in circulating lipid profiles, supporting further investigation of these dietary components as modifiable targets for cancer prevention. This trial was registered at clinicaltrials.gov as NCT04211766.",
+      "doi": "10.1016/j.ajcnut.2026.101665",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148836/",
+      "relevance": 8,
+      "matched": [
+        "supplement",
+        "fiber",
+        "fat",
+        "diet",
+        "dietary"
+      ]
+    },
+    {
+      "pmid": "43149125",
+      "title": "Letter to the Editor: Defining Eligibility and Nutrient Inadequacy in Adults Considered for Glucagon-Like Peptide-1-Based Antiobesity Therapy.",
+      "journal": "The Journal of nutrition",
+      "journal_issn": "0022-3166",
+      "discipline": "nutrition",
+      "date": "2026-Dec",
+      "authors": "Enda Jin",
+      "abstract": "",
+      "doi": "10.1016/j.tjnut.2026.101892",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43149125/",
+      "relevance": 2,
+      "matched": [
+        "nutrient"
+      ]
+    },
+    {
+      "pmid": "43148800",
+      "title": "Whole-body protein synthesis is similarly supported by yeast and whey proteins but not collagen hydrolysate: a randomized controlled trial.",
+      "journal": "The Journal of nutrition",
+      "journal_issn": "0022-3166",
+      "discipline": "nutrition",
+      "date": "2026-Dec-07",
+      "authors": "Sabrina Tzivia Barsky, Hugo J W Fung, Nabil Bosco et al.",
+      "abstract": "BACKGROUND: Yeast (Saccharomyces cerevisiae) is a model organism with nutritional benefits. Its support of whole-body protein synthesis in vivo and compared to animal-based protein is unclear. OBJECTIVE: To determine the effect of microbial protein (yeast) compared to a high (whey) and low (collagen) quality animal protein on whole-body protein synthesis using the indicator amino acid oxidation (IAAO) technique. METHODS: Thirteen healthy participants (M: n=6, 24±4 yr; F: n=7, 27±7 yr) consumed eight hourly yeast (Y), whey (W), or collagen (CH) protein beverages (0.9 g·kg-1·d-1) supplemented with L-[1-13C]phenylalanine in a randomized, crossover, counterbalanced design. Breath and urine were collected to measure fraction of expired 13CO2 (F13CO2) and [1-13C]Phe oxidation (PheOx). An a priori 20% noninferiority margin determined noninferiority of test protein to W control. Visual Analog Scales (VAS) assessed fullness and hunger. RESULTS: Protein source had no effect on F13CO2 (P=0.15) or PheRa (P=0.10). PheOx was greater in CH compared to Y (14.94±2.16 vs. 12.93±2.80 μmol·kg BM-1·h-1, P<0.05) and W (14.94±2.16 vs. 12.50±2.75 μmol·kg BM-1·h-1, P<0.05) with no significant difference between Y and W (P=0.59). CH was inferior to W (Δ[90% CI], 2.44 μmol·kg BM-1·h-1 [0.98, 3.90], P<0.05), with Y noninferior to W (0.44 μmol·kg BM-1·h-1 [-1.34, 2.21], P>0.99) compared to the 20% noninferiority margin (2.50 μmol·kg BM-1·h-1), while Y was superior to CH (-2.00 μmol·kg BM-1·h-1 [-3.01, -0.99], P<0.05). Protein source did not significantly influence satiety (P=0.32) or hunger (P=0.15). CONCLUSION: IAA-enriched W and Y protein similarly reduced PheOx compared to IAA-deficient CH, suggesting Y is noninferior to W in supporting whole-body protein synthesis. CLINICAL TRIAL REGISTRY: Registered retrospectively (NCT07148908) on August 22nd 2025; https://register. CLINICALTRIALS: gov/prs/beta/studies/S000FT0F00000024/protocol/protocolSummary.",
+      "doi": "10.1016/j.tjnut.2026.101973",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148800/",
+      "relevance": 6,
+      "matched": [
+        "protein",
+        "nutrition",
+        "supplement",
+        "amino acid"
+      ]
+    },
+    {
+      "pmid": "43148799",
+      "title": "Application of the precursor-product method to quantitate tryptophan metabolites in vivo.",
+      "journal": "The Journal of nutrition",
+      "journal_issn": "0022-3166",
+      "discipline": "nutrition",
+      "date": "2026-Dec-07",
+      "authors": "Nisha Pai, Mahroukh Rafii, Ilona Tkachyova et al.",
+      "abstract": "BACKGROUND: Tryptophan is an essential amino acid required for protein synthesis and the sole precursor for serotonin and kynurenine pathway metabolites. Imbalances in these metabolic pathways are linked to numerous physiological and pathological conditions. Previous studies have assessed these pathways, but no human study has simultaneously evaluated metabolites across both pathways in vivo using a stable isotope precursor-product approach. OBJECTIVE: To establish the feasibility of a stable isotope precursor-product approach for studying tryptophan metabolism in humans by quantifying L-[15N2]tryptophan and downstream metabolite enrichment in plasma and urine, and deriving plasma fractional synthesis rates (FSRs) and urinary fractional appearance rates (FARs). METHODS: Ten healthy adults (5 males; 20-42 years) consumed a complete liquid diet providing 8.0 mg/kg/day tryptophan after a 2-day adaptation to 1.0 g/kg/day protein. On day 3, participants received hourly isocaloric, isonitrogenous meals providing 1.0 g/kg protein over 8 hours. From meals 5-8, hourly oral doses of L-[15N2]tryptophan were administered. Blood and urine samples collected at baseline and over 2.5 hours after tracer administration. Enrichment of 15N2-tryptophan, 15N2-kynurenine, 15N-kynurenic acid, 15N-quinolinic acid, 15N2-serotonin and 15N-5-hydroxyindoleacetic acid (15N-5-HIAA) in plasma and urine were assessed by LC-MS/MS. Plasma FSRs and urinary FARs were calculated using the precursor-product method. RESULTS: Isotopic steady state in the tryptophan pool was achieved 150 min after tracer administration. Plasma enrichment of 15N2-kynurenine, 15N-kynurenic acid and 15N-quinolinic acid and urine enrichment of 15N-kynurenic acid, 15N-quinolinic acid and 15N-5-HIAA were successfully quantified. Mean (± SD) plasma FSRs were 10.0 ± 2.3%, 7.0 ± 1.8% and 3.5 ± 1.0% per hour for kynurenine, kynurenic acid and quinolinic acid, respectively. Mean (± SD) FAR in urine were 14.4 ± 3.05%, 2.5 ± 0.87% and 7.98 ± 1.3% per hour for kynurenic acid, quinolinic acid, and 5-HIAA, respectively. Plasma serotonin and 5-HIAA enrichment, and urinary kynurenine and serotonin enrichment were below detection limit. CONCLUSIONS: The stable isotope-based precursor-product method enables quantification of tryptophan metabolite synthesis and appearance rates across the kynurenine and serotonin pathways. This approach offers the ability to characterize dynamic tryptophan metabolism in health and disease. CLINICAL TRIAL REGISTRY NUMBER: NCT06551545; https://clinicaltrials.gov/study/NCT06551545?term=1000081438&rank=1.",
+      "doi": "10.1016/j.tjnut.2026.101971",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148799/",
+      "relevance": 4,
+      "matched": [
+        "protein",
+        "diet",
+        "amino acid",
+        "meal"
+      ]
+    },
+    {
+      "pmid": "43148798",
+      "title": "Fermented Foods and the Gut Microbiome: A Multi-Omics Perspective on Mechanisms and Health Outcomes.",
+      "journal": "The Journal of nutrition",
+      "journal_issn": "0022-3166",
+      "discipline": "nutrition",
+      "date": "2026-Dec-07",
+      "authors": "Anupam Prakash, Pratichi Singh",
+      "abstract": "Fermented foods occupy a peculiar position in nutrition science: they are among the oldest technologies in the human food supply, yet among the least standardized subjects of clinical research. Over the last decade, a large descriptive literature has linked fermented food consumption to gut microbiome variation, but much of it lumps fundamentally different exposures under a single label. This review critically examines how integrated omics approaches, including metagenomics, metabolomics, and host-side profiling, have advanced the understanding of fermented food-microbiome-host interactions. Mechanistic evidence is organized into three pathways defined by exposure origin: matrix-first effects, live-microbe-mediated effects, and metabolite and microbial-component (postbiotic-type) effects. The review states its literature-identification procedure, treats dietary-pattern and non-fermented studies as indirect evidence, and appraises studies by design and directness of exposure; it also evaluates the strengths and limitations of interventional evidence and the challenges of translating mechanistic findings into food-specific clinical outcomes. Integrated omics has improved the characterization of fermented food-microbiome interactions, but the strongest interventional observations-a dose-dependent increase in microbiota diversity and secondary decreases in circulating inflammatory proteins in a small two-arm diet trial, together with consistent gastrointestinal symptom relief in smaller trials-remain modest in scale and unconfirmed at scale. Interventional cardiometabolic evidence is thinner still: a randomized controlled trial of fermented vegetables in adults at increased cardiovascular risk found no significant changes in inflammatory biomarkers or microbial alpha diversity. Evidence for cardiometabolic and gut-brain effects remains mixed, with mechanistic support resting substantially on animal and in vitro studies and on indirect, non-fermented interventions. Importantly, fermented foods may retain biological activity even without viable microorganisms, highlighting the roles of food matrices and of microbial metabolites and components. Progress toward causal, food-specific health claims requires standardized exposure phenotyping, strain-resolved tracking of food-derived microorganisms, and preregistered multi-omics clinical trials.",
+      "doi": "10.1016/j.tjnut.2026.101974",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148798/",
+      "relevance": 7,
+      "matched": [
+        "food",
+        "nutrition",
+        "protein",
+        "diet",
+        "dietary"
+      ]
+    },
+    {
+      "pmid": "43148797",
+      "title": "Beyond Lean Mass: The Underappreciated Role of Skeletal Muscle in Physiological Resilience and Healthspan.",
+      "journal": "The Journal of nutrition",
+      "journal_issn": "0022-3166",
+      "discipline": "nutrition",
+      "date": "2026-Dec-07",
+      "authors": "Matthew J Lees, Stuart M Phillips",
+      "abstract": "Twenty years ago, Dr. Robert R. Wolfe proposed that skeletal muscle represented an underappreciated target tissue for promoting health and preventing disease. Since then, the importance of muscle to mobility, metabolic regulation, and responses to physiological stress has become increasingly apparent. Subsequent advances in measurement and experimental research have refined our understanding of skeletal muscle health, particularly the distinction between dual-energy X-ray absorptiometry (DXA)-derived lean soft tissue mass and skeletal muscle quantity, the relationship between acute anabolic responses and longer-term clinical outcomes, and the extent to which changes in muscle quantity parallel changes in function or metabolic phenotype. In this Perspective, we distinguish four related properties of skeletal muscle - quantity, contractile function, metabolic phenotype, and adaptive capacity - and consider how each may contribute differently, and sometimes divergently, to specific dimensions of healthspan. Aging, hospitalization/disuse, and incretin-induced weight loss illustrate how these properties can become decoupled under physiological and therapeutic challenge. We further consider how dietary protein intake, energy balance, and mechanical loading influence these properties, and propose that nutritional and exercise interventions can serve as experimental probes to generate differential changes across the skeletal muscle phenotype, while recognizing their substantial non-muscle effects. Ultimately, establishing a causal contribution of skeletal muscle to healthspan will require direct measurement of the property of interest, prespecified clinically meaningful outcomes, challenge-recovery designs, and analyses interrogating mediation and physiological context. The question is no longer simply whether muscle matters, but which properties of muscle matter, for which outcomes, in whom, and under what conditions.",
+      "doi": "10.1016/j.tjnut.2026.101978",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148797/",
+      "relevance": 8,
+      "matched": [
+        "lean mass",
+        "nutrition",
+        "protein",
+        "diet",
+        "dietary",
+        "weight loss"
+      ]
+    },
+    {
+      "pmid": "43148796",
+      "title": "Impressions of energy intake reduction differ by measurement method in a three-arm weight loss trial.",
+      "journal": "The Journal of nutrition",
+      "journal_issn": "0022-3166",
+      "discipline": "nutrition",
+      "date": "2026-Dec-07",
+      "authors": "Paul R Hibbing, Robin P Shook, Justin J Jackson et al.",
+      "abstract": "BACKGROUND: Different measures of energy intake (EI) may lead to different conclusions about EI reduction in clinical weight loss trials. OBJECTIVES: We compared methods via secondary analysis of data from a three-arm trial. METHODS: Adults with obesity were randomized to time-restricted eating (TRE), caloric restriction (CR), or unrestricted eating (Control) for 12 weeks. EI was assessed with three methods at the start and end of the intervention. Two of the methods (accelerometer-based intake-balance method [Accelerometer] and body weight planner [BWP]) drew on accelerometry, demographics, anthropometrics, and body composition. The third (Self Report) drew on responses to 24-hour recall surveys (2-3 per timepoint). Statistical analyses compared change in EI (ΔEI) across groups and methods, using tests for differing marginal means and residual variance, alongside Bland-Altman analysis. RESULTS: Complete data were available from 21 Control, 19 CR, and 21 TRE participants. Self Report indicated significantly different ΔEI in TRE versus Control (marginal mean difference 22.6%; SE=4.9), whereas Accelerometer and BWP indicated no significant differences between any groups. Residual SD for Self Report (24.6%; 95% CI: 20.5-29.6%) was significantly higher than Accelerometer (3.7%; 2.1-6.9%) or BWP (2.7%; 1.1-6.4%), which did not differ significantly from one another. Similarly, Bland-Altman analysis showed systematic differences between Self Report and the other methods (R2=0.52-0.78 across groups), but not between the other methods themselves (R2<0.17). CONCLUSIONS: The choice of EI method can influence study results, particularly in terms of response variability. This affects clinical translation, study planning (including power analysis), and evidence synthesis (including meta-analysis). REGISTRATION: NCT04259632 (clinicaltrials.gov).",
+      "doi": "10.1016/j.tjnut.2026.101977",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148796/",
+      "relevance": 7,
+      "matched": [
+        "energy intake",
+        "weight loss",
+        "body composition"
+      ]
+    },
+    {
+      "pmid": "43148795",
+      "title": "Acute Citrulline Supplementation Increases Arginine Availability and Sensing but Not mTORC1-dependent Translation Initiation and Protein Synthesis in Skeletal Muscle of Preterm Piglets.",
+      "journal": "The Journal of nutrition",
+      "journal_issn": "0022-3166",
+      "discipline": "nutrition",
+      "date": "2026-Dec-07",
+      "authors": "Ki Beom Jang, Antonio C Ramos Dos Santos, Agus Suryawan et al.",
+      "abstract": "BACKGROUND: Arginine (Arg) is a conditionally indispensable amino acid in neonates that can activate mechanistic target of rapamycin complex 1 (mTORC1) signaling. Enteral Arg undergoes splanchnic extraction and intake may not increase systemic Arg availability sufficiently to activate mTORC1. Citrulline, an Arg precursor, bypasses first-pass metabolism and may provide a strategy to increase systemic Arg availability and improve anabolic resistance to feeding in skeletal muscle after preterm birth. OBJECTIVE: We evaluated whether citrulline supplementation can enhance protein synthesis in skeletal muscle of a preterm piglet model by increasing Arg bioavailability and stimulation of mTORC1 signaling pathways. METHODS: Preterm piglets delivered by cesarean section at gestational day 105 received total parenteral nutrition for 3 days. On day 4, piglets were fed via continuous intragastric infusion a milk replacement formula sufficient to meet nutrient requirements and supplemented with alanine (ALA; 600 μmol·kg-1·h-1; n = 13) or citrulline (CIT; 600 μmol·kg-1·h-1; n = 14). Fractional protein synthesis rate was measured using a flooding dose of L-[ring-2H5]-phenylalanine. Skeletal muscles were analyzed for amino acid concentrations, arginine sensing activation, and mTORC1 signaling biomarkers. RESULTS: Citrulline supplementation increased concentrations of plasma Arg (3.1-fold; P < 0.01) and ornithine (2.5-fold; P < 0.01) and skeletal muscle Arg (1.6-fold; P < 0.01) Abundance of the inhibitory CASTOR1-GATOR2 complex was lower in muscle of CIT than ALA pigs (P < 0.001) and negatively correlated with muscle Arg concentrations (r = -0.46; P = 0.02). RagA-mTOR complex abundance, S6K1 and 4EBP1 phosphorylation, andeIF4E-eIF4G complex abundance did not differ between groups. Protein synthesis in longissimus dorsi muscle tended to be greater in CIT than ALA pigs (+20%; P = 0.09). CONCLUSIONS: Acute citrulline supplementation increases Arg availability and engages Arg sensing, but does not ameliorate the anabolic resistance in skeletal muscle following preterm birth.",
+      "doi": "10.1016/j.tjnut.2026.101976",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148795/",
+      "relevance": 9,
+      "matched": [
+        "protein",
+        "supplement",
+        "nutrition",
+        "nutrient",
+        "amino acid"
+      ]
+    },
+    {
+      "pmid": "43148794",
+      "title": "Probiotics in Alzheimer's Disease: Linking Microbial Modulation to Cognitive Health.",
+      "journal": "The Journal of nutrition",
+      "journal_issn": "0022-3166",
+      "discipline": "nutrition",
+      "date": "2026-Dec-07",
+      "authors": "Yogesh Kumar, Baojun Xu",
+      "abstract": "Alzheimer's disease (AD) is the most common cause of dementia, affecting millions worldwide with increasing prevalence as populations age. Its pathology is multifactorial, involving amyloid-β accumulation, tau hyperphosphorylation, synaptic dysfunction, neuroinflammation, oxidative stress, and mitochondrial damage, with genetic and environmental factors modulating risk. Current therapies, including monoclonal antibodies, provide limited benefits and raise concerns over safety and cost, underscoring the need for alternative approaches. Emerging evidence highlights the gut-brain axis as a critical mediator of AD pathogenesis. Dysbiosis, characterized by reduced microbial diversity, depletion of butyrate-producing taxa, and expansion of pro-inflammatory microbes, is linked to amyloid deposition, microglial activation, blood-brain barrier dysfunction, and cognitive decline. Microbial metabolites such as short-chain fatty acids, bile acids, and tryptophan derivatives modulate inflammation, neurotransmission, and neuronal health. Probiotics, particularly Lactobacillus and Bifidobacterium strains, show potential to restore microbial balance, improve gut-brain communication, and support cognition. Preclinical and clinical studies report benefits in cognition, antioxidant status, inflammatory markers, and amyloid pathology. However, outcomes vary depending on host factors and strains used. Integrating probiotics with artificial intelligence and multi-omics offers promise for precision medicine. Targeting the microbiota-gut-brain axis may provide novel strategies to delay, modify, or prevent AD progression. The present review explores in details about relationship between probiotics, gut microorganisms, and Alzheimer's disease.",
+      "doi": "10.1016/j.tjnut.2026.101979",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148794/",
+      "relevance": 1,
+      "matched": [
+        "fat"
+      ]
+    },
+    {
+      "pmid": "43146840",
+      "title": "RETRACTED: Han et al. Alteration of Microbiome Profile by D-Allulose in Amelioration of High-Fat-Diet-Induced Obesity in Mice. Nutrients 2020, 12, 352.",
+      "journal": "Nutrients",
+      "journal_issn": "2072-6643",
+      "discipline": "nutrition",
+      "date": "2026-Dec-04",
+      "authors": "Youngji Han, Haryung Park, Bo-Ra Choi et al.",
+      "abstract": "The journal retracts the article titled \"Alteration of Microbiome Profile by D-Allulose in Amelioration of High-Fat-Diet-Induced Obesity in Mice\" [...].",
+      "doi": "10.3390/nu18234075",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43146840/",
+      "relevance": 8,
+      "matched": [
+        "nutrient",
+        "fat",
+        "diet"
+      ]
+    },
+    {
+      "pmid": "43147779",
+      "title": "Post-supplementation performance and muscle soreness in collegiate basketball players receiving pyrroloquinoline quinone: a preliminary randomized controlled trial.",
+      "journal": "Journal of the International Society of Sports Nutrition",
+      "journal_issn": "1550-2783",
+      "discipline": "nutrition",
+      "date": "2026-Dec-30",
+      "authors": "Kai Sang, Bing Zhang, Congfei Lu et al.",
+      "abstract": "PURPOSE: To compare post-supplementation performance and muscle soreness in collegiate male basketball players receiving pyrroloquinoline quinone (PQQ) or placebo during the off-season. METHODS: Sixteen players (age 18.5 ± 1.2 years) entered a randomized, double-blind trial of PQQ disodium salt (20 mg/day; n = 8) or placebo (PLA; n = 8) for 28 days. Back squat one-repetition maximum (1RM) was assessed before and after supplementation; other performance outcomes were assessed only afterward. Participants completed a 120-min Wingate, jump, sprint, agility, and strength testing battery. Lower-limb soreness was assessed with a 100-mm visual analog scale (VAS) at 24 h and 48 h. Between-group comparisons used Welch t-tests, with Holm correction applied to the two soreness time points. RESULTS: Wingate peak power was higher in PQQ than PLA (1025 ± 92 vs. 928 ± 88 W; mean difference 97 W, 95% CI 0.4 to 193.6 W; p = 0.049; d = 1.08). Exploratory relative peak power also favored PQQ (p = 0.025). Other performance comparisons were not statistically significant. At 48 h, soreness was lower in PQQ (difference -15.9 mm, pointwise 95% CI -29.0 to -2.8 mm; Holm-adjusted p = 0.043). The 24-h comparison was not statistically significant (difference -15.7 mm, pointwise 95% CI -31.6 to 0.2 mm; Holm-adjusted p = 0.053). No adverse events were reported. CONCLUSION: Higher post-supplementation peak power and lower 48-h soreness were observed in the PQQ group. The small sample, incomplete baseline assessment, multiple comparisons, and approximate analyzes limit interpretation. These exploratory findings require confirmation and do not establish improvement from baseline or faster physiological recovery.",
+      "doi": "10.1080/15502783.2026.2760648",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147779/",
+      "relevance": 6,
+      "matched": [
+        "supplement",
+        "performance"
+      ]
+    },
+    {
+      "pmid": "43145098",
+      "title": "Effect of vitamin D supplementation on clinical outcomes in patients with chronic liver diseases: an umbrella review of meta-analyses of randomized controlled trials.",
+      "journal": "European journal of clinical nutrition",
+      "journal_issn": "0954-3007",
+      "discipline": "nutrition",
+      "date": "2026-Dec-06",
+      "authors": "Ling Gao, Wenru Xu, Xinhong Zhu et al.",
+      "abstract": "Previous meta-analyses of vitamin D supplementation in patients with chronic liver disease (CLD) have reported inconsistent findings across metabolic and liver-related outcomes. We aimed to synthesise meta-analyses of randomized controlled trials (RCTs) assessing the effects of vitamin D supplementation on outcome domains in CLD. Five databases were searched (inception to June 17, 2026) for meta-analyses of RCTs. Methodological quality was evaluated using AMSTAR 2, and evidence certainty was assessed using the GRADE system. This study is registered with PROSPERO (CRD420251037937). Thirteen meta-analyses reporting 139 review-outcome associations across 33 outcomes were included. AMSTAR 2 ratings were variable (2 high, 4 moderate, 7 low/critically low), and only 10 associations (7.2%) reached high GRADE certainty. Serum 25(OH)D increased most consistently (MD 18.49 ng/mL; 95% CI 14.52 to 22.47). Small reductions were observed in body weight (MD -0.88 kg; 95% CI -1.52 to -0.24) and BMI (MD -0.33 kg/m²; 95% CI -0.54 to -0.12), mainly in MASLD populations. ALT and AST showed small low-certainty reductions, with inconsistent findings for GGT, glycaemic markers, and lipids. No clear reduction in all-cause mortality was found (RR 0.86; 95% CI 0.51 to 1.45), and evidence for CAP, LSM, NAS, fibrosis, and inflammatory markers remained limited or imprecise. Vitamin D supplementation increased serum 25(OH)D concentrations in patients with CLD, but it remains unclear whether this biochemical increase translates into meaningful clinical benefit. Changes in anthropometric, metabolic, and aminotransferase outcomes were small, heterogeneous, and observed mainly in MASLD populations. Current evidence is insufficient to establish improvement in liver-related outcomes, including fibrosis or mortality. Vitamin D may therefore be used to correct confirmed vitamin D deficiency when clinically indicated, and cannot currently be recommended as a disease-modifying therapy for CLD on the basis of available evidence.",
+      "doi": "10.1038/s41430-026-01856-6",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43145098/",
+      "relevance": 6,
+      "matched": [
+        "supplement",
+        "vitamin"
+      ]
+    },
+    {
+      "pmid": "43148133",
+      "title": "Nutritional and Dietary Interventions for Occupational Health in Firefighters: A Scoping Review.",
+      "journal": "Nutrition reviews",
+      "journal_issn": "0029-6643",
+      "discipline": "nutrition",
+      "date": "2026-Dec-07",
+      "authors": "Jiayi Yao, Huiyu Wang, Wenjia Chen et al.",
+      "abstract": "Firefighters face substantial cardiometabolic health risks associated with high-intensity shift work and occupational stress, yet nutrition-related evidence has not been comprehensively mapped using a standardized methodological framework. The objectives of this review were to map the evidence on nutrition and dietary research among firefighters, to identify research gaps, and to inform future interventions. This scoping review was conducted in accordance with the Joanna Briggs Institute methodology for scoping reviews and the Preferred Reporting Items for Systematic reviews and Meta-Analyses extension for Scoping Reviews guidelines, and the protocol was prospectively registered on the Open Science Framework. PubMed, Web of Science, Embase, Scopus, and the Cochrane Library were systematically searched through May 22, 2026, supplemented by manual citation tracking. Two reviewers independently screened the literature, with disagreements being resolved by a third reviewer. A total of 37 studies were included (21 intervention studies and 16 observational studies), predominantly from the United States (75.7%), with 86.5% of studies including male participants only. Whole-diet pattern interventions showed improvements in some cardiometabolic indicators, although the volume of evidence and study designs varied substantially across dietary strategies. Nutritional supplement interventions yielded some positive findings for inflammatory markers, but their effects on occupational physical performance lacked consistent support. Wildland firefighters consistently experienced persistent energy deficits during high-intensity firefighting operations, and post-firefighting carbohydrate-electrolyte supplementation had positive effects on some recovery indicators. The observational studies suggested that healthier dietary patterns were associated with more favorable cardiometabolic indicators and also identified widespread micronutrient inadequacy and energy imbalance among firefighters. The whole-diet pattern interventions currently have a relatively more consistent evidence base, whereas the evidence supporting nutritional supplements and nutrition education remains limited. Firefighters' dietary behaviors are shaped by occupational environments and shift work, supporting the placing of greater emphasis on organizational and food-environment interventions. Future studies should improve the representation of female firefighters in light of workforce sex composition, conduct sex-stratified analyses when sample sizes permit, and strengthen the longitudinal follow-up of long-term occupational health outcomes.",
+      "doi": "10.1093/nutrit/nuag179",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148133/",
+      "relevance": 14,
+      "matched": [
+        "nutrition",
+        "diet",
+        "dietary",
+        "nutrient",
+        "carbohydrate",
+        "supplement"
+      ]
+    }
+  ]
+}
