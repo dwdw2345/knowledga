@@ -1,0 +1,698 @@
+{
+  "updated": "2026-12-10",
+  "articles": [
+    {
+      "pmid": "43153889",
+      "title": "On the biomechanical effects of bracing the neck muscles for a head perturbation: A study in adolescent athletes.",
+      "journal": "Journal of biomechanics",
+      "journal_issn": "0021-9290",
+      "discipline": "anatomy",
+      "date": "2026-Dec-06",
+      "authors": "Hogene Kim, Yumeng Wang, Anita N Vasavada et al.",
+      "abstract": "Concussions in youth athletes remain a significant concern. It is a natural response to contract the neck muscles to brace for potential head impacts. This study investigated how volitional bracing affects head-neck kinematics, as well as participant-specific stiffness and damping, in adolescent athletes. Forty-three high school soccer athletes (16 female) participated in laboratory head perturbation tests. Standardized head impulses were applied in four directions via a custom 1 kg weight-drop apparatus under braced and relaxed conditions. Surface electromyography of key cervical muscles, forces acting on the head, and head kinematics were recorded at 500 Hz. A second-order order mass-spring-damper model, derived through a state-space approach utilizing specific boundary conditions, calculated model-derived equivalent head-neck rotational stiffness and damping coefficients. Moment of inertia assumptions were refined using the parallel axis theorem for sagittal and frontal planes. Cervical muscle EMG amplitudes increased by 30% during bracing, associated with a 50% increase in model-estimated effective neck rotational stiffness and damping across all directions. Bracing significantly reduced peak head angular displacements by an average of 21.5% but caused a 10.5% increase in peak angular accelerations. Spearman's rank correlations revealed that peak head angular acceleration was inversely proportional to model-derived equivalent neck damping in all directions and bracing conditions (all p<0.001). Volitional cervical bracing provides substantial mechanical stabilization by reducing peak head displacements, though at the cost of a modest increase in peak angular accelerations. These findings demonstrate a complex biomechanical trade-off during sub-injurious perturbations, cautioning against the assumption that pre-activation alone universally attenuates all kinematic risk metrics associated with head impacts.",
+      "doi": "10.1016/j.jbiomech.2026.113703",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43153889/",
+      "relevance": 13,
+      "matched": [
+        "muscle",
+        "biomechanic",
+        "neck",
+        "athlete",
+        "kinematic"
+      ]
+    },
+    {
+      "pmid": "43153888",
+      "title": "Cross-gravity comparison of work-based cost of transport and gait selection using a unified bipedal model.",
+      "journal": "Journal of biomechanics",
+      "journal_issn": "0021-9290",
+      "discipline": "anatomy",
+      "date": "2026-Dec-04",
+      "authors": "Jack Anders Smitterberg, Steven J Elmer, Tan Chen",
+      "abstract": "This research investigated the effects of varying gravitational fields on gait selection for human locomotion. By adopting the classical Bipedal Spring-Loaded Inverted Pendulum (BSLIP) model, a unified framework to simulate various typical human gaits was developed, including walking, running, forward hopping, and skipping on level terrain. To investigate the effects of hypogravity on gait selection, a two-phase methodology was employed. First, an initial parameter search identified all combinations of system parameters that produced periodic motion. Second, for each valid parameter set, initial conditions were optimized to minimize work-based cost of transport. The model-generated gaits were compared with human experimental data (n=24 for walking and n=28 for running) on Earth, accurately capturing center-of-mass trajectories and key characteristics of the ground reaction forces. By varying gravity from terrestrial levels to lunar gravity, results showed that a gravity-normalized work-based cost of transport remained largely invariant across gravitational fields. Achievable velocity for each gait decreased substantially under hypogravity. Gait transitions occurred at consistent Froude numbers across gravitational fields. In agreement with previous literature, we find that the compression of achievable velocity ranges, particularly the restriction of walking to about 0.6 m/s on the lunar surface, is a candidate mechanical driver behind the selection of skipping or forward hopping as the preferred locomotion strategy for astronauts on the Moon.",
+      "doi": "10.1016/j.jbiomech.2026.113715",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43153888/",
+      "relevance": 3,
+      "matched": [
+        "gait"
+      ]
+    },
+    {
+      "pmid": "43153887",
+      "title": "3D-scan-based personalisation of body segment inertial parameters for musculoskeletal modelling in pregnancy: Comparing marker-based and SMPL-based registration.",
+      "journal": "Journal of biomechanics",
+      "journal_issn": "0021-9290",
+      "discipline": "anatomy",
+      "date": "2026-Dec-04",
+      "authors": "Jie Chen, Patria A Hume, Hannah Wyatt et al.",
+      "abstract": "Pregnancy induces substantial changes in body morphology and mass distribution, which may affect musculoskeletal (MSK) biomechanics. Accurate body segment inertial parameters (BSIPs) are essential for multi-segment modelling; however, commonly used population-based estimates do not adequately capture pregnancy-related morphological variations. This study aimed to develop a 3D-scan-based framework for subject-specific BSIP estimation in pregnant populations. Two 3D-scan-based BSIP personalisation workflows were developed. Workflow A used scan-derived locations of body-attached anatomical markers for both scaling and model-to-scan registration, whereas Workflow B used experimental static-trial landmarks for scaling and Skinned Multi-Person Linear (SMPL)-predicted landmarks for model-to-scan registration. Both workflows integrated model-to-scan registration to align the joint/segment coordinate systems of the multi-segment/MSK model with the full-body scan. Landmark prediction accuracy (Workflow B), BSIP estimation, and inverse dynamics outcomes were evaluated. The predicted landmark positions showed a mean Euclidean error of 18.8 ± 12.2 mm, with larger uncertainties observed in trunk regions. Estimated total body mass errors were 0.35% ± 1.80% and 0.60% ± 2.08% for Workflow A and Workflow B, respectively, comparable to previously reported approaches. Whole-body centre of mass estimates demonstrated good agreement with measured centre of pressure during static standing. Differences in BSIP estimates between the two workflows were small and had limited effects on inverse-dynamics outcomes, whereas larger differences were observed compared with generic pregnancy-related models. This study demonstrates the feasibility of a scan-based framework for personalised BSIP estimation in pregnancy-specific MSK modelling. The proposed approach provides a potential solution for improving biomechanical modelling in populations with substantial morphological variation.",
+      "doi": "10.1016/j.jbiomech.2026.113728",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43153887/",
+      "relevance": 7,
+      "matched": [
+        "skeletal",
+        "joint",
+        "biomechanic",
+        "anatomical",
+        "morphology"
+      ]
+    },
+    {
+      "pmid": "43153886",
+      "title": "The impact of ankle range of motion on lower-limb ramp and stair walking biomechanics.",
+      "journal": "Journal of biomechanics",
+      "journal_issn": "0021-9290",
+      "discipline": "anatomy",
+      "date": "2026-Dec-04",
+      "authors": "Michael J Rose, Will Flanagan, Brandon T Peterson et al.",
+      "abstract": "Ankle movement is important for normative walking. Although the ankle only moves through approximately 30∘ during level-ground walking, a larger range of motion (RoM) is typically observed during ramp and stair walking. In this study, we used a low-profile passive exoskeleton to restrict ankle RoM and evaluated the impact of these restrictions on ramp and stair ascent and descent in ten young adults with no ankle pathology. This work extends our previous study of level-ground walking to these new gait tasks. We found that participants contacted the hard stops more for these tasks than during level ground walking, reaching nearly 60% contact duration during stair descent in the ±10∘ condition. Restricted RoM produced task-dependent changes in lower-limb biomechanics, including reduced positive ankle work during ramp ascent and descent, increased knee flexion asymmetry and positive knee work during ramp ascent at ±10∘, and increased hip flexion work during ramp ascent under simulated fusion. Secondary analyses also showed increased affected-side peak hip adduction and unaffected-side peak hip abduction during stair walking. The +15∘/-10∘ (+dorsiflexion/-plantarflexion) condition produced lower mean hard-stop contact duration than the equally sized +10∘/-15∘ condition across all four tasks, although no significant kinematic or kinetic differences were detected between these conditions. Based on these findings, dorsiflexion bias may be favorable across a variety of gait tasks, and +15∘/-10∘ appears to be a promising option for clinical cases in which ankle RoM needs to be compromised in favor of other benefits.",
+      "doi": "10.1016/j.jbiomech.2026.113712",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43153886/",
+      "relevance": 14,
+      "matched": [
+        "biomechanic",
+        "ankle",
+        "range of motion",
+        "hip",
+        "knee",
+        "kinematic"
+      ]
+    },
+    {
+      "pmid": "43159219",
+      "title": "Acute Cardiorespiratory Responses and Gait Transition Speeds During Locomotion in Simulated Lunar Gravity using Head-Up Tilt.",
+      "journal": "Journal of applied physiology (Bethesda, Md. : 1985)",
+      "journal_issn": "8750-7587",
+      "discipline": "physiology",
+      "date": "2026-Dec-09",
+      "authors": "Bradley Barbour, Patrick Swain, Claire Bruce-Martin et al.",
+      "abstract": "Human exploration to the lunar surface will require locomotion in lunar gravity, where energetic, mechanical and perceptual responses to locomotion will likely differ from Earth, although the magnitude is unclear. This study quantified the preferred walking speed, preferred transition speeds (walk-to-run, run-to-walk), acute cardiorespiratory and perceptual responses to locomotion, in simulated lunar gravity (LG) and Earth gravity (1G). In a randomized crossover design, twelve participants ambulated at 11 incrementally increasing speeds between 0.28-1.67 m•s-1 (1-6 km•h-1) in both LG (9.5° head-up tilt bodyweight suspension; bodyweight = 16±3% of 1G) and 1G. Preferred walking and transition speeds were measured during a separate session. Oxygen consumption, carbon dioxide production, minute ventilation, heart rate, cost of transport (CoT), rating of perceived exertion was measured at each speed. Semi-structured interviews captured qualitative experiences. Preferred walking and transition speeds were significantly lower in LG vs 1G (preferred walking speed: 0.49±0.09 vs 1.29±0.10 m•s-1; preferred walk-to-run transition speed: 0.71±0.13 vs 1.88±0.11 m•s-1). Cost of transport was significantly higher in LG compared to 1G at 0.28-1.25 m•s-1, by 26-49%. Participants described greater perceived effort, concentration, and movement-control requirements in LG, particularly at higher speeds, alongside rapid adaptation of gait. These findings suggest that locomotion in LG, via bodyweight suspension at 9.5° head-up tilt, was associated with greater metabolic and perceptual demands than 1G at matched absolute speeds, although unequal apparatus mass between conditions limits attribution only to gravity. These findings contrast with those in vertical suspension analogues, highlighting analogue-specific nuances relevant to lunar and planetary exploration missions.",
+      "doi": "10.1152/japplphysiol.90437.2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43159219/",
+      "relevance": 7,
+      "matched": [
+        "cardiorespiratory",
+        "metabolic",
+        "adaptation",
+        "heart rate",
+        "oxygen"
+      ]
+    },
+    {
+      "pmid": "43159536",
+      "title": "Effects of Endurance Interval Duration on Strength and Endurance Adaptations During Concurrent Training.",
+      "journal": "Medicine and science in sports and exercise",
+      "journal_issn": "0195-9131",
+      "discipline": "physiology",
+      "date": "2026-Dec-08",
+      "authors": "Rafael Tundidor-Duque, Irineu Loturco, Jose Antonio Paéz-Maldonado et al.",
+      "abstract": "PURPOSE: To examine whether endurance training (ET) interval configuration influences strength and endurance-related adaptations during concurrent training (CT). METHODS: Thirty-two physically active men were randomly assigned to one of three groups: resistance training (RT) alone; RT + ET using long-duration intervals (CTL) or short-duration intervals (half the time of long intervals, CTS). All groups performed an 8-week squat-based training program using a velocity-based approach (15% velocity loss, 70 to 85% 1RM across 4 sessions per percentage). CT groups additionally performed running intervals at 90-105% of maximal aerobic speed (MAS), differing only in interval duration while maintaining matched total volume. Pre- and post-intervention assessments included muscle hypertrophy (ultrasonography), countermovement jump (CMJ) height, sprint performance, squat performance (load-velocity profile and 1RM), fatigue resistance, and MAS. RESULTS: Hypertrophy improved similarly across groups. Only RT improved CMJ height, while sprint times remained unchanged. All groups improved strength and fatigue resistance (p < 0.05). Strength gains at heavier loads were attenuated in both CT groups compared to RT alone (group-by-time interaction, p < 0.05), and CTL exhibited reduced strength performance during the final two RT sessions. Both CT groups increased MAS (p < 0.001), whereas RT showed no changes (group-by-time interaction, p < 0.05). CONCLUSIONS: CT preserves muscle hypertrophy, improves strength performance, and fatigue resistance in physically active men, although strength gains at heavier loads are attenuated compared to RT alone. ET is necessary to improve aerobic performance, regardless of interval duration, with shorter intervals providing similar benefits while showing better maintenance of squat performance across training sessions.",
+      "doi": "10.1249/MSS.0000000000004228",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43159536/",
+      "relevance": 22,
+      "matched": [
+        "training",
+        "strength",
+        "endurance",
+        "adaptation",
+        "hypertrophy",
+        "aerobic"
+      ]
+    },
+    {
+      "pmid": "43159526",
+      "title": "The Effects of High- vs Low-Intensity Exercise Training on Serum IGF-1 in Adults with Major Depressive Disorder.",
+      "journal": "Medicine and science in sports and exercise",
+      "journal_issn": "0195-9131",
+      "discipline": "physiology",
+      "date": "2026-Dec-08",
+      "authors": "Shania Kelly, Christiane Stielow, Stephan Heinzel et al.",
+      "abstract": "UNLABELLED: Serum insulin-like growth factor-1 (IGF-1) is often elevated in major depressive disorder (MDD) and may reflect altered neuroendocrine function. Exercise can acutely increase IGF-1 and, through repeated exposure, may alter resting IGF-1 levels leading to lowered depressive symptoms. PURPOSE: To determine the effects of light-intensity (LEX) or high-intensity (HEX) exercise on changes in resting serum IGF-1 compared to waitlist (WL) and to assess acute pre- to post-exercise IGF-1 responses before and after a 12-week intervention. METHODS: Adults (18-65 years) with mild to moderate MDD (n=103) were randomly assigned 3:3:2 to LEX (n=40), HEX (n=38), or WL (n=25). Aerobic exercise sessions were held twice weekly for 12 weeks (60 min/session). Serum IGF-1 was measured pre-and post-acute exercise at baseline and post-intervention and depression was measured at baseline and post-intervention. A generalized linear mixed model with pairwise comparisons was used to model IGF-1 between and within groups acutely (pre-to-post exercise) and across the intervention (baseline to post-intervention). Associated changes in HAMD and IGF-1 were modeled using correlations by group. RESULTS: Resting IGF-1 changes were not associated with changes in depressive symptoms. Group assignment was significantly associated with resting IGF-1 across the intervention, and exercise acutely increased IGF-1 significantly within LEX and HEX at baseline and HEX at post-intervention. HEX and LEX had significant pre-to-post-intervention reductions in resting IGF-1 compared to waitlist (all p<0.05). CONCLUSIONS: Twelve weeks of structured exercise reduced resting serum IGF-1 levels while preserving acute responsiveness, independent of exercise intensity. These results suggest that regular exercise may reduce resting IGF-1 levels in MDD, reflecting physiological adaptation rather than a direct antidepressant mechanism.",
+      "doi": "10.1249/MSS.0000000000004226",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43159526/",
+      "relevance": 12,
+      "matched": [
+        "exercise",
+        "training",
+        "aerobic",
+        "adaptation"
+      ]
+    },
+    {
+      "pmid": "43158513",
+      "title": "NIRS Assessment of Microvascular Function and Muscle Oxidative Capacity in Patients with Friedreich's Ataxia.",
+      "journal": "Medicine and science in sports and exercise",
+      "journal_issn": "0195-9131",
+      "discipline": "physiology",
+      "date": "2026-Dec-08",
+      "authors": "Marianna Neri, Xhuljano Vukaj, Alessia Mongelli et al.",
+      "abstract": "PURPOSE: Friedreich's ataxia (FRDA) is an inherited autosomal recessive disorder characterized by the reduction of frataxin (FXN) protein. In FRDA patients, FXN deficiency is associated with a reduction of iron-sulphur (Fe-S) clusters resulting in mitochondrial respiratory chain dysfunction and impairment at microvascular level, which can contribute to exercise intolerance. This study aimed to evaluate in-vivo microvascular function and muscle oxidative capacity in FRDA patients by Near-Infrared Spectroscopy (NIRS). METHODS: Seventeen FRDA patients (25±7 years) and seventeen age-matched healthy individuals (CTRL) were recruited. Continuous-wave NIRS was performed on gastrocnemius medialis (GM). Microvascular responsiveness to prolonged occlusion of popliteal artery was evaluated as tissue saturation index (TSI) changes during reperfusion phase (slope10, slopeMAX, time to baseline, time to max, magnitude). Muscle oxidative capacity of GM was estimated as recovery rate constant (k) of muscle oxygen consumption (mV̇O2) by analyzing TSI changes during brief intermittent arterial occlusions after plantar-flexion exercise. RESULTS: During ischemia phase, the hypoxic stimulus (i.e. the difference between TSI at baseline and the lowest TSI value) did not differ between FRDA (15.8±9.8 %) and CTRL (16.5±9.4 %, p = 0.85). Time to max was longer in FRDA compared to CTRL (34.2±15.6 s vs 24.4±6.0 s, p = 0.02), but the difference disappeared when adjusted for subcutaneous adipose tissue and sex (p=0.06, ES=0.7 [95%CI: -0.1;1.5]). Slope10, slopeMAX, time to baseline and magnitude did not differ between groups. In FRDA, k was lower (1.20±0.50 min -1) compared to CTRL (2.40±0.66 min -1, p<0.001) and it showed good correlation with time since diagnosis and SARA scale. CONCLUSIONS: FRDA patients, compared to CTRL, showed lower muscle oxidative capacity, whereas microvascular function appeared preserved.",
+      "doi": "10.1249/MSS.0000000000004235",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43158513/",
+      "relevance": 5,
+      "matched": [
+        "exercise",
+        "recovery",
+        "mitochondrial",
+        "oxygen"
+      ]
+    },
+    {
+      "pmid": "43158505",
+      "title": "Influence of the Hijab and Modest Clothing on Whole-Body Heat Exchange During Exercise in the Heat.",
+      "journal": "Medicine and science in sports and exercise",
+      "journal_issn": "0195-9131",
+      "discipline": "physiology",
+      "date": "2026-Dec-08",
+      "authors": "Glen P Kenny, Farah T Mourad, Archana Weerasooriya et al.",
+      "abstract": "PURPOSE: Although clothing coverage alters heat dissipation, the magnitude and partitioning of whole-body heat exchange while wearing a hijab and modest athletic clothing during exercise in the heat have not been directly quantified. This study quantified heat exchange with a whole-body air calorimeter. METHODS: Sixteen women (8 habitual hijab wearers and 8 non-hijab controls) completed two randomized crossover trials while wearing either modest or conventional athletic clothing. Participants completed two 30-min bouts of cycling separated by a 15-min recovery period at a metabolic heat production of 200 W·m -2 in a hot-dry environment (40°C, 15% relative humidity). RESULTS: Wearing modest clothing reduced evaporative heat loss by 10-13 W·m -2 (P≤0.007) and reduced dry heat gain by 4-5 W·m -2 (P≤0.032). Rectal temperature was higher with modest clothing during Exercise 2 (P=0.005). Participants reported greater thermal sensation, lower thermal comfort, and less positive affective responses while wearing modest clothing (all P≤0.028). No significant differences in cumulative body heat storage were detected between clothing conditions (all P≥0.074). Exploratory comparisons revealed limited between-group differences but cannot establish thermoregulatory adaptation associated with habitual hijab use. CONCLUSIONS: Wearing a hijab and modest clothing alters whole-body heat exchange during exercise in the heat by reducing evaporative heat loss while reducing dry heat gain from the environment. These alterations modestly elevate thermal strain but were not accompanied by a significant increase in cumulative body heat storage under the conditions examined. Further research is needed across different environmental conditions and to clarify the influence of habitual hijab use on thermoregulatory responses.",
+      "doi": "10.1249/MSS.0000000000004233",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43158505/",
+      "relevance": 9,
+      "matched": [
+        "exercise",
+        "recovery",
+        "metabolic",
+        "adaptation"
+      ]
+    },
+    {
+      "pmid": "43155272",
+      "title": "Is There Too Much of a Good Thing? Meta-regressions of the Effect of Per-Session Volume on Hypertrophy and Strength: A Systematic Review.",
+      "journal": "Sports medicine (Auckland, N.Z.)",
+      "journal_issn": "0112-1642",
+      "discipline": "physiology",
+      "date": "2026-Dec-08",
+      "authors": "Jacob F Remmert, Joshua C Pelland, Zac P Robinson et al.",
+      "abstract": "BACKGROUND: Recent research has quantified the dose-response relationship between weekly resistance training set volume and muscle hypertrophy and strength gains. However, the nature of the dose response of per-session set volume remains underexplored. METHODS: Before meta-analyzing, all contributing sets were classified as direct or indirect, depending on their specificity to the measurement. Then, per-session set volume for indirect sets was quantified as 1 for 'total,' 0.5 for 'fractional,' and 0 for 'direct.' A series of multi-level meta-regressions were performed for muscle hypertrophy and strength, with all models adjusted for intervention duration and training status. The point of undetectable outcome superiority (PUOS) was identified as the per-session set volume in which additional sets did not result in a > 50% likelihood of the difference in hypertrophy or strength gain exceeding the smallest detectable effect size. RESULTS: The 'direct' and 'fractional' quantification methods provided the strongest relative evidence for strength and hypertrophy, respectively; thus, these quantification methods were used for the primary meta-regression models. The posterior probability of the marginal slope exceeding zero for the effect of per-session volume on both strength and hypertrophy was 100%, indicating positive dose-response relationships between per-session set volume and hypertrophy and strength gains. However, both best-fit models suggest diminishing returns as per-session set volume increases, with the PUOS occurring at ~ 2 'direct' sets for strength and ~ 11 'fractional' sets for hypertrophy. Notably, the 'direct' set model for strength gains suggests more strongly diminishing returns compared to the 'fractional' set model for hypertrophy. CONCLUSIONS: There is a positive dose-response relationship between per-session volume with both strength and hypertrophy; however, to quantify the dose-response relationship, it is paramount to distinguish between 'fractional' and 'direct' set counting methods. Furthermore, the relationship exhibits diminishing returns for both outcomes, which appear to manifest more strongly for strength gains compared to hypertrophy. While the available evidence indicates a dose-response relationship with diminishing returns, there is insufficient data with very high per-session set volumes. Therefore, it is unclear whether there is a point at which additional per-session sets attenuate adaptations, or if even higher per-session set volumes could be potentially beneficial; thus, the PUOS should be interpreted cautiously. Moreover, the counting of indirect sets as 0.5 is not empirically derived; thus, a different value assigned to indirect sets could change the thresholds presented.",
+      "doi": "10.1007/s40279-026-02590-6",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155272/",
+      "relevance": 10,
+      "matched": [
+        "strength",
+        "hypertrophy",
+        "training",
+        "resistance",
+        "adaptation"
+      ]
+    },
+    {
+      "pmid": "43156205",
+      "title": "G-protein-coupled receptor activity mediates detrusor smooth muscle phasic contractility through regulation of membrane potential.",
+      "journal": "The Journal of physiology",
+      "journal_issn": "0022-3751",
+      "discipline": "physiology",
+      "date": "2026-Dec-09",
+      "authors": "Jason L Rengo, Thomas J Heppner, Grant W Hennig et al.",
+      "abstract": "The urinary bladder functions to store and release urine, yet how the sensation of bladder fullness is conveyed to and perceived by the CNS is not understood. During bladder filling, the detrusor smooth muscle (DSM) generates phasic contractions, resulting in pressure fluctuations within the bladder. These transient pressure events drive bursts of afferent nerve activity, yet the underlying mechanism leading to rhythmic contractions remains unclear. Here, we examined the role of Gq-protein-coupled receptor (GqPCR) activity in DSM excitability and contractility. Using ex vivo pressurized urinary bladder preparations and sharp microelectrode experiments on bladder strips from mice, we evaluated whole-bladder transient pressure events, whole-bladder DSM Ca2+ activity, and membrane potential in bladder strips. We found that global inhibition of urinary bladder GqPCR activity with YM-254890 abates phasic contractility and transient pressure events through a reduction in DSM Ca2+ activity and propagation of Ca2+ signals. Furthermore, we found that inhibition of GqPCRs significantly hyperpolarizes DSM and that activation of protein kinase C restores membrane potential to baseline levels. These findings highlight that GqPCR activity mediates DSM excitability and contractility in such a way as to result in phasic detrusor contractions and transient pressure events. KEY POINTS: Detrusor smooth muscle phasic contractions drive afferent nerve activity, yet the mechanism that maintains or enhances L-type voltage-dependent calcium channel opening and the resultant rhythmic contractions is not known. Gq-protein-coupled receptors (GqPCRs) are involved in voiding contractions, and agonists are also known to enhance detrusor phasic contractility. Broad-spectrum pharmacological inhibition of GqPCR signalling hyperpolarized detrusor membrane potential and significantly decreased Ca2+ signalling and phasic contractions. The resultant decrease in detrusor contractility required an electrochemical driving force for K+ and was attenuated by pretreatment with the protein kinase C inhibitor GF109203X or the large-conductance calcium-activated potassium (BK) channel inhibitor paxilline. These observations suggest that modulation of GqPCRs could be used to enhance or depress afferent nerve signalling in cases of overactive or underactive bladder pathologies.",
+      "doi": "10.1113/JP292424",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43156205/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43156048",
+      "title": "Impact of fetal growth restriction on brain volume, role of monoamine neurotransmitters and improving early detection.",
+      "journal": "The Journal of physiology",
+      "journal_issn": "0022-3751",
+      "discipline": "physiology",
+      "date": "2026-Dec-08",
+      "authors": "Jesse T Tu, Mauritz F Herselman, Zhen Yuan et al.",
+      "abstract": "Neurodevelopment is an important process that begins in early gestation, continues into adulthood and is regulated by neurotransmitters including monoamines. It is driven by the availability of substrates to the fetal brain and is highly sensitive to changes in the intrauterine environment. Fetal growth restriction (FGR) is defined as a fetus with a birth weight <10th centile, affects 5-10% of pregnancies globally and is a leading cause of stillbirth. Surprisingly, even in pregnancies at risk of FGR, it is only detected before birth about 50% of the time using standard methods such as ultrasound. The early detection of FGR is essential to improving neurodevelopmental outcomes in fetuses at risk. Advances in medical imaging technologies allow for non-invasive in utero detection of suspected FGR pregnancies through ultrasound, and more recently magnetic resonance imaging (MRI). MRI can determine fetal body and organ volumes and characterise cardiac function using different MRI imaging techniques. However, these measurements are labour intensive and require trained experts. Deep learning technologies can automate this process and provide extra information on fetal development. This review firstly aims to provide insights into the impact of FGR on neurodevelopment and the benefit of detection of FGR in improving outcomes. Secondly, this review compares different detection technologies and provides insight into applications of deep learning for the identification of FGR.",
+      "doi": "10.1113/JP291797",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43156048/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43156007",
+      "title": "How does intracellular Piezo1 regulate gastrointestinal smooth muscle function?",
+      "journal": "The Journal of physiology",
+      "journal_issn": "0022-3751",
+      "discipline": "physiology",
+      "date": "2026-Dec-08",
+      "authors": "Sierra Reis, Wandi Zhu",
+      "abstract": "",
+      "doi": "10.1113/JP292381",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43156007/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43155381",
+      "title": "Critical P O 2 is not a switch: Is muscle phosphocreatine recovery limited by oxygen availability in older skeletal muscle?",
+      "journal": "The Journal of physiology",
+      "journal_issn": "0022-3751",
+      "discipline": "physiology",
+      "date": "2026-Dec-08",
+      "authors": "L G D Kalemba, M T Hooijmans, J J de Koning et al.",
+      "abstract": "",
+      "doi": "10.1113/JP293015",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155381/",
+      "relevance": 4,
+      "matched": [
+        "recovery",
+        "oxygen"
+      ]
+    },
+    {
+      "pmid": "43155954",
+      "title": "Mistimed feeding reprograms the circadian organization of hepatic lipid metabolism.",
+      "journal": "American journal of physiology. Endocrinology and metabolism",
+      "journal_issn": "0193-1849",
+      "discipline": "physiology",
+      "date": "2026-Dec-08",
+      "authors": "Die Hu, Hai-Long Cui, Yu-Tong Chen et al.",
+      "abstract": "The timing of food intake is an important physiological cue for metabolic regulation, yet how mistimed feeding alters the temporal organization of hepatic metabolism remains unclear. We integrated time-resolved transcriptomics, quantitative lipidomics, and metabolic phenotyping in male mice subjected to daytime-restricted feeding (DRF) or nighttime-restricted feeding (NRF). Hepatic Bmal1-dependent circadian regulation was assessed using public transcriptomic and lipidomic datasets from clock-deficient and liver-rescued mouse models, and human relevance was evaluated in 6,559 adults from the National Health and Nutrition Examination Survey (NHANES) by examining daily energy-intake timing in relation to FibroScan-derived controlled attenuation parameter (CAP). Hepatic lipid metabolic pathways exhibited distinct temporal organization that was extensively remodeled by feeding time. Short-term DRF rapidly reprogrammed hepatic clock and lipid metabolic rhythms, with changes in lipogenesis and fatty acid oxidation. Prolonged feeding-time misalignment impaired glucose homeostasis, increased hepatic lipid deposition, enhanced lipogenic gene expression, reduced fatty acid oxidation, and remodeled hepatic lipid composition toward less-unsaturated triacylglycerols. In contrast, cardiac clock rhythms were comparatively resistant to feeding-time changes. Bmal1 deletion disrupted the temporal organization of lipid metabolism and remodeled lipid composition, whereas liver-specific Bmal1 restoration partially reinstated these temporal programs. In humans, a later midpoint of daily energy intake was associated with higher CAP. These findings identify feeding time as a physiological determinant of hepatic metabolic timing and suggest that temporal alignment between nutrient intake and tissue metabolic rhythms may contribute to metabolic homeostasis.",
+      "doi": "10.1152/ajpendo.90107.2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155954/",
+      "relevance": 4,
+      "matched": [
+        "metabolism",
+        "metabolic"
+      ]
+    },
+    {
+      "pmid": "43155945",
+      "title": "Adenosine A2A and A2B receptor signaling in central neurons promotes glucose and fatty acid release in the postprandial state.",
+      "journal": "American journal of physiology. Endocrinology and metabolism",
+      "journal_issn": "0193-1849",
+      "discipline": "physiology",
+      "date": "2026-Dec-08",
+      "authors": "Daniel S Lank, Brandon D Seltzer, Stefan R Hargett et al.",
+      "abstract": "Adenosine is a widely distributed signaling molecule that functions as a homeostatic regulator of neuronal, cardiovascular, immune, and metabolic functions through activation of adenosine receptors. Its levels rise during conditions of metabolic stress, hypoxia, or inflammation. Here, we show that administration of adenosine elicits an immediate and pronounced excursion of glucose and non-esterified fatty acids (NEFA) in mice refed for four hours (postprandial), whereas these responses are greatly attenuated in fasted mice. This adenosine-mediated postprandial response suggests that adenosine is a potent regulator of postprandial nutrient handling. Selective agonists and antagonists of A2A and A2B adenosine receptors demonstrate that activation of either receptor is sufficient to evoke adenosine's metabolic response, but both receptors must be inhibited simultaneously to abolish it. Adenosine strongly stimulates hepatic glucose production and adipose lipolysis, and this catabolic activity depends on sympathetic nerve activity as it requires autonomic signal transmission and is inhibited by blocking adrenergic receptors. Genetic ablation studies identify A2A and A2B receptors expressed on neurons, likely central neurons, as the primary site of action for mediating adenosine's effects on whole-body metabolism. Collectively, these data demonstrate that acute adenosine administration promotes centrally mediated metabolic effects, particularly during the postprandial period. Rigorous dissection of signaling pathways shows that A2A and A2B receptors are individually sufficient and collectively necessary for adenosine-mediated glucose and fatty acid excursions.",
+      "doi": "10.1152/ajpendo.90005.2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155945/",
+      "relevance": 2,
+      "matched": [
+        "metabolic",
+        "metabolism"
+      ]
+    },
+    {
+      "pmid": "43161224",
+      "title": "Anti-diabetic effects of stevia loaded in nano-niosomes in streptozotocin-induced diabetic rats: Relations with inflammatory, autophagy- and necroptosis-related markers.",
+      "journal": "Experimental physiology",
+      "journal_issn": "0958-0670",
+      "discipline": "physiology",
+      "date": "2026-Dec-09",
+      "authors": "Mahsa Seyfori, Hediyeh Teymosi-Kohnaki, Neda Mousavi-Niri et al.",
+      "abstract": "Diabetes mellitus (DM) is a chronic metabolic disorder and global health problem. Stevia is an extract from the leaves of Stevia rebaudiana Bertoni that has a wide range of beneficial effects for the treatment of various disorders. Although stevia has beneficial effects on the control of blood glucose, its stability, functionality and bioavailability need to be maintained during administration. This study aimed to determine the anti-diabetic effects of stevia loaded in nano-niosomes (Nano-Stevia) and explore its possible mechanisms. Eight healthy male rats (control group), along with 32 diabetic male rats (control diabetic, nano-niosomes, stevia and Nano-Stevia), were used. To induce DM, a single dosage of streptozotocin (STZ, 50 mg/kg) was injected intraperitoneally into each animal after overnight fasting. Rats received 1 mL of each drug (20 mg/kg) via oral gavage daily over 30 days. The expression of tumour necrosis factor-α (TNF-α), interleukin-6 (IL-6), hepatocyte nuclear factor 1-α (HNF1A) and glucokinase (GCK) genes, as well as p53, beclin-1, autophagy-related 5 (Atg5), receptor-interacting serine/threonine-protein kinase 1 (RIP1) and rho-associated coiled-coil-containing protein kinase 1 (ROCK1) proteins, was evaluated using real time-PCR and western blotting techniques. Treatment with Nano-Stevia decreased hyperglycaemia, down-regulated the mRNA levels of TNF-α and IL-6 but up-regulated the mRNA levels of GCK and HNF1A genes in the diabetic rats. Moreover, this treatment down-regulated the protein levels of p53, ROCK1, RIP1, Atg and beclin in the diabetic rats. These findings suggest the involvement of stevia loaded in nano-niosomes in inducing anti-diabetic effects, possibly with variations in inflammatory, autophagy-related and necroptosis-associated markers in male diabetic rats.",
+      "doi": "10.1113/EP091367",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43161224/",
+      "relevance": 1,
+      "matched": [
+        "metabolic"
+      ]
+    },
+    {
+      "pmid": "43155035",
+      "title": "Exertional heat illness risk factors: A prospective cohort study.",
+      "journal": "Experimental physiology",
+      "journal_issn": "0958-0670",
+      "discipline": "physiology",
+      "date": "2026-Dec-08",
+      "authors": "Megan R Robinson, Michael J Zurawlew, Hayley C Tyson et al.",
+      "abstract": "Strenuous activity increases the risk of exertional heat illness (EHI), which can be fatal. Risk factors for EHI are poorly understood, and empirical evidence relies upon retrospective clinical case reviews that lack objective measures and comparator controls. This prospective cohort study investigated the association between risk factors and EHI. Eight hundred and seven military recruits (805 males and 2 females) completed a 10.3 km loaded march [wet bulb globe temperature (WBGT) 11.2°C ± 3.6°C]. In the preceding 3 days, hydration (urine osmolality) and sleep (e.g., actigraphy) were objectively assessed. Questionnaires assessed previous EHI symptoms, acclimatisation, motivation, perceived stress, anxiety and sleep quality, and training records were accessed to determine 4 km fitness time. Mild EHI cases reported exercise-induced headache, dizziness or nausea, and severe EHI cases exhibited CNS disturbance plus hyperthermia (gastrointestinal temperature ≥39.5°C) and/or clinical evidence of end-organ damage. Multinomial logistic regression was adjusted for widely reported EHI risk factors and presented as odds ratios (OR) per interquartile range change (25th-75th percentile) for continuous variables or OR for binary variables. Of the 790 participants included in the analysis, 118 were classified as mild EHI and 40 as severe EHI. Associated with mild EHI were WBGT (OR = 1.471, P = 0.016), 4 km fitness time (OR = 1.747, P = 0.001), previous EHI symptoms (OR = 2.507, P < 0.001), perceived stress (OR = 1.734, P < 0.001) and pre-exercise anxiety (cognitive anxiety OR = 1.975, P < 0.001). Associated with severe EHI were WBGT (OR = 2.411, P < 0.001) and pre-exercise somatic anxiety (OR = 1.676, P = 0.042); there were suggestive associations for 4 km fitness time (OR = 1.652, P = 0.069) and pre-exercise cognitive anxiety (OR = 1.635, P = 0.066). Neither poor pre-exercise hydration nor poor recent sleep were associated with EHI. In conclusion, in a prospective cohort design, EHI was associated with elevated WBGT, lower aerobic fitness and previous EHI symptoms, but not with poor pre-exercise hydration or poor sleep. We also present preliminary evidence that perceived stress and anxiety were associated with EHI after adjustment for other risk factors.",
+      "doi": "10.1113/EP093672",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155035/",
+      "relevance": 5,
+      "matched": [
+        "exercise",
+        "training",
+        "aerobic"
+      ]
+    },
+    {
+      "pmid": "43159729",
+      "title": "Joint-Level Kinematics and Kinetics of Horizontal Deceleration Following Short Sprints in Male Athletes: A Statistical Parametric Mapping Study.",
+      "journal": "Journal of strength and conditioning research",
+      "journal_issn": "1064-8011",
+      "discipline": "physiology",
+      "date": "2026-Dec-09",
+      "authors": "Zhili Chen, Jianfeng Deng, Qingshan Zhang et al.",
+      "abstract": "Chen, Z, Deng, J, Zhang, Q, Girard, O, Harper, DJ, Ainsworth, B, Dai, B, and Li, Y. Joint-level kinematics and kinetics of horizontal deceleration following short sprints in male athletes: A statistical parametric mapping study. J Strength Cond Res XX(X): 000-000, 2026-This study aimed to compare the kinetics and kinematics of lower limb joints during the first and second steps of horizontal deceleration following 5 m (DEC5m) and 10 m (DEC10m) sprints and their association with deceleration performance. Twenty-eight trained male athletes completed 3 trials of DEC5m and DEC10m, while the motion and ground reaction forces were recorded using 3D motion capture and force plates. Joint angles, moments, and body velocity changes were calculated. Statistical parametric mapping with a 2-way repeated-measures analysis of variance was used to compare lower limb joint angles and moments during the first and second deceleration steps. Pearson's r was used to assess the relationships between joint mechanics and performance. Knee joint moments were significantly greater in the first vs. second step for both DEC5m and DEC10m. Sprint distance had no significantly overall effect on joint angles or moments; the only between-distance difference was a significantly greater knee extension moment during the second step of DEC10m than DEC5m. Faster deceleration in both conditions correlated with greater knee extension moments (r = 0.50-0.65), greater knee range of motion (ROM) (r = 0.51-0.67), and reduced hip ROM (r = 0.52-0.65). In addition, greater hip extensor moments correlated with faster DEC10m second-step deceleration (r = 0.49). The findings highlight distinct biomechanical characteristics of each braking step during deceleration from short sprints. Findings emphasize the role of knee and hip extensors strength and optimal hip ROM to enhance deceleration performance.",
+      "doi": "10.1519/JSC.0000000000005771",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43159729/",
+      "relevance": 9,
+      "matched": [
+        "sprint",
+        "athlete",
+        "strength",
+        "performance"
+      ]
+    },
+    {
+      "pmid": "43159697",
+      "title": "Braking Under Load: Mechanical Differences Between Handheld-Loaded and Accentuated Eccentric Countermovement Jumps.",
+      "journal": "Journal of strength and conditioning research",
+      "journal_issn": "1064-8011",
+      "discipline": "physiology",
+      "date": "2026-Dec-09",
+      "authors": "Lee A Bridgeman, Matthew Ellis, Christopher M Puleston et al.",
+      "abstract": "Bridgeman, LA, Ellis, M, Puleston, CM, Suchomel, TJ, Hughes, JD, Handford, M, and Bright, TE. Braking under load: Mechanical differences between handheld-loaded and accentuated eccentric countermovement jumps. J Strength Cond Res XX(X): 000-000, 2026-This study compared the braking phase force-time characteristics of accentuated eccentric loading (AEL) during countermovement jumps (CMJAEL) and loaded CMJs (CMJLOADED). Sample size was determined using Bayesian simulation-based power analysis. Thirty-nine university sports students (n = 28 men and n = 11 women; mean ± SD age: 22.48 ± 4.08 years; stature: 1.75 ± 0.09 m; mass: 75.04 ± 11.91 kg) performed CMJAEL and CMJLOADED using dumbbell loads equivalent to 20, 30, and 40% of body mass (BM). Braking-phase variables were derived from vertical ground reaction force-time data. Data were analyzed using Bayesian multilevel models, with effects evaluated using posterior probability of direction (pd) and probability of practical significance (ps). Countermovement jumpAEL resulted in shorter braking times and a greater mean braking rate of force development (RFD) than CMJLOADED at every matched load (ps = 99-100%), whereas CMJLOADED elicited greater mean braking force, force at braking end, net braking impulse, and braking power (ps = 68-100%), with differences increasing at heavier loads. Eccentric momentum was greater during CMJAEL than during CMJLOADED only in the 40% BM trials (ps = 99%). Later dumbbell release during CMJAEL was also associated with greater eccentric momentum, mean braking velocity, relative braking power, and RFD, alongside credible reductions in net braking impulse and relative braking force (pd = 96.8-100%). These findings indicate that CMJAEL and CMJLOADED elicit mechanically distinct braking-phase strategies despite matched external loads. Specifically, CMJAEL seems to emphasize braking RFD, whereas CMJLOADED seems to emphasize the magnitude of braking force.",
+      "doi": "10.1519/JSC.0000000000005776",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43159697/",
+      "relevance": 3,
+      "matched": [
+        "strength",
+        "power",
+        "sports"
+      ]
+    },
+    {
+      "pmid": "43154133",
+      "title": "Does Blood Flow Restriction Potentiate Postactivation Performance Enhancement Following Bodyweight Bulgarian Split Squats in Basketball Players?",
+      "journal": "International journal of sports physiology and performance",
+      "journal_issn": "1555-0265",
+      "discipline": "physiology",
+      "date": "2026-Dec-08",
+      "authors": "Hengxian Liu, Zheng Li, Junye Tao et al.",
+      "abstract": "PURPOSE: This study examined the impact of blood flow restriction (BFR) pressure during a bodyweight Bulgarian split squat on postactivation performance enhancement in jumping, sprinting, and change-of-direction performance. METHODS: Eighteen male collegiate basketball players completed 12 randomized, counterbalanced crossover sessions under 4 conditions: no-BFR and BFR at 110%, 130%, and 150% of systolic blood pressure (SBP). The conditioning activity consisted of 3 × 8 Bulgarian split squat repetitions per leg. Drop jump, 0- to 10- and 0- to 20-m sprint, and proagility were assessed at baseline (preconditioning activity) and 4, 8, 12, and 16 minutes postintervention, in separate testing sessions. RESULTS: Drop jump height was greater at 8 minutes under 130% SBP (Δ = +3.13 cm) and at 16 minutes under 150% SBP (Δ = +3.71 cm) compared with no-BFR (both P < .03). Drop jump peak power output was greater with 130% SBP than no-BFR (Δ = +2.87 W·kg-1, P < .001). At 8 minutes, 130% SBP produced the largest sprint improvements relative to no-BFR (0-10 m: Δ = -0.07 s, 0-20 m: Δ = -0.12 s; both P < .001). Compared with no-BFR, proagility performance improved from 8 to 16 minutes across all BFR conditions, with the greatest benefits under 130% SBP (Δ ≈ -0.15 to -0.16 s; all P < .001). CONCLUSION: Bodyweight Bulgarian split squats combined with BFR can enhance acute explosive performance, with pressure-dependent responses most evident for jumping outcomes. Overall, 130% SBP produced the most consistent benefits at 8 to 12 minutes, whereas 150% SBP showed delayed benefits for selected outcomes at ∼16 minutes.",
+      "doi": "10.1123/ijspp.2026-0218",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154133/",
+      "relevance": 8,
+      "matched": [
+        "performance",
+        "sprint",
+        "power"
+      ]
+    },
+    {
+      "pmid": "43154132",
+      "title": "Performance Factors Associated With 10-Minute Rowing Ergometer Test in Female Traditional Rowers: A Machine Learning Approach.",
+      "journal": "International journal of sports physiology and performance",
+      "journal_issn": "1555-0265",
+      "discipline": "physiology",
+      "date": "2026-Dec-08",
+      "authors": "Beñat Larrinaga, Patxi León-Guereño, Alfonso Penichet-Tomás et al.",
+      "abstract": "PURPOSE: Owing to the specific physiological, morphological, and technical characteristics of female traditional rowing and the scarcity of evidence in this category, this study identified the main parameters associated with performance during a 10-minute maximal rowing ergometer test. METHODS: Twenty-two female traditional rowers competing in the second division of Biscay participated in the study (mean age: 24.69 [4.26] y, rowing experience: 5.73 [4.55] y). Mean height and body mass were 1.67 (0.07) m and 64.00 (5.83) kg, respectively. Statistical and machine-learning models were applied to predict performance, with cross-validation and variable importance analysis conducted using SHAP (SHapley Additive Explanations) values. RESULTS: The random forest model showed the highest predictive accuracy (R2 = .85, root mean square error = .13 W·kg-1, mean absolute error = 0.11 W·kg-1). Relative maximal aerobic power (MAP) emerged as the most influential predictor of performance, followed by muscle mass percentage, peak power over 10 strokes, body fat percentage (negative association), and power at lactate threshold (Dmax). The analysis identified a MAP threshold between 2.75 and 3.3 W·kg-1, beyond which further increases were not associated with proportional performance improvements. CONCLUSIONS: Relative MAP, skeletal muscle mass, and short-duration peak power were positively associated with performance, while body fat percentage showed a negative relationship. The identification of a MAP threshold offers practical implications for training prescription, suggesting diminishing returns beyond a certain aerobic power level. Given the limited research in female traditional rowing, these findings provide valuable insights for coaches and technical staff in performance assessment, training design, and long-term athlete development.",
+      "doi": "10.1123/ijspp.2026-0089",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154132/",
+      "relevance": 12,
+      "matched": [
+        "performance",
+        "training",
+        "aerobic",
+        "power",
+        "lactate",
+        "athlete"
+      ]
+    },
+    {
+      "pmid": "43159707",
+      "title": "EXERT-BCH: Randomized Study of EXErcise Regimens to Improve Body Composition after Treatment for Breast Cancer.",
+      "journal": "Applied physiology, nutrition, and metabolism = Physiologie appliquee, nutrition et metabolisme",
+      "journal_issn": "1715-5312",
+      "discipline": "physiology",
+      "date": "2026-Dec-09",
+      "authors": "David Carpenter, Chris Peluso, Dominic Sulpizio et al.",
+      "abstract": "To compare two supervised resistance training regimens on changes in body composition in women treated for breast cancer, 30 participants were randomized to a two-month, resistance training arm based on [1] American College of Sports Medicine recommendations (AR) or [2] the 6-12-25 resistance training regimen utilizing varied repetitions, time under tension, rest intervals, and loads. AR mean age was 57 years (IQR 51-61) and 6-12-25 was 50 years (IQR 44-55). 54% of AR and 60% of 6-12-25 had DCIS/stage 1 breast cancer. Most participants were on anti-hormonal therapy (87% AR, 60% 6-12-25). Baseline characteristics were similar between groups, though AR had a higher body fat (34.4 vs. 28.3%, respectively) and lower muscle mass (35.5 vs. 39.3%, respectively). On average, one class was missed per participant (range 0-5) and all participants met adherence over 75%. Coach score was similar between groups (AR 2.5 and 6-12-25 2.6). Body fat decreased from 34.4 to 34.3% (p=0.041, rrb -0.61) in AR and from 28.3 to 26.1% in 6-12-25 (p=0.05, rrb -0.58). Muscle mass increased in AR from 35.5 to 35.7% (p=0.007, rrb 0.77), and in 6-12-25 arm from 39.3 to 40.3% (p=0.035, rrb 0.62). Changes in muscle mass, fat mass, phase angle, and metabolic rate between arms were not significant. No protocol-limiting injuries occurred. Both the 6-12-25 and ACSM-based resistance training regimens were safe and effective for improving muscle mass and body composition in women treated for breast cancer, supporting their use as complementary options in exercise oncology survivorship programs.",
+      "doi": "10.1139/apnm-2026-0252",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43159707/",
+      "relevance": 11,
+      "matched": [
+        "exercise",
+        "training",
+        "metabolic",
+        "resistance",
+        "sports"
+      ]
+    },
+    {
+      "pmid": "43159706",
+      "title": "The impact of oral sucralose ingestion during exercise on markers of gastrointestinal discomfort and damage among healthy adults.",
+      "journal": "Applied physiology, nutrition, and metabolism = Physiologie appliquee, nutrition et metabolisme",
+      "journal_issn": "1715-5312",
+      "discipline": "physiology",
+      "date": "2026-Dec-09",
+      "authors": "Zachary McKenna, Amanda Slezsak, Paul O'connor et al.",
+      "abstract": "Ten male (n=3) and female (n=7) healthy adults completed two 60-min running sessions at 70% VO2max after ingestion of sucralose or water. GI symptoms were monitored and plasma intestinal fatty acid binding protein (I-FABP) and claudin-3 (CLDN3) were measured. A significant effect of exercise was observed for plasma I-FABP (p=0.011), but no difference between water placebo or sucralose were detected. GI symptoms were more severe in the sucralose exercise trial vs. placebo (0.339 ± 0.299 vs. 0.095 ± 0.158 vs., p=0.02). Sucralose ingestion prior to, and during exercise may lead to GI discomfort, but the mechanisms are currently unknown. ISRCTN registry (ISRCTN94557091).",
+      "doi": "10.1139/apnm-2026-0184",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43159706/",
+      "relevance": 7,
+      "matched": [
+        "exercise",
+        "vo2"
+      ]
+    },
+    {
+      "pmid": "43159704",
+      "title": "The combination of fish oil supplementation and voluntary physical activity mitigates the decline in motor performance and muscle vascular rarefaction in chronic kidney disease model.",
+      "journal": "Applied physiology, nutrition, and metabolism = Physiologie appliquee, nutrition et metabolisme",
+      "journal_issn": "1715-5312",
+      "discipline": "physiology",
+      "date": "2026-Dec-09",
+      "authors": "Wilson Max Almeida Monteiro de Moraes, Larissa Lorrayne, Pamella Ramona Moraes De Souza et al.",
+      "abstract": "Vascular rarefaction in skeletal muscle is a key factor in chronic kidney disease (CKD) and is associated with exercise intolerance and reduced quality of life. This study examined whether fish oil (FO) influences muscle capillarization and exercise capacity in CKD, as well as its potential combined effect with physical activity. Wistar rats were randomly assigned to either sham surgery (SHAM) or 5/6 nephrectomy (5/6NFx). The animals were separated into four groups and treated for 8 weeks: animals received a placebo (water) (SHAM and 5/6NFx) or FO (SHAM+FO and 5/6NFx+FO), 3x/week via gavage (40-70ml). In a second series of experiments, animals were exposed to an enrichment environment to increase voluntary physical activity in 5/6NFx animals, with or without FO supplementation. The supplementation consisted of 540 mg/g of eicosapentaenoic acid and 100 mg/g of docosahexaenoic acid. Exercise tolerance, oxygen consumption, blood flow, as well as citrate synthase activity and capillary/muscle fiber in the soleus were evaluated using a histological technique. Plasma levels of metabolites involved in nitric oxide synthesis were examined. First, we found that FO supplementation alone had limited effects on renal function and acid-base balance. However, a combination of FO supplementation and voluntary physical activity mitigated the decline in treadmill exercise tolerance, oxygen consumption, and muscle vascular rarefaction in the CKD model. These protective effects are mediated by increased muscle citrate synthase activity and nitric oxide bioavailability in the circulation. Thus, the synergism between FO supplementation and physical activity is a promising strategy to counteract the deleterious outcomes of CKD.",
+      "doi": "10.1139/apnm-2026-0155",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43159704/",
+      "relevance": 13,
+      "matched": [
+        "performance",
+        "physical activity",
+        "exercise",
+        "oxygen"
+      ]
+    },
+    {
+      "pmid": "43159701",
+      "title": "Residual force depression is independent of shortening contraction-mode when matched for joint level work.",
+      "journal": "Applied physiology, nutrition, and metabolism = Physiologie appliquee, nutrition et metabolisme",
+      "journal_issn": "1715-5312",
+      "discipline": "physiology",
+      "date": "2026-Dec-09",
+      "authors": "Deemetrius Masuka, Alex Zero, Geoffrey Alonzo Power",
+      "abstract": "Active muscle shortening reduces steady-state isometric force as compared with an isometric contraction (residual force depression (rFD)). rFD is assessed using isokinetic (IsoK) contractions (constrained velocity), it's unknown if this is affected by isotonic (IsoT) contractions (constrained load) which better reflects everyday movement. Displacement and mean velocity of shortening were matched between shortening contraction modes to control mechanical work and induce rFD in the ankle dorsiflexors in adults. Following active shortening, rFD occurred and was not different between contraction modes (IsoT: -11.4±7.7 %; IsoK: -11.9±9.9 %) . Therefore, rFD is independent of dynamometer contraction mode when matched for mechanical work.",
+      "doi": "10.1139/apnm-2026-0154",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43159701/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43159699",
+      "title": "A nutrient profiling approach to evaluating the nutritional quality of Canadian school food programs: Application of the Canadian Food Scoring System (CFSS).",
+      "journal": "Applied physiology, nutrition, and metabolism = Physiologie appliquee, nutrition et metabolisme",
+      "journal_issn": "1715-5312",
+      "discipline": "physiology",
+      "date": "2026-Dec-09",
+      "authors": "Annette Blais, Hayun Jeong, Mavra Ahmed et al.",
+      "abstract": "The recent release of Canada's National School Food Policy marks progress toward harmonization of school food programs (SFPs) in Canada, but the policy lacks concrete plans for implementing nutrition guidelines and evaluation strategies. While earlier research has assessed the nutritional quality of Canadian SFPs using overall dietary quality indices (e.g., the Healthy Eating Food Index (HEFI) 2019), these indices are likely not scalable or suitable for assessing individual foods or single-component meals like snacks, which are common in SFPs. This study addresses this gap by assessing the nutritional quality of Canadian SFPs using the Canadian Food Scoring System (CFSS), a nutrient profiling model that measures alignment of individual foods with Canada's Food Guide (CFG) 2019. Using a database of self-reported SFP menus across Canada, we assessed the nutritional quality of menu items using the CFSS and evaluated its agreement with HEFI scores using Pearson's correlation. Mean CFSS scores were approximately 66% for breakfast and snack meals, and 56% for lunch meals, showing moderate CFG 2019 alignment. Overall, the CFSS classified 57% of meals as 'Good' or 'Excellent' and 15% as 'Poor' or 'Very Poor' according to CFG 2019. Pearson's correlation between CFSS and HEFI scores was large (0.59), with variation by meal type. The observed moderate alignment of Canadian SFPs to CFG 2019 underscores the need for standardized nutrition guidance and monitoring to support consistent implementation of dietary recommendations in schools and positions the CFSS as a standardized, policy-aligned tool for assessing individual foods and simple meals in Canadian SFPs.",
+      "doi": "10.1139/apnm-2026-0131",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43159699/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43160492",
+      "title": "Dietary sugar composition, biological aging, and mortality and life expectancy: a multi-omics prospective cohort study.",
+      "journal": "The American journal of clinical nutrition",
+      "journal_issn": "0002-9165",
+      "discipline": "nutrition",
+      "date": "2026-Dec-09",
+      "authors": "Li Cui, Jia-Xin Leng, Qi-Lin Ma et al.",
+      "abstract": "BACKGROUND: Specific dietary sugars have been linked to accelerated epigenetic aging and multiple health outcomes. OBJECTIVES: Our study aimed to examine the prospective association of dietary sugar composition with mortality and life expectancy, integrating multi-omics data to explore potential diet-gene interaction and the underlying molecular pathways. METHODS: This prospective cohort study included 142,606 healthy adult participants from UK Biobank, with dietary information collected by up to five (median: 2) 24-hour recalls. Dietary free sugars, non-free sugars, and their derived ratio were examined for the relationships with risk of all-cause mortality and life expectancy. Potential interaction with a longevity polygenic risk score (PRS) and mediation by biological aging acceleration were further assessed. Plasma metabolomic and proteomic signatures of the dietary sugar ratio were also identified and examined for their roles in the sugar-mortality relationship. RESULTS: The free/non-free sugar ratio showed a linear positive association with all-cause mortality (hazard ratio comparing the top with the bottom quintile: 1.28; 95% CI: 1.17, 1.40; P-trend <0.001), 21.3% of which was significantly mediated by biological aging acceleration. The dietary sugar ratio was associated with mortality regardless of genetic predisposition to longevity. At age 45, participants with a high PRS and low sugar ratio had a 0.82-year gain in life expectancy, when compared to those with a low PRS and high sugar ratio. There were 10 metabolites, reflecting the degree of saturation of fatty acids and systemic low-grade inflammation, which collectively mediated 27.8% of the association with mortality. Moreover, the dietary sugar ratio was associated with a group of plasma proteins largely involved in stress and inflammatory responses. CONCLUSIONS: A higher ratio of dietary free sugars to non-free sugars is a robust predictor of all-cause mortality, independent of genetic predisposition to longevity. This association is partly mediated by accelerated biological aging and metabolic alterations involving fatty acid dysregulation and systemic inflammation.",
+      "doi": "10.1016/j.ajcnut.2026.101666",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43160492/",
+      "relevance": 8,
+      "matched": [
+        "diet",
+        "dietary",
+        "protein",
+        "fat"
+      ]
+    },
+    {
+      "pmid": "43154331",
+      "title": "The Core of Nutritional Sciences for Predoctoral Training Programs: Exploration Using a Modified Delphi Study Design.",
+      "journal": "The American journal of clinical nutrition",
+      "journal_issn": "0002-9165",
+      "discipline": "nutrition",
+      "date": "2026-Dec-08",
+      "authors": "Patricia A Cassano, Joshua W Miller, Laura E Murray-Kolb et al.",
+      "abstract": "BACKGROUND: Graduate education in nutritional sciences prepares future leaders across the full translational spectrum from cells to communities. Efforts to define optimal pre-doctoral training in nutritional sciences in the early 2000s emphasized core training in nutritional sciences. We sought to identify the core training areas for doctoral programs within modern nutritional sciences. OBJECTIVE: The objective was to identify the core areas of training with the goal to both strengthen and support nutrition's unique academic identity. METHODS: We used a modified Delphi study design, using surveys and discussions, to collect data about existing programs from leaders and stakeholders in graduate nutritional sciences doctoral education. RESULTS: Topic areas that were considered core were grouped into 7 categories including research methods, data analysis, in vivo nutritional sciences, individual health and wellness, population health and wellness, communication, and other. New areas identified as core included microbiome, precision nutrition, and data science/artificial intelligence. Our key findings highlight both enduring strengths of current programs and critical gaps that should be addressed to align curricula with current and future scientific priorities and to best prepare trainees for future roles in research, policy and practice. An important finding is the need to more explicitly prepare PhD trainees to engage across the full translational spectrum with expertise in discovery science and preparation to contribute to evidence-informed policy and practice. CONCLUSION: A deliberate evolution of doctoral training in nutritional sciences can strengthen the integrative expertise and scientific rigor of future leaders, advancing both nutrition science and its real-world application.",
+      "doi": "10.1016/j.ajcnut.2026.101662",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154331/",
+      "relevance": 6,
+      "matched": [
+        "nutrition",
+        "training"
+      ]
+    },
+    {
+      "pmid": "43158818",
+      "title": "Milk thistle silymarin supplementation reduces exercise-induced muscle damage and oxidative stress: a randomized controlled trial.",
+      "journal": "Journal of the International Society of Sports Nutrition",
+      "journal_issn": "1550-2783",
+      "discipline": "nutrition",
+      "date": "2026-Dec-30",
+      "authors": "Bahram Jamali Gharakhanlou, Bita Rahmani, Akram Amaghani et al.",
+      "abstract": "BACKGROUND: Intense exercise induces muscle damage and oxidative stress. This study evaluated the effect of silymarin supplementation on muscle damage and oxidative stress markers after acute aerobic exercise. METHODS: Twenty active men (mean age 25.09 ± 2.11 years) were allocated to silymarin (n = 10; target dose 6 mg/kg/day) or placebo (n = 10) in a double-masked design. After 14 days of supplementation, participants completed a treadmill running protocol (65-70% heart rate reserve). Serum creatine kinase (CK), myeloperoxidase (MPO), and total antioxidant capacity (TAC) were measured before and immediately after exercise. Pre-to-post changes were compared between groups using analysis of covariance (ANCOVA); significance was set at p < 0.05. RESULTS: Exercise significantly increased CK and MPO in both groups (p<0.05). The increases in CK (Δ88.19 vs. Δ127.35 IU/L; p = 0.046) and MPO (p = 0.039) were smaller in the silymarin group than in the placebo group. TAC rose significantly from pre- to post-exercise only in the silymarin group, and this change differed between groups (p = 0.003). CONCLUSION: Fourteen days of silymarin supplementation was associated with smaller exercise-induced increases in CK and MPO and a higher post-exercise TAC in active men, suggesting a possible protective effect on markers of muscle damage and oxidative stress after a single aerobic session.",
+      "doi": "10.1080/15502783.2026.2770966",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43158818/",
+      "relevance": 7,
+      "matched": [
+        "supplement",
+        "exercise",
+        "creatine"
+      ]
+    },
+    {
+      "pmid": "43157952",
+      "title": "Mapping fermented food prevalence and intake across European regions: results from the Promoting Innovation of Fermented Foods (PIMENTO) study - ERRATUM.",
+      "journal": "The British journal of nutrition",
+      "journal_issn": "0007-1145",
+      "discipline": "nutrition",
+      "date": "2026-Dec-09",
+      "authors": "Michail Syrpas, Theodoros Smiliotopoulos, Signe Adamberg et al.",
+      "abstract": "",
+      "doi": "10.1017/S0007114526109805",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43157952/",
+      "relevance": 2,
+      "matched": [
+        "food"
+      ]
+    },
+    {
+      "pmid": "43157949",
+      "title": "Adherence to healthy lifestyle and cognitive function: results from a cross-sectional study of community-dwelling Lebanese older adults.",
+      "journal": "The British journal of nutrition",
+      "journal_issn": "0007-1145",
+      "discipline": "nutrition",
+      "date": "2026-Dec-09",
+      "authors": "Berna Rahi, Maha Ezzeddine, Hana Harb et al.",
+      "abstract": "This cross-sectional study aimed to examine the association between adherence to a healthy lifestyle and cognitive function in community-dwelling Lebanese older adults. We conducted a secondary data analysis using data from a cross-sectional study of older adults aged ≥65 years old. Cognitive function was assessed using validated Arabic versions of the Rowland Universal Dementia Assessment Scale (RUDAS), Informant Questionnaire on Cognitive Decline in the Elderly (IQCODE) and 10/66 Dementia Research Group (DRG) tools and was measured as a binary variable (decline v. no decline). The Healthy lifestyle index (HLI) was based on five components: diet, BMI, alcohol consumption, smoking and physical activity. Each component was scored 0-4 and summed to form the HLI score (0-20), which was divided into quartiles and then grouped into three categories: low (Q1:0-7), moderate (Q2-Q3:8-11) and high adherence (Q4: ≥12). The study sample included 434 participants. One-third of the participants showed impaired cognitive function and were significantly more likely to be females, older, less educated, taking more medications, less socially active and generally exhibiting low adherence to a healthy lifestyle. Participants in the highest HLI category were significantly associated with a lower prevalence of impaired cognitive function as measured by RUDAS (16·8 %; p = <0·001) and IQCODE (18·0 %; p = 0·04) but not by 10/66 DRG (17·2 %; p = 0·25). Additionally, participants with the highest adherence to HLI had 77 % lower odds of impaired cognitive function compared with those in the lowest HLI adherence group when assessed by RUDAS (OR = 0·23, 95 %CI: 0·12-0·45, p < 0·001), though this association was NS when assessed by IQCODE (Model 1: OR = 0·49, 95 %CI: 0·17-1·23, p = 0·15 and model 2: OR = 0·60, 95 % CI: 0·22-1·67, p = 0·33) and 10/66 DRG (Model 1: OR = 0·43, 95 % CI: 0·17-1·58, p = 0·20 and fully adjusted model: OR = 0·47, 95 % CI: 0·12-1·85, p = 0·28). The results suggest that a healthy lifestyle might be associated with a lower prevalence of impaired cognitive function in older adults, especially in its early stages.",
+      "doi": "10.1017/S0007114526109489",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43157949/",
+      "relevance": 2,
+      "matched": [
+        "diet",
+        "physical activity"
+      ]
+    },
+    {
+      "pmid": "43157904",
+      "title": "Planetary Health Diet Index and depression, anxiety, and psychological distress in adults: a cross-sectional study with dose-response analysis.",
+      "journal": "The British journal of nutrition",
+      "journal_issn": "0007-1145",
+      "discipline": "nutrition",
+      "date": "2026-Dec-09",
+      "authors": "Nima Radkhah, Sina Naghshi, Maryam Saghafi et al.",
+      "abstract": "Dietary patterns are increasingly recognized as a promising approach to address the rising prevalence of mental disorders. However, food systems, at the same time, drive planetary boundary transgressions. This study therefore investigated the association between adherence to the Planetary Health Diet Index (PHDI)-which quantifies the EAT-Lancet reference diet designed to optimize human health while minimizing environmental impact-and depression, anxiety, and psychological distress. This large-scale cross-sectional study included healthcare center employees aged 18-55 years. Dietary intakes were assessed using a validated dish-based, 106-item semi-quantitative food frequency questionnaire. Depression and anxiety were assessed using the Hospital Anxiety and Depression Scale (HADS), and psychological distress using the General Health Questionnaire (GHQ). Multivariable Poisson regression with the sandwich estimator was used to estimate prevalence ratios (PRs) and corresponding 95% confidence intervals (CIs). Dose-response analyses were also performed using restricted cubic splines. Among 3,235 adults, comparing participants in the highest versus lowest PHDI quartile, the PRs (95% CIs) for depression, anxiety, and psychological distress were 0.88 (0.78 - 0.99), 0.77 (0.62 - 0.95), and 0.90 (0.75 - 1.08), respectively. Dose-response analyses also suggested no departure from linearity. Higher adherence to the EAT-Lancet diet, quantified by PHDI, may be beneficially associated with mental disorders; however, since we could not establish temporality, as in all cross-sectional studies, further prospective studies are essential to confirm these findings.",
+      "doi": "10.1017/S0007114526109672",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43157904/",
+      "relevance": 5,
+      "matched": [
+        "diet",
+        "dietary",
+        "food"
+      ]
+    },
+    {
+      "pmid": "43157893",
+      "title": "Effects of dietary liquid acids blend on growth performance, plasma biochemical parameters, gut function and fecal microbiota in weaned piglets.",
+      "journal": "The British journal of nutrition",
+      "journal_issn": "0007-1145",
+      "discipline": "nutrition",
+      "date": "2026-Dec-09",
+      "authors": "Zhen Luo, Yuxiang Yang, Zhe Wang et al.",
+      "abstract": "The present study aimed to investigate the effects of dietary supplementation with the liquid acids blend (LA) on growth performance, plasma parameters, gut function and fecal microbiota in weaned piglets. Sixteen weaned piglets were randomly assigned to 2 treatments and fed either a basal diet (CON) or a basal diet supplemented with 3 kg/ton LA in a 30-day trial. Results showed that LA supplementation has little effect on growth performance compared with the CON group (P > 0.05). LA supplementation decreased alkaline phosphatase activity and oxidative stress by increasing the activities of superoxide dismutase and catalase in the plasma and liver, while decreasing the content of malondialdehyde in the jejunum and ileum. LA decreased the gene expression of interleukin (IL)-33 in the jejunal, ileal and colonic tissues, T helper 2 (Th2) cells in the peripheral blood mononuclear cells and IL-13 concentration in the plasma. LA increased the ratio of villus height/crypt depth and occludin expression in the jejunum and ileum, nuclear factor erythroid 2-related factor 2 (Nrf2) expression in the ileal epithelial cells and enteroendocrine cells, but not in the goblet cells. LA increased the relative abundance of fecal Olsenella and Collinsella, which showed positive correlation with RETIC, decreased the relative abundance of Odoribacter, which showed positive correlation with IL-13. In conclusion, dietary LA supplementation alleviated oxidative stress, biochemical disturbances and Th2-type cytokine, enhanced gut function and modulated fecal microbiota, providing a reference for nutritional intervention to improve the health of piglets.",
+      "doi": "10.1017/S0007114526109660",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43157893/",
+      "relevance": 11,
+      "matched": [
+        "diet",
+        "dietary",
+        "performance",
+        "nutrition",
+        "supplement"
+      ]
+    },
+    {
+      "pmid": "43157892",
+      "title": "Folate status and masked vitamin B12 deficiency in UK adults before mandatory folic acid fortification: findings from the cross-sectional National Diet and Nutrition Survey (2008-2023).",
+      "journal": "The British journal of nutrition",
+      "journal_issn": "0007-1145",
+      "discipline": "nutrition",
+      "date": "2026-Dec-09",
+      "authors": "Vickie S Braithwaite, David Collins, Polly Page et al.",
+      "abstract": "Mandatory folic acid fortification of non-wholemeal wheat flour has been introduced in the UK and is expected to be fully implemented by the end of 2026. Concerns remain that higher folate exposure may mask the haematological manifestations of vitamin B12 deficiency, resulting in biochemical deficiency with normal haemoglobin (Hb) concentration and mean corpuscular volume (MCV). We investigated whether folate status or intake was associated with masked vitamin B12 deficiency among UK adults before implementation of mandatory fortification.Data were obtained from adults (≥19 years) participating in the National Diet and Nutrition Survey (2008-2023; n=4,764). Masked vitamin B12 deficiency was defined as serum vitamin B12 <150 pmol/L and an absence of both anaemia (women: Hb>120 g/L, men: Hb>130 g/L) and macrocytosis (MCV <100 fL).Higher red blood cell (RBC) folate, serum folate, and total folate intake were associated with a lower prevalence of masked vitamin B12 deficiency. Compared with participant in the lowest RBC-folate tertile, those in the highest tertile had 79% lower odds of masked vitamin B12 deficiency (OR 0.21; 95% CI 0.11-0.41). There was no evidence that folate status or intake modified the association between vitamin B12 deficiency and haematological indicators (all P-interaction >0.05).In this nationally representative pre-folic acid fortification population, higher folate exposure was not associated with masked vitamin B12 deficiency and did not modify associations between vitamin B12 deficiency and haematological indicators. These findings offer an important baseline for future evaluation of mandatory folic acid fortification in the UK.",
+      "doi": "10.1017/S0007114526109684",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43157892/",
+      "relevance": 10,
+      "matched": [
+        "nutrition",
+        "diet",
+        "vitamin",
+        "meal"
+      ]
+    },
+    {
+      "pmid": "43155890",
+      "title": "Food Rejection and Eating Behavior Traits as Predictors of Nutritional Risk in Turkish Preschool-Aged Children: A Cross-sectional Study.",
+      "journal": "The British journal of nutrition",
+      "journal_issn": "0007-1145",
+      "discipline": "nutrition",
+      "date": "2026-Dec-09",
+      "authors": "Sümeyra Şahin Bayram, Burak Küçük, Ayşenur Kardelen Vural",
+      "abstract": "Food rejection and problematic eating behaviors during the preschool period may affect dietary variety and increase nutritional risk. This study examined the associations between food rejection, eating behavior traits, and nutritional risk among preschool children. A cross-sectional study was conducted with 190 children aged 36-60 months and a caregiver for each child at a university-affiliated preschool in Konya, Türkiye. Anthropometric measurements were obtained from both children and their caregivers. Body mass index (BMI) was calculated as weight (kg) divided by height squared (m2). For children, BMI-for-age and mid-upper arm circumference-for-age z-scores were calculated. Nutritional risk was assessed using the Turkish version of the Nutrition Screening Tool for Every Preschooler-Türkiye (NutriSTEP®-Türkiye), food rejection using the Child Food Rejection Scale (CFRS), and eating behavior traits using the Children's Eating Behavior Questionnaire (CEBQ). Some (19.5% and 18.9%, respectively) of the children had moderate and high nutrition risk. NutriSTEP® scores showed strong positive correlations with total food rejection (r=0.799, p<0.001) and food fussiness (r=0.706, p<0.001), and a moderate negative correlation with enjoyment of food (r=-0.661, p<0.001). In contrast, the correlation between NutriSTEP® and BMI-for-age z-score was weak (r=-0.159, p=0.028). In hierarchical regression analysis, total food rejection (β=0.451), food fussiness (β=0.257), and enjoyment of food (β=-0.255) showed the strongest associations with nutritional risk (p<0.001). Food rejection and food fussiness were more strongly associated with nutritional risk among preschool-aged children than BMI-for-age and MUAC-for-age z-scores. In conclusion, food rejection and food fussiness were more strongly associated with nutritional risk than anthropometric indicators in preschool-aged children.",
+      "doi": "10.1017/S0007114526109726",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155890/",
+      "relevance": 8,
+      "matched": [
+        "nutrition",
+        "food",
+        "diet",
+        "dietary"
+      ]
+    },
+    {
+      "pmid": "43155889",
+      "title": "Changes in sweet beverage consumption, beverage substitutions, and mortality: A prospective cohort study from the Norwegian Women and Health Study.",
+      "journal": "The British journal of nutrition",
+      "journal_issn": "0007-1145",
+      "discipline": "nutrition",
+      "date": "2026-Dec-09",
+      "authors": "Marie Hauan, Daniel B Ibsen, Andrew Mashchak et al.",
+      "abstract": "Sugar-sweetened beverage (SSB) consumption is linked to several non-communicable diseases, but less evidence exists for associations between changes in consumption of SSBs, artificially sweetened beverages (ASBs), 100% juice and health outcomes. Additionally, knowledge of the health effects of replacing one sweet beverage with another is limited. Therefore, we assessed how changes in consumption of SSBs, ASBs, and juice, as well as substituting one sweet beverage for an equivalent amount of another, were associated with all-cause and cancer mortality in the Norwegian Women and Health Study (NOWAC). Data from 26,522 participants were collected using food frequency questionnaires at two time points. During a median follow-up of 15.2 years, 1,309 deaths occurred, including 846 cancer-related deaths. We used Cox proportional hazards regression to estimate hazard ratios (HRs) and 95% confidence intervals (CIs). Changes in SSB or ASB consumption were not associated with all-cause or cancer mortality. Conversely, each 210 mL/day increase in juice consumption was suggestively associated with higher all-cause (HR = 1.16, 95% CI: 1.06-1.27) and cancer mortality (HR = 1.13, 95% CI: 1.00-1.26); however, the association with cancer mortality became non-significant after adjusting for multiple testing. Substituting one sweet beverage for another was not associated with all-cause or cancer mortality. In conclusion, increased juice consumption was positively associated with mortality in the NOWAC cohort, while no associations were observed for changes in SSB or ASB consumption or for replacing one sweet beverage with another. Further research on longitudinal sweet beverage changes is needed to confirm our observations in other populations.",
+      "doi": "10.1017/S000711452610974X",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155889/",
+      "relevance": 1,
+      "matched": [
+        "food"
+      ]
+    },
+    {
+      "pmid": "43155885",
+      "title": "Krill oil and skeletal muscle health across ageing, long-term conditions and multimorbidity: current evidence, mechanistic insights and future directions.",
+      "journal": "The British journal of nutrition",
+      "journal_issn": "0007-1145",
+      "discipline": "nutrition",
+      "date": "2026-Dec-09",
+      "authors": "Marion Guerrero-Wyss, Oliver Hayman, Estefania Fuentes Avalos et al.",
+      "abstract": "The progressive loss of skeletal muscle mass, strength and function contributes to frailty, disability and loss of independence in older adults and is further exacerbated by long-term conditions (LTCs) and multimorbidity. Nutritional strategies targeting mechanisms underlying muscle decline may support healthy ageing. Krill oil is a marine-derived source of EPA and DHA characterised by a phospholipid-rich, predominantly phosphatidylcholine, matrix and the presence of astaxanthin. These characteristics distinguish krill oil from many conventional fish oil formulations and provide a rationale for evaluating its potential skeletal muscle effects separately. This narrative review critically evaluates current preclinical, experimental and human evidence on krill oil and skeletal muscle health, examines potential biological mechanisms, and considers its relevance in ageing, LTCs and multimorbidity. Where direct krill oil evidence is limited, mechanistic evidence from individual bioactive components is considered and distinguished from krill oil-specific evidence. Preliminary findings support a biologically plausible role for krill oil in muscle preservation; however, the evidence remains limited by small sample sizes, heterogeneous populations and study designs, variation in intervention duration and outcome selection, and limited direct muscle-specific endpoints. Evidence in individuals with LTCs and multimorbidity is particularly scarce, despite their greater risk of accelerated muscle decline. Overall, current evidence supports further investigation but remains insufficient to establish clinical efficacy for preserving skeletal muscle health in older adults or individuals with LTCs or multimorbidity. Adequately powered clinical trials incorporating molecular, metabolic, neuromuscular and clinically relevant functional outcomes are required before definitive conclusions can be drawn.",
+      "doi": "10.1017/S0007114526109751",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155885/",
+      "relevance": 1,
+      "matched": [
+        "nutrition"
+      ]
+    },
+    {
+      "pmid": "43154205",
+      "title": "Letter to the Editor Regarding \"Validity of Nutrition Screening Tools for Risk of Malnutrition among Pediatric Oncology Populations: A Systematic Review and Meta-Analysis\".",
+      "journal": "Nutrition reviews",
+      "journal_issn": "0029-6643",
+      "discipline": "nutrition",
+      "date": "2026-Dec-08",
+      "authors": "Hui Luo, Ting Ye",
+      "abstract": "",
+      "doi": "10.1093/nutrit/nuag187",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154205/",
+      "relevance": 2,
+      "matched": [
+        "nutrition"
+      ]
+    }
+  ]
+}
