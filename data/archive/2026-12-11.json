@@ -1,0 +1,807 @@
+{
+  "updated": "2026-12-11",
+  "articles": [
+    {
+      "pmid": "43168060",
+      "title": "Artificial Intelligence (Super Intelligence) at the Interface of Anatomy and Medical Education: A Bibliometric and Science-Mapping Study of Global Trends, Collaboration Networks, and Thematic Structure.",
+      "journal": "Clinical anatomy (New York, N.Y.)",
+      "journal_issn": "0897-3806",
+      "discipline": "anatomy",
+      "date": "2026-Dec-10",
+      "authors": "Andy A Acosta-Monterrosa, Oscar Andrés Alzate-Mejía, Fabriccio J Visconti-Lopez et al.",
+      "abstract": "Artificial intelligence (AI) is increasingly discussed in anatomy-related medical education, yet the structure, thematic composition, and visibility of this literature remain insufficiently characterized. This study maps the growth, thematic structure, geographic distribution, collaboration patterns, and citation correlates of publications at the interface of AI, anatomy, and medical education, including education-related and technically adjacent themes. This bibliometric and science-mapping study analyzed 598 Scopus-indexed articles and reviews published between 2000 and 2026. Analyses covered temporal trends, source and country productivity, coauthorship, and author-keyword co-occurrence. An exploratory citation model included 594 publications, using ln(1 + citations per year), a quadratic publication-year term, and HC3 standard errors. The retrieved corpus expanded markedly, especially from 2021 onwards, with original articles outnumbering reviews. First-author affiliations were concentrated in high-income countries, which represented 65.2% of classified documents and showed the highest citation impact. The United States, China, and the United Kingdom were the most productive countries, while the United States, the United Kingdom, Germany, and Italy were the main collaboration hubs. The author-keyword network contained prominent terms related to anatomy and medical education, alongside simulation, medical imaging, deep learning, and generative AI. Single-country publications had lower adjusted citation visibility, and publication year showed a nonlinear association. Evidence for associations with team size and Scopus open-access labeling varied across sensitivity analyses. Publications at the interface of AI, anatomy, and medical education have expanded rapidly, with uneven geographic participation and heterogeneous themes. Further research should establish which publications evaluate anatomy teaching and learning outcomes.",
+      "doi": "10.1002/ca.70266",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168060/",
+      "relevance": 1,
+      "matched": [
+        "hip"
+      ]
+    },
+    {
+      "pmid": "43162315",
+      "title": "Vascularized Denervated Muscle Targets for Bionic Reconstruction After Pan-Brachial Plexus Injury: A Cadaveric Technical Feasibility Study.",
+      "journal": "Clinical anatomy (New York, N.Y.)",
+      "journal_issn": "0897-3806",
+      "discipline": "anatomy",
+      "date": "2026-Dec-10",
+      "authors": "Jorge González-Prieto, Leire Fidalgo Cudola, Mario Arenillas et al.",
+      "abstract": "Pan-brachial plexus injuries cause profound functional impairment, with restoration of hand function remaining particularly challenging. Bionic reconstruction offers a potential strategy for functional restoration through prosthetic or exoskeletal devices controlled by residual motor signals. Although C8 root avulsion is common in these injuries, limited residual motor axonal continuity may persist in selected injury patterns, potentially supporting reinnervation of a vascularized muscle target. This hypothesis remains unvalidated. This cadaveric technical feasibility study investigated the construction of a simulated vascularized denervated muscle target (VDMT) using a pedicled pectoralis major flap in relation to the C8 root, together with the physical integration of an implantable electromyographic (EMG) recording device. Bilateral dissections were performed on four upper limbs from two adult cadavers. A continuous pedicled pectoralis major flap was elevated while preserving its native vascular pedicle and transposed toward the C8 root through a subcutaneous tunnel superficial to the clavicle. Technical feasibility was assessed through flap reach, macroscopic vascular pedicle preservation, device implantation, and intramuscular electrode placement. The anterior and middle scalene muscles were evaluated exclusively as adjacent anatomical reference structures. In all four dissections, the mobilized pectoralis major muscle segment (descriptive mean length, approximately 9.1 cm) reached C8 without tension, as assessed subjectively by the operating team, with no macroscopic evidence of vascular pedicle compromise. The implantable EMG recording device was positioned within a pectoral pocket, and needle electrodes were successfully placed within the simulated VDMT construct. Neither biological reinnervation nor functional EMG acquisition was evaluated. These findings support the cadaveric technical feasibility of pectoralis major VDMT construction and physical integration of an implantable EMG recording system. Further in vivo studies are required to establish VDMT reinnervation, reliable EMG signal acquisition, and functional control in carefully selected patients with residual C8 motor axonal continuity.",
+      "doi": "10.1002/ca.70261",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43162315/",
+      "relevance": 9,
+      "matched": [
+        "muscle",
+        "injury",
+        "muscular",
+        "skeletal",
+        "anatomical"
+      ]
+    },
+    {
+      "pmid": "43168121",
+      "title": "CT-based redescription of the Permian cynodont Dvinia prima and Bayesian reconstruction of early cynodont phylogeny.",
+      "journal": "Anatomical record (Hoboken, N.J. : 2007)",
+      "journal_issn": "1932-8486",
+      "discipline": "anatomy",
+      "date": "2026-Dec-10",
+      "authors": "Luisa C Pusch, Yulia A Suchkova, Christian F Kammerer et al.",
+      "abstract": "The upper Permian Sokolki locality (Arkhangelsk Region, Russian Federation) preserves a diverse fossil vertebrate fauna, within which Dvinia prima is the only recognized cynodont. As one of the earliest known cynodonts, Dvinia is important for understanding the early evolution of the clade, yet its cranial anatomy has remained incompletely understood. Here, we present a comprehensive revision of the cranial anatomy of Dvinia prima based on computed tomographic (CT) reconstructions of specimens PIN 2005/2465 and PIN 2005/2469. These data resolve previously ambiguous or misinterpreted craniodental characters and provide new information on its endocranial anatomy. Dvinia exhibits a distinctive combination of cranial features, including extensive modification of the parietal region with loss of the parietal foramen, probably associated with hypertrophy of the sagittal crest and structural reinforcement of the skull roof associated with expansion of the jaw adductor musculature, and a uniquely reconfigured maxilla-premaxilla-septomaxilla complex related to the morphology of the paracanine embayment. A blind-ended parietal fossa, interpreted as a possible pineal tube, indicates retention of the pineal organ despite the absence of an external parietal foramen and is consistent with its secondary closure. We analyzed early cynodont phylogeny using parsimony and time-calibrated Bayesian inference, incorporating both continuous and discrete morphological characters. Both analyses recover Dvinia near the base of Cynodontia, stemward of Procynosuchus. Together, these results substantially refine the cranial anatomy of Dvinia, improve our understanding of its paleobiology, and provide new insights into the morphological evolution and early diversification of Cynodontia.",
+      "doi": "10.1002/ar.70408",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168121/",
+      "relevance": 1,
+      "matched": [
+        "morphology"
+      ]
+    },
+    {
+      "pmid": "43168101",
+      "title": "Osteotendinous alteration in osteogenesis imperfecta mouse: Hallmark of a systemic connective tissue disease.",
+      "journal": "Anatomical record (Hoboken, N.J. : 2007)",
+      "journal_issn": "1932-8486",
+      "discipline": "anatomy",
+      "date": "2026-Dec-10",
+      "authors": "Antoine Chretien, Grégoire André, Julia Vettese et al.",
+      "abstract": "Osteogenesis imperfecta is a rare genetic disorder, mainly associated with mutations in the COL1A1 or COL1A2 gene. The defect in collagen synthesis leads to severe bone fragility; nevertheless, patients also present extra-skeletal manifestations. The osteogenesis imperfecta mouse (oim) is characterized by a mutation in the Col1a2 gene and is associated with a significant disorganization of the bone matrix. This work aimed to further investigate oim tendon properties and to identify the relationship between several bone parameters to better target new treatments. The tendons of oim and wild-type (WT) mice were assessed by Raman spectroscopy and immunohistochemistry. Moreover, the bones were characterized by mechanical tests, peripheral quantitative computed tomography, and microfocus computed tomography. Oim tendons showed a significant decrease in mechanical properties as compared to WT ones. Moreover, they presented a significantly higher proportion of SOX-9 positive cells. The thickness of collagen bundles did not differ between groups. The oim bones presented a significant reduction of bone volume and mineral density, cortical thickness, and mechanical properties. Their geometry was altered, as attested by a significantly lower circularity of the transversal section of the diaphysis than that of the controls. Interestingly, the mechanical strength of oim bones was significantly and moderately correlated with cortical BMD, but not with cortical area, whereas the opposite was true in the controls. These data highlighted a severe alteration of tendon and bone properties due to the Col1a2 mutation and revealed key information for future research on bone disorders.",
+      "doi": "10.1002/ar.70421",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168101/",
+      "relevance": 4,
+      "matched": [
+        "tendon",
+        "bone",
+        "hip",
+        "skeletal"
+      ]
+    },
+    {
+      "pmid": "43165078",
+      "title": "Bilateral accessory posterior cerebral arteries (hyperplastic anterior choroidal arteries): a case diagnosed by magnetic resonance angiography.",
+      "journal": "Surgical and radiologic anatomy : SRA",
+      "journal_issn": "0930-1038",
+      "discipline": "anatomy",
+      "date": "2026-Dec-10",
+      "authors": "Akira Uchino, Nobusuke Tsuzuki",
+      "abstract": "PURPOSE: To describe a case of bilateral accessory posterior cerebral arteries (PCAs) incidentally diagnosed by magnetic resonance angiography (MRA). METHODS: A 33-year-old woman with a pituitary microadenoma underwent MRA using a 3-Tesla scanner. MRA was performed using a standard three-dimensional time-of-flight technique. RESULTS: MRA of the intracranial region revealed no pathological lesions. The right anterior choroidal artery (AChA) was hyperplastic and supplied the temporal branch of the right PCA. The left AChA was also slightly hyperplastic and supplied the hypertrophic uncal branch covering the anterior temporal branch of the left PCA. CONCLUSION: A hyperplastic AChA that supplies a branch of the PCA is termed an accessory PCA, and three types have been described. When the entire PCA territory is supplied by a hyperplastic AChA, the artery is termed a replaced PCA. The prevalence of a hyperplastic AChA has been reported to be 2.3% on catheter angiography and 0.55% on MRA. However, to our knowledge, a type 1 accessory PCA, which supplies a hypertrophic uncal branch covering the anterior temporal branch of the PCA, has not previously been reported on MRA, and bilateral accessory PCAs have not been reported in the English-language literature. Because of the relatively low spatial resolution of MRA, small arteries such as a type 1 accessory PCA may be easily overlooked. Because numerous arteries are located around the circle of Willis, careful evaluation of volume-rendered MRA images is important for the accurate diagnosis of this vascular variation.",
+      "doi": "10.1007/s00276-026-04089-1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165078/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43165058",
+      "title": "The impact of the coalesced fascia and its prehypogastric fascia fusion with the pelvic plexus ('Z'-shaped structure) on guiding precise interfascial dissection in total mesorectal excision for low rectal cancer: a cadaveric and clinical study.",
+      "journal": "Surgical and radiologic anatomy : SRA",
+      "journal_issn": "0930-1038",
+      "discipline": "anatomy",
+      "date": "2026-Dec-10",
+      "authors": "Xiaojie Wang, Yu Deng, Zhifang Zheng et al.",
+      "abstract": "BACKGROUND: Achieving optimal surgical outcomes in low rectal cancer remains challenging due to the complex pelvic anatomy and the risk of damaging the pelvic autonomic nerves. This study aims to introduce a novel anatomical framework based on the coalesced fascia and its derivative prehypogastric fascia fusion with the pelvic plexus to guide precise interfascial dissection during total mesorectal excision (TME). METHODS: The anatomical findings were derived from surgical observations and validated through dissections of four male cadavers. We discovered that the proper rectal fascia and the prehypogastric fascia converge posteriorly to form the coalesced fascia, which partitions the space behind the rectum into the retrorectal and supralevator spaces. This coalesced fascia diverges laterally into two distinct layers: the outer prehypogastric fascia and the inner proper rectal fascia. Importantly, the prehypogastric fascia acts as a barrier, transitioning ventrally to form Denonvilliers' fascia and fusing intimately with the pelvic plexus to create a \"Z\"-shaped structure. Based on these findings, we proposed a modified dissection sequence for TME: \"posterior-anterior-anterolateral-lateral-posterolateral,\" with the \"fascial barrier\" transected last. From January 2014 to June 2019, 274 consecutive patients with low rectal cancer underwent robotic or laparoscopic sphincter-preserving resection guided by this new anatomical framework. Functional outcomes, including defecation, urinary, and male sexual functions, were assessed approximately 12 months postoperatively. RESULTS: Among the 274 patients, 174 (63.5%) were male, with a median age of 56 years and a median body mass index (BMI) of 23.2 kg/m². Complete TME was achieved in 97.8% of the patients. The rate of positive CRM was 0.4%, and no cases exhibited a positive DRM. The 5-year DFS was 71.3%. Functional outcomes were assessed as follows: the mean Wexner score for defecation function was 4.2 ± 3.8; severe incontinence was observed in 10.3% of patients, and total incontinence in 1.4%. All evaluable patients were mildly symptomatic or asymptomatic with respect to urinary function (mean IPSS, 0.2 ± 0.6). Among sexually active male patients, the mean IIEF-5 score was 19.8 ± 5.3, with moderate or severe ED reported in 8.8%. In benchmarking analyses against published randomized controlled trials, the positive CRM rate was significantly lower than those reported in ROLARR, ALaCaRT, ACOSOG Z6051, REAL, and COLOR II (all P < 0.05) and did not differ significantly from that in COREAN (2.9%, P = 0.056); Wexner, IIEF-5, and IPSS scores were all significantly more favorable than estimates derived from the REAL trial (all P < 0.05). CONCLUSION: The novel \"Z\"-shaped anatomical framework, based on the coalesced fascia and the fusion of its derivative prehypogastric fascia with the pelvic plexus, provides an anatomical basis for precise interfascial dissection in TME. Guided by this framework, the modified dissection sequence yielded oncological and functional outcomes that compared favorably with contemporary RCT benchmarks. Given the single-arm design and the indirect nature of these comparisons, these findings should be regarded as hypothesis-generating and warrant external validation.",
+      "doi": "10.1007/s00276-026-04070-y",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165058/",
+      "relevance": 7,
+      "matched": [
+        "pelvic",
+        "fascia",
+        "anatomical"
+      ]
+    },
+    {
+      "pmid": "43165049",
+      "title": "The maxillary artery in the infratemporal and pterygopalatine fossae: an evidence gap map of anatomical variants.",
+      "journal": "Surgical and radiologic anatomy : SRA",
+      "journal_issn": "0930-1038",
+      "discipline": "anatomy",
+      "date": "2026-Dec-10",
+      "authors": "Mugurel Constantin Rusu",
+      "abstract": "BACKGROUND: Injury to the maxillary artery (MA) is a risk during mandibular, maxillary, skull base and regional anaesthetic procedures, yet the literature on its variants is scattered across cadaveric studies, imaging studies and case reports. OBJECTIVE: To map what is known about MA variants, and where evidence is missing, by topic, study design and population. METHODS: An evidence gap map was constructed from a curated collection of 87 sources published between 1973 and 2026, coded for 13 topics, four design categories and eight regions. RESULTS: Within this collection, evidence concentrates on the MA course relative to the lateral pterygoid muscle (23 sources with this as a main focus) and on MA-nerve relations (24 sources, nearly half of them case reports). Loops, retrotuberosity courses, duplication and fenestration, the number of lateral pterygoid muscle heads and external carotid origin variants each rest on five or fewer studies, and duplication and fenestration rest on case reports only. Europe (27 sources) and North America (18) dominate; Africa (2), Oceania (2) and Latin America (1) are sparsely represented. CONCLUSIONS: Cohort imaging studies of loops, retrotuberosity and fenestrated courses, and data from diverse populations and paediatric samples, are the priorities.",
+      "doi": "10.1007/s00276-026-04090-8",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165049/",
+      "relevance": 4,
+      "matched": [
+        "anatomical",
+        "muscle",
+        "injury"
+      ]
+    },
+    {
+      "pmid": "43164984",
+      "title": "Morphometric and topographic assessment of the stylomastoid foramen with its clinical implications.",
+      "journal": "Surgical and radiologic anatomy : SRA",
+      "journal_issn": "0930-1038",
+      "discipline": "anatomy",
+      "date": "2026-Dec-10",
+      "authors": "Anjali Singal, Priti Chaudhary, Anju Choudhury et al.",
+      "abstract": "PURPOSE: Stylomastoid foramen (SMF), is a key bony structure and a guide to identify the facial nerve, as it exits the skull. The detailed knowledge of its location and morphometry is critical for facial nerve block and other surgical procedures. This study aimed to investigate the shape, dimensions, and location of the SMF in relation to adjacent bony landmarks. METHODS: Fifty-eight SMFs from 29 adult dry human skulls were examined. The shape and size of each SMF was recorded. The position of the SMF was assessed relative to an imaginary transverse line passing through the anterior border of the mastoid process and classified into three types based on its position in relation to this line. Minimum distances between the SMF and adjacent bony landmarks were also measured. RESULTS: Different shapes of SMF like, round, oval, triangular, semicircular, hourglass, irregular, lunate, and pear shape were observed. Mean anteroposterior and mediolateral diameter of SMF was 2.21 ± 0.52 mm and 1.88 ± 0.39 mm respectively. Based on its relationship with the reference line, the SMF was classified as type I (anterior) in 51.7%, type II (positioned along line) in 41.4%, and type III (posterior) in 6.9% of cases. The mean minimum distances from the mastoid tip, carotid canal (CC) margin, and jugular foramen (JF) margin were 14.84 ± 3.20 mm, 11.72 ± 1.57 mm, and 4.91 ± 1.25 mm, respectively. CONCLUSIONS: SMF exhibited considerable morphological variability, including hourglass, lunate, semicircular, and pear-shaped configurations, which have not been encountered in the literature reviewed. The morphometric measurements and topographic relationships provide additional anatomical data on the SMF and may assist in its identification and localisation during surgical, radiological, and anaesthetic procedures involving the facial nerve.",
+      "doi": "10.1007/s00276-026-04093-5",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43164984/",
+      "relevance": 2,
+      "matched": [
+        "hip",
+        "anatomical"
+      ]
+    },
+    {
+      "pmid": "43164919",
+      "title": "Regional differences of optic nerve-chiasm microstructural covariance: a generalized q-sampling imaging study regional nerve-chiasm covariance by GQI.",
+      "journal": "Surgical and radiologic anatomy : SRA",
+      "journal_issn": "0930-1038",
+      "discipline": "anatomy",
+      "date": "2026-Dec-10",
+      "authors": "Tayfun Aygün, Arif Keskİn, Nevnihal Akbaytürk et al.",
+      "abstract": "BACKGROUND: The routes of optic nerve fibers through the human optic chiasm are difficult to study in vivo. We aimed to identify the chiasmal regions most likely traversed by optic nerve fibers using regional microstructural covariance between the optic nerve and chiasmal subregions. METHODS: Diffusion magnetic resonance imaging (MRI) data from 227 healthy Human Connectome Project participants (119 female) were analyzed. Four optic nerve regions of interest (ROIs; right/left, medial/lateral) and six single-voxel chiasmal ROIs on a midsagittal 2 × 3 anteroposterior × inferior-superior grid were defined. Inter-subject nerve-chiasm correlations of quantitative anisotropy (QA), derived from generalized q-sampling imaging, and fractional anisotropy (FA) were computed with false discovery rate correction; global subject-level effects were addressed with an isotropic diffusion (ISO)-based proxy covariate and a corpus callosum negative control. RESULTS: The inferior and middle chiasmal ROIs, particularly the middle and inferior posterior ROIs, shared more QA covariance with the optic nerve than the superior ROIs (after global adjustment, Δr = 0.121, 95% confidence interval [CI] 0.033-0.211). Medial nerve segments showed stronger covariance with the midline chiasm than lateral segments (Δr = 0.078 after adjustment). Both differences persisted after removal of the factor shared by all visual pathway ROIs, whereas no individual nerve-chiasm pair remained significant. No FA nerve-chiasm correlation survived FDR correction. CONCLUSION: The middle and inferior posterior chiasm showed the strongest QA covariance with the optic nerve, a pattern consistent with this region being the main crossing zone of optic nerve fibers. QA, but not FA, was suitable for this purpose in the crossing-fiber environment of the chiasm.",
+      "doi": "10.1007/s00276-026-04084-6",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43164919/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43166010",
+      "title": "Association between resting patellar tendon and vasti muscle characteristics and motor unit firing properties during isometric knee extension.",
+      "journal": "Journal of biomechanics",
+      "journal_issn": "0021-9290",
+      "discipline": "anatomy",
+      "date": "2026-Dec-06",
+      "authors": "Ragul Selvamoorthy, Michail Arvanitidis, Francesco Negro et al.",
+      "abstract": "Lower limb movement efficiency relies on the effective translation of neural input into musculotendinous force, a process referred to as neuromechanical coupling. Differences in the morphological and mechanical properties of the muscle-tendon unit may require adjustments in the neural drive to muscles. This study examined associations between resting characteristics of the patellar tendon and vasti muscles and vasti motor unit (MU) firing properties during isometric contractions. Twenty-seven participants (11 females) performed isometric knee extensions at 35% (moderate) and 70% (high) of maximal voluntary contraction torque (MVC). Patellar tendon thickness, cross-sectional area (CSA) and shear modulus, and vasti thickness and pennation angle, were assessed at rest using B-mode ultrasonography and shear wave elastography. High-density surface electromyography was used to record vasti MU discharge characteristics. Bivariate correlations and stepwise linear regression were used to examine relationships between the resting tendon and muscle parameters and MU firing properties. During high-force contractions (70% MVC), individuals with thinner tendons exhibited higher MU discharge rates. Mean discharge rate, discharge rate at recruitment, and discharge rate at de-recruitment were significantly correlated with tendon thickness and CSA. In the regression models, however, only discharge rate at recruitment was retained, explaining 22% and 36% of the variance in thickness and CSA, respectively. No significant relationships were observed during moderate-force contractions, or for tendon shear modulus or muscle parameters. Findings indicate that resting patellar tendon morphology is associated with the neural drive to the vasti during high-force contractions, supporting a link between tendon structure and the neural control of force.",
+      "doi": "10.1016/j.jbiomech.2026.113731",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166010/",
+      "relevance": 14,
+      "matched": [
+        "muscle",
+        "tendon",
+        "knee",
+        "patella",
+        "hip",
+        "morphology"
+      ]
+    },
+    {
+      "pmid": "43165921",
+      "title": "Does idiopathic toe walking severity extend beyond the ankle? Kinematics, kinetics and patient-reported outcomes in children.",
+      "journal": "Gait & posture",
+      "journal_issn": "0966-6362",
+      "discipline": "anatomy",
+      "date": "2026-Dec-07",
+      "authors": "Saltuk Buğra Tekin, Sefa Selük, Barış Acar et al.",
+      "abstract": "BACKGROUND: The Alvarez classification grades idiopathic toe walking (ITW) severity from ankle kinematics and kinetics. Its relation to the knee, hip and treatment outcome is unclear. RESEARCH QUESTION: Do knee and hip findings differ across Alvarez types, and do patient-reported outcomes differ between treatments? METHODS: Forty-one children aged 7-16 years (82 limbs) with bilateral ITW were reviewed retrospectively. Examination and gait data were compared across limb types with mixed models accounting for limb pairing. Oxford Ankle Foot Questionnaire for Children scores at baseline and follow-up (median 5 years) were compared between treatment groups by ANCOVA adjusted for baseline score and severity. RESULTS: Limbs were Type 1 (11%), Type 2 (35%) or Type 3 (54%). Type 3 limbs had more knee flexion in the first half of stance than Type 2 (5.5°, 95% CI 3.2-7.7) and Type 1 limbs (6.0°, 1.4-10.5; overall p < 0.001); the hip showed no clear effect. Scores changed little without treatment (5-8 percentage points) but rose 38-43 after surgery and 26-28 after physiotherapy. After adjustment, follow-up scores were higher after surgery than physiotherapy in the physical (15 points, 9-21) and school and play domains (13, 5-21), the physical difference persisting among Type 3 children; the emotional difference was unclear. SIGNIFICANCE: In school-aged children with bilateral ITW, the most severe type extends to the knee, which should also be examined. Surgery with rehabilitation was followed by greater reported improvement than physiotherapy, although treatment followed severity and was not randomised.",
+      "doi": "10.1016/j.gaitpost.2026.110727",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165921/",
+      "relevance": 14,
+      "matched": [
+        "kinematic",
+        "kinetic",
+        "ankle",
+        "hip",
+        "knee",
+        "gait"
+      ]
+    },
+    {
+      "pmid": "43165920",
+      "title": "Running style and the risk of running-related injuries: A 1-year prospective cohort 4HAIE study.",
+      "journal": "Gait & posture",
+      "journal_issn": "0966-6362",
+      "discipline": "anatomy",
+      "date": "2026-Dec-08",
+      "authors": "Jan Urbaczka, Jiri Skypala, Jan Plesek et al.",
+      "abstract": "OBJECTIVE: The aim of this prospective study was to examine the associations between running styles classified according to the dual-axis framework (DAF) and the risk of overall and site-specific running-related injuries. This framework identifies five distinct running styles based on the step frequency and duty factor for a given velocity. METHODS: This paper presents a further analysis of data collected in the 4HAIE study. The sub-sample consisted of 631 recreational runners. The measurement protocol consisted of completing questionnaires (running status and history), assessments of anthropometry, physiology, and running biomechanics. During the 1-year follow-up, the onset of a running-related injury (RRI) was determined from weekly, self-initiated, and decreased-activity questionnaires. Logistic regression was used to identify risk factors for RRI from predictor variables (duty factor, step frequency, running styles). RESULTS: A total of 177 runners reported an RRI. A lower step frequency was significantly associated with higher odds of having an overall RRI (OR=0.82, 95%CI: 0.68-0.99, p = 0.04) and a knee RRI (OR=0.73, 95%CI: 0.56-0.96, p = 0.02). Runners classified into the Push category according to DAF had a significantly higher odds of having a shin RRI than those classified into the Bounce category (OR=5.43,95%CI: 1.12-26.22, p = 0.04). CONCLUSION: Higher step frequency was associated with lower odds of overall and knee running related injuries. Neither duty factor nor running style was significantly associated with overall running related injuries. Larger prospective studies using repeated biomechanical assessments and tissue-specific time-to-event models are needed to translate these findings into clinical or coaching recommendations.",
+      "doi": "10.1016/j.gaitpost.2026.110729",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165920/",
+      "relevance": 3,
+      "matched": [
+        "knee",
+        "biomechanic",
+        "injury"
+      ]
+    },
+    {
+      "pmid": "43162072",
+      "title": "Cardiac Baroreflex Sensitivity and Dynamic Cerebral Autoregulation in Acute Moderate-to-Severe Traumatic Brain Injury: Disentangling Brain-Specific and Systemic Trauma Effects.",
+      "journal": "Journal of applied physiology (Bethesda, Md. : 1985)",
+      "journal_issn": "8750-7587",
+      "discipline": "physiology",
+      "date": "2026-Dec-09",
+      "authors": "Shotaro Saito, Danilo Cardim, Yu-Lun Liu et al.",
+      "abstract": "Cardiac baroreflex sensitivity (cBRS), dynamic cerebral autoregulation (dCA), and their interrelationships contribute to cerebral blood flow regulation through blood pressure control and cerebrovascular adjustment. However, they remain poorly characterized in hospitalized patients with acute traumatic brain injury (TBI; <7 days post-injury). This cross-sectional study included forty moderate-to-severe TBI patients (age 38±18 yr, 40% female), 11 non-TBI orthopedic trauma controls (OTC, age 41±16 yr, 45% female), and 25 age- and sex-matched-controls (age 41±18 yr, 44% female). Beat-to-beat heart rate, blood pressure, and middle cerebral artery mean blood velocity (MCA Vm) were continuously recorded at rest. Transfer function analysis (TFA) was used to quantify cBRS (systolic blood pressure→R-R interval) and dCA (mean arterial pressure→MCA Vm). cBRS gain in the low-frequency (LF) band (0.05-0.15 Hz) was lower in the TBI group compared with the matched-controls (P = 0.040), whereas there is no significant difference between the OTC and matched-control groups (P = 1.00). dCA gain across frequency bands (0.07-0.35 Hz) was lower in both TBI and OTC groups relative to the matched-controls (P ≤ 0.001). Covariate-adjusted partial correlation analyses indicated a positive correlation between cBRS LF gain and dCA LF gain (dCA: 0.07-0.20 Hz) in OTC (r = 0.912, P = 0.031) and matched-controls (r = 0.524, P = 0.018), but not in the TBI group (r = 0.141, P = 0.473). These findings suggest that brain-specific trauma may contribute to potentially impaired cBRS and lead to the absence of the interrelationship between cBRS and dCA, whereas both brain-specific and non-neurological responses to acute trauma conditions may contribute to apparent improvements in dCA.",
+      "doi": "10.1152/japplphysiol.90343.2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43162072/",
+      "relevance": 4,
+      "matched": [
+        "injury",
+        "heart rate"
+      ]
+    },
+    {
+      "pmid": "43162071",
+      "title": "Energy expenditure During walking with A novel treadmill CONTROLLER THAT INDUCES GAIT ASYMMETRY.",
+      "journal": "Journal of applied physiology (Bethesda, Md. : 1985)",
+      "journal_issn": "8750-7587",
+      "discipline": "physiology",
+      "date": "2026-Dec-09",
+      "authors": "Caitlin L Banks, Junyao Li, Brooke L Hall et al.",
+      "abstract": "Gait asymmetry is a common manifestation of walking impairment among clinical populations. We recently developed a novel treadmill walking approach called 'dynamic treadmill walking' that can provide asymmetric gait training by changing the treadmill speed between 'fast' and 'slow' speeds within a single stride. Here, we studied the energy expenditure associated with a variety of dynamic treadmill walking conditions. We hypothesized that the metabolic power required for dynamic treadmill walking in all conditions would approximate the metabolic power associated with conventional walking at the mean of the fast and slow speeds employed in the task. Eleven young adults without gait impairment walked on an instrumented treadmill and breathed into a metabolic measurement system. During dynamic treadmill walking, the treadmill fluctuated between 0.75m/s and 1.50m/s, each for 50% of an individual's stride time. We used a metronome to synchronize participants' right heel-strikes with four different timing conditions. Net metabolic power during dynamic treadmill walking was significantly greater than normal walking at the mean speed of the task (1.125m/s) and generally lower than walking at the fast speed (1.5m/s). We did not observe any significant associations between net metabolic power and several measures of gait asymmetry during dynamic treadmill walking. These findings establish dynamic treadmill walking as a promising technique for improving gait symmetry in individuals who cannot tolerate fast treadmill walking, a common gait rehabilitation approach. Future work will assess the feasibility, metabolic demands, and clinical efficacy of using dynamic treadmill walking to improve gait symmetry in clinical populations.",
+      "doi": "10.1152/japplphysiol.90198.2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43162071/",
+      "relevance": 5,
+      "matched": [
+        "training",
+        "metabolic",
+        "power",
+        "rehabilitation"
+      ]
+    },
+    {
+      "pmid": "43165520",
+      "title": "Changes in Daily Steps Modulate Cardiorespiratory Fitness Responses During Short-Term High-Intensity Interval Training in Recreationally Trained Men.",
+      "journal": "Medicine and science in sports and exercise",
+      "journal_issn": "0195-9131",
+      "discipline": "physiology",
+      "date": "2026-Dec-10",
+      "authors": "Mascha Lenk, Selma Ben Gara, Birgit Wallmann-Sperlich et al.",
+      "abstract": "PURPOSE: Daily step counts, as an index of incidental background physical activity, may modulate adaptive responses to structured exercise; however, their influence on adaptations to high-intensity interval training (HIIT) in trained individuals remains insufficiently understood. This study examined whether experimentally increased versus reduced daily step counts are associated with differential physiological responses to short-term HIIT. METHODS: Twenty-four recreationally trained men (VO2max: 57.2 ± 4.8 mL·kg⁻¹·min⁻¹; baseline step count: ~11,000 ± 3,500 steps·day⁻¹) completed 5 HIIT sessions over 9 days and were assigned to either low (~5,000 steps·day⁻¹) or high (~15,000 steps·day⁻¹) condition. Pre- and post-intervention assessments included incremental treadmill testing, ventilatory thresholds, and postprandial metabolic assessments. Group × time effects were analyzed using linear mixed-effects models. RESULTS: Daily step counts differed between groups, while training intensity and adherence were comparable. VO2max increased by 4.4% in the high-step group compared with 0.3% in the low-step group, with a significant group × time interaction (p = 0.011). Similarly, ventilatory threshold 1 increased by approximately 12% compared with 1%, respectively (p = 0.002). Significant interactions were also observed for submaximal respiratory exchange ratio and blood lactate concentration (both p < 0.01), but not for submaximal oxygen uptake and heart rate, despite reductions in the high-step group. Postprandial glucose and triglyceride responses showed no significant interactions (p = 0.562 and p = 0.265, respectively), whereas postprandial respiratory exchange ratio and relative fat oxidation did (p = 0.037 and p = 0.044, respectively). CONCLUSIONS: Increased versus reduced daily step counts were associated with differential cardiorespiratory fitness responses to the same short-term HIIT intervention in recreationally trained individuals. These findings indicate that background physical activity should be considered when interpreting exercise-induced adaptations to short-term HIIT.",
+      "doi": "10.1249/MSS.0000000000004237",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165520/",
+      "relevance": 19,
+      "matched": [
+        "training",
+        "cardiorespiratory",
+        "exercise",
+        "vo2",
+        "metabolic",
+        "adaptation"
+      ]
+    },
+    {
+      "pmid": "43165516",
+      "title": "Molecules, Medals, and Medicine: Maximizing Human Potential Through Exercise and Technology. The Joseph B. Wolffe Memorial Lecture.",
+      "journal": "Medicine and science in sports and exercise",
+      "journal_issn": "0195-9131",
+      "discipline": "physiology",
+      "date": "2026-Dec-08",
+      "authors": "John A Hawley",
+      "abstract": "In pre-historic times, physical activity was obligatory for securing food and avoiding predators, with superior stamina and thermoregulatory capacity underpinning vital evolutionary adaptations that allowed Homo sapiens to outlast other hominids. Against this background, humans inherited a genome that evolved under intense natural selection and essential for survival, although compared to other species, human maximal aerobic power and peak locomotive speed are rather mediocre. Despite these inherent biological limitations, modern-day elite athletic performances are highly reproducible, in part, due to the extensive volume of deliberate training accumulated over many years. Such training typically includes high-intensity interval training (HIIT) which not only serves as a key intervention for modern sports conditioning but is now recognized in international clinical-based exercise guidelines as a potent, time efficient adjunct to moderate intensity continuous training. During the past quarter century, the multiple cellular networks regulating training adaptation have been mapped, with global phosphoproteomics revealing that HIIT induces a distinct molecular signature in skeletal muscle compared to work-matched moderate-intensity exercise. This exercise intensity-specific regulation involving multiple networks of protein kinases, substrates, and pathways may, in part, explain some of the health-promoting effects of HIIT. While interval training is one example of an athlete-driven practice, later validated by science, recent industry-backed initiatives applying \"top-down\" sports science-driven approaches to systematically identify and mitigate performance constraints have enabled \"barriers\" to performance to be tackled. An example of this process was the \"Breaking 2\" marathon project, which resulted in the first human to run the marathon in under 2 hours. Today, however, there is a growing gap between the peak physical capabilities of a small, select cohort of world-class athletes and the declining health and metabolic fitness of an increasingly inactive global population. Reasons for poor exercise adherence include socio-ecological barriers, perceived time scarcity, motivation, and deficits in infrastructure. Digital technologies such as wearable sensors, extended reality and artificial intelligence-enabled systems have the potential to reshape the fitness landscapes by moving toward personalized, data-driven physical activity. The biggest challenge for future health professionals is ensuring these technologies can be leveraged to support precision exercise prescriptions that maximize human potential and improve health and wellbeing for all.",
+      "doi": "10.1249/MSS.0000000000004225",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165516/",
+      "relevance": 18,
+      "matched": [
+        "exercise",
+        "training",
+        "aerobic",
+        "metabolic",
+        "power",
+        "adaptation"
+      ]
+    },
+    {
+      "pmid": "43164958",
+      "title": "Response to Comment on \"Effects of Complex Training versus Ballistic Training on Physical Fitness Abilities of Athletes and Healthy Individuals: A Systematic Review with Meta-analysis\".",
+      "journal": "Sports medicine (Auckland, N.Z.)",
+      "journal_issn": "0112-1642",
+      "discipline": "physiology",
+      "date": "2026-Dec-10",
+      "authors": "Rohit K Thapa, Amritashish Bagchi, Hüseyin Şahin Uysal et al.",
+      "abstract": "",
+      "doi": "10.1007/s40279-026-02594-2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43164958/",
+      "relevance": 6,
+      "matched": [
+        "training",
+        "athlete"
+      ]
+    },
+    {
+      "pmid": "43164957",
+      "title": "Response of Cell-Free miRNAs to Acute Exercise: A Systematic Review and Meta-Analysis.",
+      "journal": "Sports medicine (Auckland, N.Z.)",
+      "journal_issn": "0112-1642",
+      "discipline": "physiology",
+      "date": "2026-Dec-10",
+      "authors": "Kirstin MacGregor, Colin N Moran, Sophie Broome et al.",
+      "abstract": "BACKGROUND: Cell-free microRNAs (cf-miRNAs) are secreted from cells and transported via the blood to exert effects on target tissues. Numerous pathophysiological adaptations, including exercise, alter cf-miRNA levels. OBJECTIVE: In this systematic review, we examined miRNA expression at multiple timepoints following acute exercise to capture the temporal dynamics of the response. METHODS: The systematic review was registered in PROSPERO (CRD42021256303). A multi-level meta-analysis was used to compare the changes in cf-miRNA levels and the influence of exercise modality. An exploratory machine-learning-based approach was used to capture influential moderators. Primary studies were retrieved from PubMed, Medline Complete, CINAHL and SPORTDiscus from inception to 1 October 2026. Relative changes in cf-miRNA expression in response to exercise were computed. The ROBINS-I, GRADE and AMSTAR2 tools were used to assess risk of bias, strength of evidence and methodological quality of the systematic review respectively. RESULTS: Thirty-five studies that included an acute exercise intervention in healthy (N = 736) males and females aged 18-45 years met the eligibility criteria. Muscle-enriched cf-miR-1 (n = 373), cf-miR-133a (n = 373) and cf-miR-133b (n = 295) levels increased (logFC [95%CI]) 1-2 h (cf-miR1: 0.92 [0.14, 1.69]; cf-miR133a: 0.86 [0.45, 1.26]; cf-miR-133b: 0.94 [0.16, 1.72]) and 24 h post-exercise (cf-miR1: 0.64 [0.03, 1.24]; cf-miR133a: 0.5 [0.16, 0.84]; cf-miR-133b: 0.44 [0.02, 0.86]). Interestingly, there were no differences in the overall expression levels of the included miRNAs between exercise modality groups. CONCLUSIONS: Muscle-enriched cf-miRNAs are dynamically regulated post-exercise, displaying distinct temporal expression patterns, and provide critical insights to guide future research on cf-miRNA dynamics in exercise contexts.",
+      "doi": "10.1007/s40279-026-02591-5",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43164957/",
+      "relevance": 8,
+      "matched": [
+        "exercise",
+        "strength",
+        "adaptation"
+      ]
+    },
+    {
+      "pmid": "43164956",
+      "title": "Movement Assessment to Inform Rehabilitation After Anterior Cruciate Ligament Injury: from Biomechanical Evidence to Clinical Practice.",
+      "journal": "Sports medicine (Auckland, N.Z.)",
+      "journal_issn": "0112-1642",
+      "discipline": "physiology",
+      "date": "2026-Dec-10",
+      "authors": "Annemie Smeets, Jos Vanrenterghem",
+      "abstract": "Persistent movement compensations are common after anterior cruciate ligament injury and may increase the risk of re-injuries, (overuse) injuries at other locations, and long-term comorbidities such as post-traumatic osteoarthritis. At the same time, rapid advances in technology, including wearable sensors, markerless motion capture, and machine learning are making movement assessments increasingly feasible within clinical environments. However, guidance on which movement characteristics should be evaluated, how these can be assessed, and how movement assessment can be integrated into clinical decision making remains limited. In this narrative review, we synthesize current evidence on movement compensations post-anterior cruciate ligament injury, explore the capabilities and limitations of existing and emerging screening tools, and propose an evidence-informed framework for integrating movement assessment throughout rehabilitation. Four key categories of movement compensations are described: between-limb load shifts, within-limb load shifts, altered muscle activation, and persistent biomechanical injury-risk patterns. Furthermore, currently available assessment approaches (including observational assessment, two-dimensional video analysis, force plates, wearable sensors, marker-based motion capture, and markerless motion capture) are critically discussed with respect to their clinical applicability. Finally, a staged framework is presented to support the implementation of movement assessment across different phases of anterior cruciate ligament rehabilitation. Rather than functioning as a single return-to-sport assessment, movement assessment should be viewed as a longitudinal tool that supports clinical reasoning and individualized rehabilitation throughout recovery. The proposed framework aims to bridge current biomechanical evidence with clinical practice and may provide a foundation for future research to validate movement assessment strategies and establish clinically meaningful progression criteria.",
+      "doi": "10.1007/s40279-026-02563-9",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43164956/",
+      "relevance": 7,
+      "matched": [
+        "rehabilitation",
+        "injury",
+        "recovery"
+      ]
+    },
+    {
+      "pmid": "43164955",
+      "title": "Comment on: \"A Systematic Review with Meta-analysis of the Association Between Changes in Muscle Strength and Clinical Outcome Changes in Patellofemoral Pain\": Trial-Arm Associations Are Not Participant-Level Associations.",
+      "journal": "Sports medicine (Auckland, N.Z.)",
+      "journal_issn": "0112-1642",
+      "discipline": "physiology",
+      "date": "2026-Dec-10",
+      "authors": "Jin Yan, Xixin Wang, Huishen Wu et al.",
+      "abstract": "",
+      "doi": "10.1007/s40279-026-02596-0",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43164955/",
+      "relevance": 4,
+      "matched": [
+        "strength",
+        "pain"
+      ]
+    },
+    {
+      "pmid": "43164954",
+      "title": "Response to: Comment on \"A Systematic Review with Meta-analysis of the Association Between Changes in Muscle Strength and Clinical Outcome Changes in Patellofemoral Pain\".",
+      "journal": "Sports medicine (Auckland, N.Z.)",
+      "journal_issn": "0112-1642",
+      "discipline": "physiology",
+      "date": "2026-Dec-10",
+      "authors": "Guilherme S Nunes, Matheus Weide Solner, Jênifer de Oliveira et al.",
+      "abstract": "",
+      "doi": "10.1007/s40279-026-02598-y",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43164954/",
+      "relevance": 4,
+      "matched": [
+        "strength",
+        "pain"
+      ]
+    },
+    {
+      "pmid": "43164953",
+      "title": "Comment on \"Effects of Complex Training Versus Ballistic Training on Physical Fitness Abilities of Athletes and Healthy Individuals: A Systematic Review with Meta-analysis\".",
+      "journal": "Sports medicine (Auckland, N.Z.)",
+      "journal_issn": "0112-1642",
+      "discipline": "physiology",
+      "date": "2026-Dec-10",
+      "authors": "Gang Xu, Hongli Yu",
+      "abstract": "",
+      "doi": "10.1007/s40279-026-02595-1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43164953/",
+      "relevance": 6,
+      "matched": [
+        "training",
+        "athlete"
+      ]
+    },
+    {
+      "pmid": "43164952",
+      "title": "Optimising Iron Status in Female Athletes: Risk Factors, Hormonal Influences and Targeted Supplementation Strategies.",
+      "journal": "Sports medicine (Auckland, N.Z.)",
+      "journal_issn": "0112-1642",
+      "discipline": "physiology",
+      "date": "2026-Dec-10",
+      "authors": "Caitlin Attwell, Alannah K A McKay, Peter Peeling",
+      "abstract": "Female athletes experience a disproportionately high risk of iron deficiency (ID). This is often attributed to a combination of exercise-induced iron loss, exercise-associated reductions in iron absorption, menstrual blood loss and the potential influence of ovarian hormones on iron metabolism. Emerging evidence suggests that fluctuations in ovarian hormones, along with changes to iron requirements following menstrual bleeding or withdrawal bleeding (the bleeding that occurs during the hormone-free interval of the oral contraceptive pill cycle), may influence iron regulatory pathways and create physiologically favourable windows for enhanced iron uptake. These cyclical variations highlight the potential utility of a female athlete-specific approach to iron supplementation to enhance iron replacement strategies, reduce ID risk and support athlete health and performance. However, research directly assessing cycle-specific supplementation protocols in female athletes remains limited. This narrative review outlines the risk factors contributing to ID in female athletes, with a focus on ovarian hormone profiles. It examines current evidence on how hormonal fluctuations and menstrual or withdrawal/breakthrough bleeds affect iron metabolism and provides practical considerations for implementing female-centred iron supplementation strategies.",
+      "doi": "10.1007/s40279-026-02587-1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43164952/",
+      "relevance": 9,
+      "matched": [
+        "athlete",
+        "exercise",
+        "metabolism",
+        "performance",
+        "hormone"
+      ]
+    },
+    {
+      "pmid": "43164923",
+      "title": "Mediolateral wobble-board instability redistributes compensatory control toward the anteroposterior axis across age, with an age-specific reduction in mediolateral coupling.",
+      "journal": "European journal of applied physiology",
+      "journal_issn": "1439-6319",
+      "discipline": "physiology",
+      "date": "2026-Dec-10",
+      "authors": "Madhur Mangalam, Nick Stergiou",
+      "abstract": "Balance control requires coordinating how the body's center-of-pressure (CoP) under the feet moves relative to the center-of-mass (CoM). We investigated whether aging changes this coordination, particularly when balance is challenged by standing on a mediolaterally unstable wobble board. Ninety-six adults ([Formula: see text] older, [Formula: see text] younger) stood on either a stable surface or an unstable wobble board that tilted side-to-side, while completing either a simple standing task or a visuomotor-cognitive task (Trail Making Test). We measured CoM from a full-body motion-capture system and CoP from a force platform. We then used multiscale regression analysis to quantify how strongly CoM movement predicted CoP movement (and vice versa) across three timescales corresponding to compensatory balance adjustments: [Formula: see text] ms, [Formula: see text] ms, and [Formula: see text] ms. The results show that although the wobble board created side-to-side instability, participants responded primarily by increasing front-to-back CoP corrections, especially at the faster timescales ([Formula: see text] ms). In contrast, CoM showed little response to CoP movement, consistent with CoP acting as the control output rather than the driver. Crucially, the AP redistribution was shared across age groups, and aging contributed an independent AP bias, so the two acted additively rather than synergistically. Older adults showed weaker CoM-to-CoP coupling overall, preserved fast AP corrections ([Formula: see text] ms) but a deficit at longer AP timescales ([Formula: see text] ms), and-as the only age-specific consequence of the board-a reduction of side-to-side (ML) coupling rather than enhanced AP coupling. The visuomotor-cognitive task produced minimal effects compared to the wobble board. These findings reveal that balance control is direction-specific and timescale-specific, and that aging fundamentally reorganizes these patterns. Importantly, they suggest that wobble boards expose an age-specific ML vulnerability and could be tuned as targeted devices to probe-and potentially train-the control mechanisms that decline with age and contribute to falls.",
+      "doi": "10.1007/s00421-026-06389-1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43164923/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43166943",
+      "title": "How does pancreatic cancer impair the heart's ability to respond to stressful situations?",
+      "journal": "The Journal of physiology",
+      "journal_issn": "0022-3751",
+      "discipline": "physiology",
+      "date": "2026-Dec-10",
+      "authors": "Viviane Rosa de Oliveira, Maria Clara da Silva Souza",
+      "abstract": "",
+      "doi": "10.1113/JP292857",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166943/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43166935",
+      "title": "Acute oxygen sensing via substrate mismatch at mitochondrial complex IV in arterial chemoreceptor cells.",
+      "journal": "The Journal of physiology",
+      "journal_issn": "0022-3751",
+      "discipline": "physiology",
+      "date": "2026-Dec-10",
+      "authors": "María Jesús Acosta-Silva, Blanca Jiménez-Gómez, Patricia Ortega-Sáenz et al.",
+      "abstract": "Carotid body (CB) glomus cells are prototypical oxygen (O2) sensors in mammals and are essential for adaptation to hypoxia. They detect acute changes in arterial blood O2 tension through specialized mitochondria containing atypical complex IV (MCIV) subunit isoforms, notably COX4I2, which confer high O2 sensitivity to cytochrome c oxidase (CCO). Reduced MCIV activity during hypoxia leads to electron backlog along the electron transport chain (ETC) and generation of signalling molecules (i.e. NADH and H2O2) that modulate membrane ion channels. Ablation of Cox4i2, leaving only the ubiquitous COX4I1 isoform, selectively abolishes glomus cell responses to hypoxia. However, the basis for the unusually high sensitivity of glomus cell CCO to physiological hypoxia remains unclear. Here, we show that transgenic expression of NDI1, a yeast NADH dehydrogenase with faster turnover than mitochondrial complex I (MCI), bypasses MCI activity, accelerates electron flux through the ETC and enhances hypoxic sensitivity in glomus cells. NDI1 restores hypoxic responsiveness in COX4I2-deficient cells and partially rescues the hypoxic respiratory frequency response in vivo. These findings identify electron transport rate as a key determinant of mitochondrial sensitivity to O2. A mismatch between electron supply and O2 availability, potentially mediated by COX4I2-dependent control of O2 access to the CCO catalytic site, may generate electron backlog that triggers acute mitochondrial hypoxia sensing and signalling in CB glomus cells. KEY POINTS: Carotid body glomus cells contain specialized mitochondria that detect reductions in blood oxygen (O2) tension (hypoxia) within the physiological range (<∼80 mmHg), thereby triggering adaptive cardiorespiratory responses. Glomus cell sensitivity to hypoxia depends on the constitutive expression of hypoxia-inducible factor-2α-dependent atypical isoforms of mitochondrial complex (MC) IV subunits, particularly COX4I2. Ablation of the gene encoding COX4I2 markedly inhibits the responsiveness of glomus cells to hypoxia. Expression of NDI1, a yeast NADH dehydrogenase with a higher turnover rate than MCI, accelerates electron flux through the electron transport chain, enhances hypoxic sensitivity in glomus cells and largely restores hypoxic responsiveness in COX4I2-deficient cells. Increased electron transport rates further enhance mitochondrial O2 sensitivity, probably by promoting a mismatch between electron supply and O2 availability at MCIV. Variations in MCIV composition and electron flux may underlie rapid, non-transcriptional mitochondrial adaptations to hypoxia, with broad physiological and pathophysiological implications for glomus cells and other cell types.",
+      "doi": "10.1113/JP292051",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166935/",
+      "relevance": 8,
+      "matched": [
+        "mitochondrial",
+        "oxygen",
+        "adaptation",
+        "cardiorespiratory"
+      ]
+    },
+    {
+      "pmid": "43166920",
+      "title": "Acute traumatic subdural haematoma: A meningeal vascular framework.",
+      "journal": "The Journal of physiology",
+      "journal_issn": "0022-3751",
+      "discipline": "physiology",
+      "date": "2026-Dec-10",
+      "authors": "Minjae Cho, Su Ji Lee, O-Ki Kwon",
+      "abstract": "",
+      "doi": "10.1113/JP292914",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166920/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43166917",
+      "title": "The placenta-dual heart axis: One placenta, two hearts, two cardiovascular legacies.",
+      "journal": "The Journal of physiology",
+      "journal_issn": "0022-3751",
+      "discipline": "physiology",
+      "date": "2026-Dec-10",
+      "authors": "Dino A Giussani",
+      "abstract": "",
+      "doi": "10.1113/JP292814",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166917/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43166916",
+      "title": "No carbs for a day keeps fat oxidation at play: The effects of muscle glycogen depletion on fat oxidation and mitochondrial efficiency.",
+      "journal": "The Journal of physiology",
+      "journal_issn": "0022-3751",
+      "discipline": "physiology",
+      "date": "2026-Dec-10",
+      "authors": "Ailish Babicki-Moore, Maxime Louis Julien, Michael Akcan et al.",
+      "abstract": "",
+      "doi": "10.1113/JP292867",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166916/",
+      "relevance": 4,
+      "matched": [
+        "mitochondrial",
+        "glycogen"
+      ]
+    },
+    {
+      "pmid": "43162277",
+      "title": "'It's complicated': Disentangling the relationship between central blood volume and pulmonary diffusing capacity in humans.",
+      "journal": "The Journal of physiology",
+      "journal_issn": "0022-3751",
+      "discipline": "physiology",
+      "date": "2026-Dec-09",
+      "authors": "Iben Elmerdahl Rasmussen, Rie Skovly Thomsen",
+      "abstract": "",
+      "doi": "10.1113/JP292951",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43162277/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43162169",
+      "title": "Beyond inositol trisphosphate: How different receptors orchestrate distinct pathways to intracellular calcium signalling.",
+      "journal": "The Journal of physiology",
+      "journal_issn": "0022-3751",
+      "discipline": "physiology",
+      "date": "2026-Dec-09",
+      "authors": "Yi-Ting Huang, Anant B Parekh",
+      "abstract": "",
+      "doi": "10.1113/JP292944",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43162169/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43161582",
+      "title": "Activity-driven proprioceptive synaptic refinement in the developing spinal cord by complement signalling mechanisms.",
+      "journal": "The Journal of physiology",
+      "journal_issn": "0022-3751",
+      "discipline": "physiology",
+      "date": "2026-Dec-09",
+      "authors": "Chetan Nagaraja, Serena Ortiz, Akash R Murali et al.",
+      "abstract": "Proprioceptive group Ia afferents detect muscle stretch to guide effortless and purposeful movement and make monosynaptic connections with spinal α-motor neurons to mediate reflexes, such as the stretch reflex. Ia proprioceptive afferents are assumed to target motor neurons of the same spinal segment, although how this specificity, if any, is established during early development is unknown. Using ex vivo spinal cord electrophysiology preparations from neonatal mice of both sexes as a model, we identified a developmental period during which sensory proprioceptive afferents evoke both segmental and intersegmental responses. We provide anatomical evidence that motor neurons in the lumbar segment 4 (L4) receive direct input from proprioceptive Ia afferents in L5 during early postnatal development. Furthermore, intersegmental responses (L4/L5) were prominent at postnatal days (P) 4-7 but were virtually absent by P11-13. To test the role of proprioceptor activity on segmental specification, we analyzed NaV1.6 conditional knockout mice (NaV1.6cKO), in which proprioceptor signalling is impaired, and found that intersegmental responses persist up to P11-13 but were absent in age-matched floxed controls. We predict this is a result of impaired activation of complement signalling pathways because NaV1.6cKO mice showed reduced C1qA expression in the ventral spinal cord at P9. Consistent with this, C1qA knockout mice also retained intersegmental responses at P11-13. Collectively, these findings identify an important postnatal window during which segmental specificity of proprioceptive circuits emerges and suggest that proprioceptor activity induces C1qA-mediated elimination of excessive intersegmental connectivity. KEY POINTS: During the first 10 days of postnatal development, we observe intersegmental projections from proprioceptive afferents onto motor neurons of an adjacent segment. These exuberant projections are accompanied by an evocable intersegmental response. In normal conditions, the intersegmental response is lost by postnatal day 11. Conversely, in a mouse model of impaired proprioceptive signalling, the intersegmental response persists. We find that impaired proprioceptive signalling leads to low expression levels of the complement signalling protein, C1qA, near ChAT-positive motor neurons, whereas microglia recruitment is unaffected. This was consistent with the persistence of robust intersegmental responses in C1qA knockout mice. Collectively, our results show that proprioceptor activity induces complement cascade signalling to eliminate intersegmental projections, resulting in loss of intersegmental responses by the end of the second postnatal week.",
+      "doi": "10.1113/JP289995",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43161582/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43168377",
+      "title": "MK-8722 treatment improves survival and metabolism in a mouse model of cancer cachexia.",
+      "journal": "American journal of physiology. Endocrinology and metabolism",
+      "journal_issn": "0193-1849",
+      "discipline": "physiology",
+      "date": "2026-Dec-11",
+      "authors": "Emily S Haber, Marissa K Caldow, Annabel Chee et al.",
+      "abstract": "Systemic metabolic dysfunction during cancer progression contributes to the progressive loss of skeletal muscle and adipose tissue mass, increasing patient mortality. Interventions to preserve whole-body metabolism during cancer have broad appeal, but traditional approaches, such as exercise, may not be feasible for all patients. Pharmacologic approaches that target selected exercise-responsive pathways, particularly those activating AMP-activated protein kinase (AMPK) signaling, may therefore have therapeutic merit for cancer patients who are unable or unwilling to exercise. We investigated whether MK-8722, a pan-AMPK activator, could address metabolic dysfunction in Colon-26 (C-26) tumor-bearing mice. Eleven-to-twelve-week-old C-26 tumor-bearing mice received daily intraperitoneal (i.p.) injections of MK-8722 [0, 1, 10 and 30 mg per kg (mpk) body weight]. Treatment efficacy was assessed by monitoring survival and morphometric parameters, in situ measures of muscle function, and metabolic assessments of fatty acid uptake and oxidation, glucose oxidation, and glycogen content. MK-8722 treatment improved survival in tumor-bearing mice independent of tumor growth (P < 0.0001) and attenuated muscle fatigue (P < 0.01). MK-8722 treatment markedly ameliorated the imbalance in oxidative glucose and fatty acid metabolism across skeletal muscle, liver and adipose tissue (P < 0.05). These findings demonstrate that MK-8722 treatment improved survival and mitigated functional and metabolic impairments in C-26 mice. Based on the current dearth of treatments for managing cancer cachexia, MK-8722 has therapeutic merit for restoring systemic metabolic defects induced by cancer with potential as an adjuvant for standard cancer treatments to improve survival and quality of life.",
+      "doi": "10.1152/ajpendo.90136.2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168377/",
+      "relevance": 8,
+      "matched": [
+        "metabolism",
+        "exercise",
+        "fatigue",
+        "metabolic",
+        "glycogen"
+      ]
+    },
+    {
+      "pmid": "43168375",
+      "title": "Lipid metabolism of infant mesenchymal stem cells associates with child adiposity.",
+      "journal": "American journal of physiology. Endocrinology and metabolism",
+      "journal_issn": "0193-1849",
+      "discipline": "physiology",
+      "date": "2026-Dec-11",
+      "authors": "Manoel E Lixandrao, Allison M Duensing, Lauren Gyllenhammar et al.",
+      "abstract": "Obesity is often accompanied by changes in skeletal muscle fatty acid oxidation and excess lipid stores. We tested associations between early-life lipid metabolism and later-life childhood adiposity (4-6yrs) using mesenchymal stem cells (MSCs) from umbilical cord tissue and longitudinal adiposity measures in participants from the Healthy Start Study (n=116). In MSCs, we performed RNA sequencing in undifferentiated cells and 14C-labelled lipid metabolism, phosphorylation of AMP-activated protein kinase (AMPK) and acetyl-CoA carboxylase (ACC), and cellular triglyceride stores after 21 days of myogenesis. We calculated MSC lipid metabolism (MSC-LM) as summed Z-scores for 14C-metabolism: inverse of total lipid uptake, inverse of incomplete oxidation, and complete oxidation (CO2). We examined associations between MSC-LM and offspring adiposity, and MSC protein, lipid, and transcriptome measures using multiple linear regression and limma-voom pipelines. Higher MSC-LM was associated with lower cellular triglyceride stores and lower in-vivo child adiposity at age 4-6 years and tended to positively associate with ACC phosphorylation. Gene set enrichment analysis showed MSC-LM negatively associated with genes involved in inflammation and extracellular matrix organization and positively associated with cell cycle and mitochondrial and protein translation genes. These processes may may contribute to offspring MSC lipid metabolism associated with the development of early childhood adiposity.",
+      "doi": "10.1152/ajpendo.90115.2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168375/",
+      "relevance": 4,
+      "matched": [
+        "metabolism",
+        "mitochondrial"
+      ]
+    },
+    {
+      "pmid": "43168369",
+      "title": "Metabolic considerations of the measurement of meal fatty acid spillover into the plasma FFA pool.",
+      "journal": "American journal of physiology. Endocrinology and metabolism",
+      "journal_issn": "0193-1849",
+      "discipline": "physiology",
+      "date": "2026-Dec-11",
+      "authors": "Jessica G George, Kendall M Boone, Miriam Jacome-Sosa et al.",
+      "abstract": "After meals, chylomicron triacylglycerols (TG) undergo lipolysis in the blood. The released fatty acids are taken up into tissues, or when the lipolysis rate exceeds tissue uptake, these fatty acids remain in the plasma bound to albumin in a process called spillover. Although spillover adds to post-meal plasma non-esterified (free) fatty acids (FFA) and contributes to the development of metabolic syndrome and lipotoxicity, the time courses for these events have not been well studied, nor have regulatory factors been identified. This paper describes methods for quantitating meal fatty acid flux via stable isotopes and for simultaneously assessing tissue processing of meal fats noninvasively. We analyzed data from five human isotopic studies in individuals with varying levels of lipidemia and insulin resistance. Spillover appeared to be an inherent characteristic of an individual because between subjects, the person with the highest rank of spillover was consistent between lunch and dinner, and when comparing two timepoints 10 months apart. Spillover was not associated with insulin resistance, nor fasting hyperlipidemia, but at the time of peak spillover, the concentration of meal FFA was significantly related to the level of meal-TG in the blood at that time (r=0.489-0.618, P-values= 0.015-0.004). Across all studies, spillover was inversely associated with fat-free mass (r=-0.392, P<0.001) and a combined treatment of weight loss and habitual exercise reduced spillover by 23±11% (P=0.038). Given that increased plasma FFA are a characteristic of ectopic lipid deposition, identification of the factors that contribute to spillover holds promise to identify therapeutic targets for metabolic disease.",
+      "doi": "10.1152/ajpendo.90147.2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168369/",
+      "relevance": 6,
+      "matched": [
+        "metabolic",
+        "exercise",
+        "resistance"
+      ]
+    },
+    {
+      "pmid": "43165892",
+      "title": "A New Approach to Maximal Aerobic Speed Assessment: The Straight Yo-Yo Intermittent Recovery Test Level 1.",
+      "journal": "Journal of strength and conditioning research",
+      "journal_issn": "1064-8011",
+      "discipline": "physiology",
+      "date": "2026-Dec-10",
+      "authors": "Yusuf Köklü, Hamit Cihan, Yunus Arslan et al.",
+      "abstract": "Köklü, Y, Cihan, H, Arslan, Y, Alemdaroğlu, BU, and Özkan, A. A new approach to maximal aerobic speed assessment: The Straight Yo-Yo intermittent recovery test level 1. J Strength Cond Res XX(X): 000-000, 2026-The aim of this study was to compare the physiological and performance responses to 4 field-based tests-Yo-Yo intermittent recovery test level 1 (YYIRT1), 30-15 intermittent fitness test (30-15IFT), 1.2 km shuttle run test (1.2SRT), and modified straight-line YYIRT1 (YYIRT1SL)-and to examine the agreement in final running velocity between the YYIRT1SL and established field-based tests used to estimate maximal aerobic speed (MAS). Twenty-four elite young male soccer players completed 4 tests in randomized order across 4 sessions. Heart rate (HR), blood lactate (La; before and after each test), and final running velocity were recorded. Between-test differences were analyzed using repeated-measures ANOVA with Bonferroni correction. Statistical significance was set at p ≤ 0.05. Maximum blood lactate (Lamax) was significantly higher in the 1.2SRT than in the YYIRT1SL and YYIRT1 (p = 0.02, ηp2 = 0.12). Lamax showed substantial interindividual variability across tests (coefficient of variation [CV] = 17.97-26.07%), whereas HRmax responses exhibited low interindividual variability (CV = 3.68-4.90%). Final velocities were significantly higher in the YYIRT1SL and 30-15IFT than in the YYIRT1 and 1.2SRT (p < 0.001, ηp2 = 0.79). The YYIRT1SL showed the closest agreement with the 30-15IFT (CV = 4.85%). In conclusion, the close agreement in final running velocity between the YYIRT1SL and 30-15IFT suggests that the YYIRT1SL may provide a useful field-based running-speed reference for individualized MAS-based training prescription. However, agreement between field tests does not establish criterion validity for MAS determination, and further research using a laboratory criterion is required, together with evaluation of test-retest reliability and responsiveness to training.",
+      "doi": "10.1519/JSC.0000000000005778",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165892/",
+      "relevance": 13,
+      "matched": [
+        "aerobic",
+        "recovery",
+        "training",
+        "strength",
+        "lactate",
+        "heart rate"
+      ]
+    },
+    {
+      "pmid": "43165887",
+      "title": "Dominant-Limb Structural Adaptation Without Proportional Functional Asymmetry in Elite US Fencers.",
+      "journal": "Journal of strength and conditioning research",
+      "journal_issn": "1064-8011",
+      "discipline": "physiology",
+      "date": "2026-Dec-10",
+      "authors": "Katharine Holmes, Sean Schowlter, Mingqian Huang et al.",
+      "abstract": "Holmes, K, Schowlter, S, Huang, M, Bottoms, L, Zhuo, X, and Rojas, M. Dominant-limb structural adaptation without proportional functional asymmetry in elite U.S. fencers. J Strength Cond Res XX(X): 000-000, 2026-Fencing is a highly asymmetric sport characterized by repeated unilateral propulsion, braking, and rapid directional changes, yet the relationship between structural and functional asymmetry measures in elite fencers remains poorly understood. We conducted this exploratory study to characterize lower-limb interlimb asymmetry in elite US Senior National and Olympic Team fencers using complementary structural and functional assessments. Retrospective deidentified testing data from 34 fencers collected through the US Olympic and Paralympic Committee Elite Athlete Health Profile program were analyzed. Isokinetic knee strength was assessed using a Biodex dynamometer at 60°/s, 180°/s, and 300°/s, while dual-energy X-ray absorptiometry was used to assess leg lean mass and femoral neck bone-mineral density (BMD). Dominant-nondominant comparisons and cross-domain asymmetry relationships were evaluated. Statistical significance was set at p ≤ 0.05. Dominant limb lean mass and femoral neck BMD were significantly greater than nondominant values, with large effect sizes and asymmetry values generally ranging from 4 to 8%. In contrast, isokinetic strength asymmetry was modest (approximately 2-8%), emerged primarily during higher-velocity knee extension tasks, and did not remain significant after correction for multiple comparisons. Correlations between structural and functional asymmetry measures were minimal. Because isokinetic testing was limited to sagittal-plane, concentric conditions, functional asymmetry may have been underestimated relative to the multiplanar demands of fencing. These findings suggest that elite fencing produces substantial unilateral structural adaptation without proportional functional asymmetry. Practitioners should interpret asymmetry within the context of sport-specific demands, and velocity-specific assessments may better capture functional adaptation relevant to explosive fencing performance.",
+      "doi": "10.1519/JSC.0000000000005777",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165887/",
+      "relevance": 7,
+      "matched": [
+        "adaptation",
+        "strength",
+        "performance",
+        "athlete"
+      ]
+    },
+    {
+      "pmid": "43166474",
+      "title": "Erratum. Individualized Lactate Steady State Resolves the Discrepancy Between Maximal Lactate Steady State and Critical Speed in Running.",
+      "journal": "International journal of sports physiology and performance",
+      "journal_issn": "1555-0265",
+      "discipline": "physiology",
+      "date": "2026-Dec-10",
+      "authors": "International Journal of Sports Physiology and Performance",
+      "abstract": "",
+      "doi": "10.1123/ijspp.2026-0702",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166474/",
+      "relevance": 2,
+      "matched": [
+        "lactate"
+      ]
+    },
+    {
+      "pmid": "43166605",
+      "title": "Increased SNAP benefits during the COVID-19 pandemic were not associated with perinatal health: a quasi-experimental study.",
+      "journal": "The Journal of nutrition",
+      "journal_issn": "0022-3166",
+      "discipline": "nutrition",
+      "date": "2026-Dec-10",
+      "authors": "Daniel F Collin, Guangyi Wang, Kaitlyn Jackson et al.",
+      "abstract": "BACKGROUND: During the COVID-19 pandemic, the Supplemental Nutrition Assistance Program (SNAP), underwent several modifications, including a 15% increase in monthly benefits in January 2021. These modifications are linked with improved food and financial security and mental health. There is limited research on the impact of the SNAP modifications on perinatal health. OBJECTIVE: To examine the impact of the 15% SNAP benefit increase on perinatal health. METHODS: Using data from the 2019-2021 Pregnancy Risk Assessment Monitoring System (N=26,228) and a quasi-experimental difference-in-differences analysis, we compared outcomes among SNAP-eligible individuals (income ≤ 130% of the federal poverty level [FPL]) versus near-eligible (131-250% of the FPL), before versus after the 15% benefit increase. Maternal outcomes included hypertensive disorders of pregnancy, gestational diabetes, depression during pregnancy, postpartum depressive symptoms, and gestational weight gain. Infant outcomes included gestational age and whether birthweight was appropriate-, small-, or large-for-gestational-age. Alternate specifications included using survey weights, states with data all years, state-specific eligibility criteria, and imputed covariates, and excluding participants receiving other safety net benefits. RESULTS: Among SNAP-eligible individuals, the SNAP benefit increase was associated with decreased gestational diabetes risk (-2.33 percentage points, 95% CI: -4.36, -0.30); however, most alternative specifications did not show an association. There were no associations for other outcomes. CONCLUSIONS: Pandemic-era enhancements to SNAP may have reduced gestational diabetes risk although results were sensitive to model specifications. Impacts on other outcomes may have been limited by the modest size of the SNAP expansions or the short window of pregnancy. Future research should attempt administrative linkages to assess actual program participation.",
+      "doi": "10.1016/j.tjnut.2026.101983",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166605/",
+      "relevance": 3,
+      "matched": [
+        "nutrition",
+        "supplement",
+        "food"
+      ]
+    },
+    {
+      "pmid": "43166604",
+      "title": "Density-based diet quality scores, overall and among sociodemographic groups, are dependent on the estimation approach.",
+      "journal": "The Journal of nutrition",
+      "journal_issn": "0022-3166",
+      "discipline": "nutrition",
+      "date": "2026-Dec-10",
+      "authors": "Joy M Hutchinson, Kevin W Dodd, Benoît Lamarche et al.",
+      "abstract": "BACKGROUND: Different approaches to estimate density-based diet quality scores may produce variations that reflect estimation artefacts rather than true differences in diet quality. An understanding of the extent to which estimation approaches result in variations in scores can inform interpretation and synthesis of studies. OBJECTIVE: To compare differences in diet quality scores according to four estimation approaches by income and education among adults in Canada. METHODS: Data for adults ≥19 years of age, with non-zero energy intakes and non-missing data on income and education status (n=14 163), were drawn from the 2015 Canadian Community Health Survey-Nutrition. Dietary intake was assessed using up to two 24-hour dietary recalls. Diet quality was assessed using the Healthy Eating Food Index-2019 (HEFI-2019), which measures alignment with Canada's Food Guide's Healthy Food Choices recommendations. HEFI-2019 scores (mean, 95% confidence interval (CI)) were estimated using the National Cancer Institute multivariate method, the mean of individual scores, the mean of individual ratios, and the population ratio, and compared across levels of education and income. RESULTS: HEFI-2019 scores differed depending on the estimation approach, among the total analytic sample and by levels of income and education. The National Cancer Institute multivariate method and the population ratio method yielded similar mean scores at 46.0 (95%CI 45.4, 46.6) and 46.7 (95%CI 46.1, 47.3), respectively. The mean of individual scores in the analytic sample was the lowest (43.8 95%CI 43.1, 44.5) and the mean score of individual ratios was the highest (47.9, 95%CI 47.3, 48.5). Results stratified by income and education also differed depending on the approach. CONCLUSIONS: Estimation approach has important implications for the assessment of diet quality using density-based scores, including in differences in diet quality by sociodemographic characteristics. Different estimation approaches should not be used interchangeably, and resulting scores should be compared with caution.",
+      "doi": "10.1016/j.tjnut.2026.101982",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166604/",
+      "relevance": 7,
+      "matched": [
+        "diet",
+        "nutrition",
+        "dietary",
+        "energy intake",
+        "food"
+      ]
+    },
+    {
+      "pmid": "43166603",
+      "title": "Circadian Rest-Activity Rhythms, Nighttime Eating, and Overnight Glycemic Regulation in Adults with Cystic Fibrosis-Related Diabetes.",
+      "journal": "The Journal of nutrition",
+      "journal_issn": "0022-3166",
+      "discipline": "nutrition",
+      "date": "2026-Dec-10",
+      "authors": "Anushka Sharma, Yun-Yun K Chen, Hao Deng et al.",
+      "abstract": "BACKGROUND: Circadian disruption has been suggested in cystic fibrosis and may contribute to dysglycemia in cystic fibrosis-related diabetes (CFRD), yet characterization of 24-hour rest-activity, nighttime eating, and their relationship with glycemic regulation remains limited. OBJECTIVE: This secondary analysis aimed to characterize circadian rest-activity, nighttime eating, and rhythms in 24-hour glycemia in adults with CFRD using objective measures obtained from wrist actigraphy and continuous glucose monitoring (CGM), and evaluate the agreement between questionnaire-based and actigraphy-derived measures of circadian timing and sleep. METHODS: This study included adults with CFRD enrolled in a 10-day observational study. Participants completed wrist actigraphy, questionnaires, dietary records, and continuous glucose monitoring. Chronotype (morningness-eveningness questionnaire), rest-activity rhythms (midpoints of the most active 10-hour [M10] and least active 5-hour [L5] periods), nighttime eating (calories between 20:00-05:59), sleep, and glycemia were characterized, and Spearman correlations examined relationships. Concordance between questionnaire-derived and actigraphy-derived circadian and sleep measures was evaluated. RESULTS: Twenty-eight adults (median age, 42y; 89.3% female) were included. Chronotype distribution was comparable to the general population (25.0% morning, 57.1% intermediate, 17.9% evening), and nighttime eating was common (median, 20.0% of calories). Greater morning preference was correlated with earlier sleep midpoint, M10 midpoint, and L5 midpoint (all P<0.01). A later L5 midpoint was correlated with greater overnight glucose time above range (TAR) (P=0.028), while later M10 (P=0.065) and L5 (P=0.05) midpoints showed marginal correlations with higher HbA1c. Participants with greater nighttime eating had greater overnight TAR. Questionnaire-derived bedtime, wake time, sleep midpoint, and total sleep time showed good agreement with actigraphy-derived measures (all P<0.001). CONCLUSIONS: Later rest-activity rhythms and nighttime eating were correlated with dysglycemia and may represent modifiable behavioral targets. Questionnaire-derived chronotype and sleep timing showed good agreement with objective measures and may facilitate scalable phenotyping in larger future research.",
+      "doi": "10.1016/j.tjnut.2026.101985",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166603/",
+      "relevance": 3,
+      "matched": [
+        "diet",
+        "dietary",
+        "calorie"
+      ]
+    },
+    {
+      "pmid": "43166602",
+      "title": "Acute Prune Intervention Enhances Calcium Absorption and Bone Calcium Uptake in Adult Gonadectomized Female and Male Rats.",
+      "journal": "The Journal of nutrition",
+      "journal_issn": "0022-3166",
+      "discipline": "nutrition",
+      "date": "2026-Dec-10",
+      "authors": "Marta Vuckovic, Christina Vialva, Shannon Sherman et al.",
+      "abstract": "BACKGROUND: Dietary prunes mitigate bone loss in postmenopausal women and older men as well as preclinical models. Neither the bioactive constituents in prunes nor the biological mechanisms through which prunes exert these bone benefits are fully understood. OBJECTIVE: The first objective was to establish dose-dependent calcium utilization-enhancing effects of prune in adult OVX rats. The second objective was to investigate the effects of prune on calcium absorption adaptation using both adult female OVX and male orchiectomized (ORX) rats with steroid hormone deficiency. METHODS: The effect of prunes on calcium metabolism in 3-mo-old ovariectomized (OVX) and orchiectomized (ORX) Sprague Dawley rats were studied using isotopic calcium tracers to determine whether prune effects occur at the gut, the kidney, or bone and if these effects adapt with chronic feeding. We used calcium tracer kinetics and compartmental modeling to infer prune effects on calcium homeostasis. RESULTS: A dose response benefit of prune (0%, 5%, 15% and 25% w/w) on fractional calcium absorption and femur uptake occurred in OVX rats during acute feeding intervention (4 days). Acute increases in calcium retention and femur uptake in OVX rats largely disappeared with chronic prune feeding (21 days). In ORX rats, chronic prune intervention resulted in a 55% increase in calcium utilization and 15% increase in plasma bone formation marker bone alkaline phosphatase (BAP). Prune intervention decreased an oxidative stress maker in duodenum by 50%, without changes in mRNA expression of calcium transport genes. CONCLUSIONS: Dietary prunes benefit bones by increasing calcium absorption, bone deposition, and whole-body retention in a dose-dependent manner. Sustained benefits to calcium utilization may require intermittent exposure.",
+      "doi": "10.1016/j.tjnut.2026.101984",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166602/",
+      "relevance": 2,
+      "matched": [
+        "diet",
+        "dietary"
+      ]
+    },
+    {
+      "pmid": "43166601",
+      "title": "Duodenal mucosal protein turnover averages 16% per day in vivo in humans.",
+      "journal": "The Journal of nutrition",
+      "journal_issn": "0022-3166",
+      "discipline": "nutrition",
+      "date": "2026-Dec-10",
+      "authors": "Lisa M E Kuin, Julia M Malowany, Joan M Senden et al.",
+      "abstract": "BACKGROUND: Intestinal tissue turnover is important to support nutrient absorption and maintain intestinal barrier function. There is surprisingly little information on daily intestinal tissue protein turnover in vivo in humans. OBJECTIVE: The aim of this study was to assess daily duodenal mucosal protein synthesis rates under free-living conditions in vivo in healthy, young and older adults of both sexes. METHODS: In this cross-sectional, non-therapeutic intervention design, 24 healthy young (n=12, 5m/7f; age 26±5 y; BMI 24.3±4.4 kg/m2) and older (n=12, 7m/5f; age 74±5 y; BMI 24.4±2.9 kg/m2) males and females consumed a two-day standardized diet (8.9±1.5 MJ; 15 energy% provided as protein). Deuterium oxide (2H2O) ingestion with frequent saliva and blood sampling was applied to assess body water 2H and serum [2H]-alanine enrichments, respectively. Duodenal biopsies were obtained during gastroduodenoscopy to allow assessment of duodenal mucosal protein synthesis rates over the two-day assessment period. RESULTS: Daily integrated duodenal mucosal protein synthesis rates averaged 16.8±2.7 %/day, ranging between 13.4 and 24.3 %/day, with serum [2H]-alanine enrichments as precursor pool enrichment. Duodenal mucosal protein synthesis rates averaged 16.5±2.6 and 17.2±2.9 %/day in young and older adults, and 17.2±3.3 and 16.5±2.0 %/day in males and females, respectively, with no differences between groups (P>0.05). CONCLUSION: Daily duodenal mucosal protein synthesis rates average 16 %/day under free-living conditions in vivo in healthy adults. Age and sex do not seem to have much impact on daily duodenal mucosal protein synthesis rates in healthy adults. CLINICAL TRIAL REGISTRY NUMBER: NCT06553794 (clinicaltrials.gov).",
+      "doi": "10.1016/j.tjnut.2026.101980",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166601/",
+      "relevance": 5,
+      "matched": [
+        "protein",
+        "nutrient",
+        "diet"
+      ]
+    },
+    {
+      "pmid": "43167351",
+      "title": "Bioelectrical impedance vector analysis of the population in Central China.",
+      "journal": "European journal of clinical nutrition",
+      "journal_issn": "0954-3007",
+      "discipline": "nutrition",
+      "date": "2026-Dec-10",
+      "authors": "Ruoqing Liu, Na Li, Wei Chen et al.",
+      "abstract": "BACKGROUND: Bioelectrical impedance vector analysis (BIVA) is a body composition assessment method based on the distribution characteristics of impedance vectors, enabling an integrated evaluation of hydration status and body cell mass. However, age- and sex-specific BIVA tolerance ellipses and normative phase angle (PhA) data for the general Chinese population have not yet been established. This study aimed to establish Chinese-specific BIVA tolerance ellipses and to characterize key age-related trajectories and inflection points of PhA. METHODS: A cross-sectional study of 7594 participants (4144 males, 3450 females) in central China was conducted. Resistance (R), reactance (Xc), and PhA were measured with InBody 770. Sex- and age-specific 50%, 75%, and 95% BIVA tolerance ellipses were constructed. Piecewise regression identified PhA inflection points and age-related change rates. RESULTS: During the 6-17-year stage, impedance vectors gradually shortened in both sexes, and a first turning point at 11.26 years in males and 11.55 years in females was followed by an increased upward trend in PhA. From 18 to 59 years, the vector trajectory exhibited a \"7\"-shaped migration pattern. In males, a downward inflection point in PhA occurred at 28.21 years, followed by a sustained decline after 46.00 years. In females, PhA decreased during 18.00-26.56 years, showed a slight rebound from 26.56 to 49.30 years, and decreased again thereafter. Males demonstrated greater vector displacement than females, smaller tolerance ellipses, and higher PhA values. CONCLUSION: This study provides the first Chinese age- and sex-specific BIVA tolerance ellipses and identifies key age-related PhA inflection points, providing reference data for body composition assessment in the Chinese population. Generic Diagramming Platform (GDP): a comprehensive database of high-quality biomedical graphics. Graphical summary of a cross-sectional study establishing Chinese reference values for bioelectrical impedance vector analysis (BIVA) and examining age-related changes in phase angle (PhA). The study included 7,594 participants from Central China, comprising 4,144 males and 3,450 females aged 6-86 years. Resistance (R), reactance (Xc), PhA, and height (H) were used to construct BIVA reference ellipses by sex and age group. Segmented regression identified sex-specific age breakpoints and rates of change in PhA. The diagrams illustrate the need for Chinese population-specific reference values and summarize changes in PhA across age groups.",
+      "doi": "10.1038/s41430-026-01854-8",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167351/",
+      "relevance": 2,
+      "matched": [
+        "hydration",
+        "body composition"
+      ]
+    },
+    {
+      "pmid": "43168503",
+      "title": "Dietary pattern transitions and risk of depressive symptoms: a 10-year longitudinal cohort study.",
+      "journal": "The British journal of nutrition",
+      "journal_issn": "0007-1145",
+      "discipline": "nutrition",
+      "date": "2026-Dec-11",
+      "authors": "Yisong Feng, Xiaochao Li, Kai Yang et al.",
+      "abstract": "Most previous studies have treated diet as a static exposure. This study examined whether dietary pattern transitions are associated with elevated depressive symptoms. The analysis included 21 568 participants from the China Family Panel Studies (2012-2022). Latent class analysis and latent transition analysis identified dietary patterns in 2012 and 2014 and transitions between these two waves. Cox models with time-varying coefficients estimated age-specific associations between these transitions and elevated depressive symptoms assessed biennially from 2016 to 2022. Three dietary patterns were identified: the High Diversity Dietary Pattern, the Traditional Balanced Dietary Pattern and the Low Diversity Dietary Pattern. After Holm correction, the High-to-Low Diversity, Low-to-High Diversity, persistent Low Diversity and persistent Traditional Balanced groups had higher hazards of elevated depressive symptoms than the persistent High Diversity group at ages 42, 53 and 64. At age 53, hazard ratios were 1·44 (95 % CI: 1·25-1·65) for High-to-Low Diversity and 1·46 (95 % CI: 1·36-1·57) for persistent low diversity (both adjusted P < 0·001). These findings extend static dietary assessments by linking dietary pattern transitions to age-specific hazards of elevated depressive symptoms.",
+      "doi": "10.1017/S0007114526109647",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168503/",
+      "relevance": 6,
+      "matched": [
+        "diet",
+        "dietary"
+      ]
+    },
+    {
+      "pmid": "43162158",
+      "title": "Effects of Nitric Oxide Precursor Supplementation on Vascular Function in Postmenopausal Women: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+      "journal": "The British journal of nutrition",
+      "journal_issn": "0007-1145",
+      "discipline": "nutrition",
+      "date": "2026-Dec-10",
+      "authors": "Maria Julia Lemos, Ayesha Ayesha, Iaci Luisa Lopes de Mattos et al.",
+      "abstract": "Reduced nitric oxide (NO) bioavailability after menopause contributes to vascular dysfunction, and NO precursor supplementation has been proposed as a non-hormonal strategy to improve vascular health. We aimed to assess the effects of NO precursor supplementation on endothelial and vascular outcomes in postmenopausal women. PubMed, Embase, CENTRAL, Scopus and ClinicalTrials.gov were searched for randomised controlled trials (parallel-group or crossover) comparing L-citrulline or dietary nitrate with placebo. Mean differences (MD) with 95% CI were pooled using random-effects models, with crossover trials analysed as paired differences. Twenty reports of 14 trials were included in the systematic review, and 13 trials (246 women) were included in the meta-analysis. No significant effects were observed for flow-mediated dilation (FMD; MD 0.99 percentage points; 95% CI -0.95, 2.93), systolic -1.96 mmHg; 95% CI -4.00, 0.08) or diastolic blood pressure (MD -0.34 mmHg; 95% CI -1.65, 0.98), or brachial artery diameter (MD -0.02 mm; 95% CI -0.21, 0.18). Pulse wave velocity (PWV) was borderline lower (MD -0.35 m/s; 95% CI -0.69, 0.00); the reduction was clearer after excluding single-dose trials (MD -0.49 m/s; 95% CI -0.87, -0.11), but was not robust to Hartung-Knapp adjustment. FMD increased within the L-citrulline subgroup (MD 1.62; 95% CI 0.32, 2.92), but the test for subgroup differences was not significant (P = 0.66). NO precursor supplementation may modestly reduce arterial stiffness in postmenopausal women, but the evidence is of low certainty, and adequately powered trials are needed before dietary recommendations can be made.",
+      "doi": "10.1017/S0007114526109659",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43162158/",
+      "relevance": 5,
+      "matched": [
+        "supplement",
+        "diet",
+        "dietary"
+      ]
+    }
+  ]
+}
