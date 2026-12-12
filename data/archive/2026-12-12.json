@@ -1,0 +1,493 @@
+{
+  "updated": "2026-12-12",
+  "articles": [
+    {
+      "pmid": "43173088",
+      "title": "Biomechanical significance of cortical bone distribution in the post-canine mandibular corpus of modern humans: A finite element global-local approach.",
+      "journal": "Journal of anatomy",
+      "journal_issn": "0021-8782",
+      "discipline": "anatomy",
+      "date": "2026-Dec-11",
+      "authors": "Pierre-Hadrien Decaup, Elsa Garot, Christine Couture et al.",
+      "abstract": "The human mandible plays a fundamental role in many functional and social activities and must therefore withstand complex loads of varying intensity and frequency. As the mechanical environment varies along the mandibular corpus, local regions may respond differently to the same global masticatory load. Previous studies showed that symphyseal and third molar section shapes were predominantly specimen-dependent, whereas those of the intermediate posterior corpus were predominantly population dependent. Moreover, an adaptive heterogeneity has been suggested between global mandibular shape and local cortical bone distribution. More dynamic cortical bone apposition could compensate for constraints on overall mandibular shape imposed by allometric, genetic, and evolutionary factors. Investigating this complex morphofunctional environment requires detailed local analyses while preserving the mechanical behavior of the whole mandible. Here, a finite element global-local (GL) approach was applied to investigate the biomechanical significance of mandibular cortical bone distribution. A global whole-mandible model was coupled with refined local models driven by displacements transferred from the global model. This framework enabled the comparison of anatomical and uniform cortical bone thickness distributions under identical global loading conditions, revealing two regions of potential biomechanical significance in the molar region: the upper two-thirds of the buccal side and the middle third of the lingual side. The resulting strain differences supported the morphofunctional hypothesis that the post-canine corpus may exhibit adaptations to positive sagittal bending and torsion. The GL approach may therefore provide a useful framework for future evolutionary and clinical studies of mandibular biomechanics.",
+      "doi": "10.1111/joa.70285",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173088/",
+      "relevance": 7,
+      "matched": [
+        "bone",
+        "biomechanic",
+        "anatomical"
+      ]
+    },
+    {
+      "pmid": "43177868",
+      "title": "Anatomical consequences of phyletic dwarfing: Investigating stapedial artery loss in the Lepilemur-Cheirogaleid clade.",
+      "journal": "Anatomical record (Hoboken, N.J. : 2007)",
+      "journal_issn": "1932-8486",
+      "discipline": "anatomy",
+      "date": "2026-Dec-12",
+      "authors": "Curswan Andrews, Fabien Génin, Judith C Masters",
+      "abstract": "Variation in strepsirrhine cranial arterial pathways-particularly the retention or loss of the stapedial artery (SA)-provides key insights into primate vascular remodeling. While lemurids and indriids retain a large SA and cheirogaleids lack it, the genus Lepilemur has remained an anatomical puzzle. To test the influence of phyletic dwarfing, we analyzed 15 strepsirrhine specimens representing major Malagasy lineages and one lorisoid outgroup using high-resolution micro-CT imaging. We reconstructed arterial canals, quantified canal volumes, measured endocranial volume (ECV), and performed regression, residual, and phylogenetic analyses. Micro-CT reconstructions revealed that lemurids and indriids retain a large SA, cheirogaleids and Phaner lack the SA (relying on an enlarged ascending pharyngeal artery), and Lepilemur exhibits an intermediate condition: a reduced SA combined with an enlarged promontory artery. While internal carotid artery (ICA) volume correlated with ECV, non-cheirogaleids compensate for small ICAs via the SA; in contrast, dwarfing renders the SA functionally redundant in cheirogaleids. Phylogenetic mapping indicated independent SA losses across multiple clades, with Lepilemur displaying traits reminiscent of extinct giant lemurs (Megaladapis). Overall, SA loss in strepsirrhines is driven by a multifactorial model where phyletic dwarfing provides the primary allometric framework alongside developmental constraints and phylogenetic legacy, demonstrating that vascular simplification may be a general consequence of dwarfing in mammals.",
+      "doi": "10.1002/ar.70417",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43177868/",
+      "relevance": 3,
+      "matched": [
+        "anatomical"
+      ]
+    },
+    {
+      "pmid": "43172114",
+      "title": "The passive and active properties of semitendinosus myofibrils from patients with spastic cerebral palsy: Preliminary results.",
+      "journal": "Journal of biomechanics",
+      "journal_issn": "0021-9290",
+      "discipline": "anatomy",
+      "date": "2026-Dec-09",
+      "authors": "Heinrich Leon Souza Viera, Faizan Syed, Timothy R Leonard et al.",
+      "abstract": "The aims of this study were (i) to compare the passive and active myofibril mechanics of the semitendinosus (ST) muscle from children with spastic cerebral palsy (CP) and the vastus lateralis (VL) muscle from healthy adults, and (ii) to determine if botulinum toxin type-A (BTX-A) injections affect the passive function of sarcomeres. ST biopsies from pediatric patients (N = 8 patients, n = 35 myofibrils, CP-ST) and VL (N = 1 participant, n = 5 myofibrils, non-CP-VL) were obtained and analyzed for passive stress, stress-relaxation, and active stress. Of the CP-ST patients, two had received BTX-A injections (N = 2 patients, n = 6 myofibrils, CP-BTX-A). Passive stresses were measured at average sarcomere lengths (SL) ranging from 2.4 to 3.2 µm, and active stresses were measured at an average SL of 2.6 µm and after active stretching to an average SL of 3.2 µm. Passive stress and stress relaxation analyses were performed after stratification by SL and comparisons between CP-ST and non-CP-VL myofibrils, and CP-BTX-A and non-CP-VL myofibrils were made using Mann-Whitney U tests. There was no difference between CP-ST and non-CP-VL myofibrils for passive stress, stress relaxation and active stress at 2.6 µm and 3.2 µm. Similarly, there was no difference in stress relaxation and passive stress between the CP-BTX-A and non-CP-VL myofibrils. These results suggest that the active and passive mechanical properties of ST sarcomeres are unaffected by CP and by BTX-A treatment, and therefore, differences in ST muscle function between children with CP and control muscles likely reside above the sarcomere structural level.",
+      "doi": "10.1016/j.jbiomech.2026.113733",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172114/",
+      "relevance": 1,
+      "matched": [
+        "muscle"
+      ]
+    },
+    {
+      "pmid": "43171974",
+      "title": "Supervised and real-world walking speed: a longitudinal within-person study.",
+      "journal": "Gait & posture",
+      "journal_issn": "0966-6362",
+      "discipline": "anatomy",
+      "date": "2026-Dec-09",
+      "authors": "Guoning Yan, Chenglei Fan",
+      "abstract": "BACKGROUND: Short supervised tests and wearable monitoring assess walking under different conditions, but their longitudinal association within individuals remains unclear. RESEARCH QUESTION: How strongly are supervised and short-bout real-world walking speeds associated within individuals with Parkinson's disease, multiple sclerosis, or chronic obstructive pulmonary disease? METHODS: This preregistered Mobilise-D secondary analysis used participant fixed effects, disease-specific visit terms, and participant-clustered standard errors. Supervised speed was the higher of two recorded 4-m trial speeds. The outcome was the weekly mean of daily mean speeds in 10-30-s bouts. Supportive post hoc analyses assessed consecutive-visit changes and standardized association. RESULTS: The confirmatory sample included 1360 participants and 5340 observations. A 0.1 m/s within-person supervised-speed difference corresponded to a 0.00126 m/s real-world-speed difference (95% CI 0.00054-0.00198; P < 0.001). The partial within-person correlation was 0.062 (95% CI 0.028-0.096). The consecutive-visit analysis included 1265 participants and 3493 pairs, with a coefficient of 0.00097 m/s per 0.1 m/s supervised change (95% CI 0.00015-0.00179). SIGNIFICANCE: The weak within-person association supports direct measurement of short-bout real-world speed when this aspect of walking is the outcome of interest. REGISTRATION: OSF Secondary Data Preregistration n3k54; https://doi.org/10.17605/OSF.IO/N3K54.",
+      "doi": "10.1016/j.gaitpost.2026.110733",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171974/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43171973",
+      "title": "A comparison of ground reaction forces and joint kinetics between idiopathic and voluntary toe walking.",
+      "journal": "Gait & posture",
+      "journal_issn": "0966-6362",
+      "discipline": "anatomy",
+      "date": "2026-Dec-08",
+      "authors": "Ching Hang Chiu, Julie Stebbins, Amy Zavatsky et al.",
+      "abstract": "INTRODUCTION: Idiopathic toe walking (ITW) is characterised by persistent forefoot contact, but it remains unclear whether kinetic deviations are specific to ITW or reflect normal forefoot gait mechanics. Voluntary toe walking in typically developing children (TD-TW) provides a comparator for separating these effects. RESEARCH QUESTION: Does ITW demonstrate distinct ground reaction force, centre-of-mass, and lower-limb joint kinetic patterns compared with TD-TW? METHODS: 44 children with ITW and 44 typically developing children underwent three-dimensional gait analysis. TD children completed normal walking and voluntary toe walking trials. Ground reaction force and joint kinetic waveforms were analysed using statistical parametric mapping. Discrete variables, including braking and propulsive impulses, vertical centre-of-mass excursion, anterior-posterior and vertical centre-of-mass work, total centre-of-mass work, and efficiency ratio, were analysed using linear mixed-effects models. Age and normalised walking speed were included as covariates in all analyses. RESULTS: Compared with TD-TW, ITW showed greater early-stance vertical loading, braking impulse, vertical centre-of-mass work, and a lower efficiency ratio, while propulsive impulse did not differ. Both toe-walking groups showed greater vertical centre-of-mass excursion and total centre-of-mass work than normal walking. Hip and ankle kinetics were broadly similar between ITW and TD-TW. The principal kinetic differences occurred at the knee, with altered sagittal and frontal-plane moments and lower power in ITW than TD-TW. SIGNIFICANCE: ITW is mechanically distinct from voluntary toe walking despite similar forefoot contact and lower-limb kinematics. Kinetic analysis therefore provides information on condition-specific loading strategies that is not apparent from kinematics alone.",
+      "doi": "10.1016/j.gaitpost.2026.110730",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171973/",
+      "relevance": 12,
+      "matched": [
+        "joint",
+        "kinetic",
+        "hip",
+        "knee",
+        "kinematic",
+        "gait"
+      ]
+    },
+    {
+      "pmid": "43171972",
+      "title": "Plantar flexor function during hopping 6 and 12 months after an Achilles tendon rupture is not correlated to Achilles tendon elongation - An explorative study.",
+      "journal": "Gait & posture",
+      "journal_issn": "0966-6362",
+      "discipline": "anatomy",
+      "date": "2026-Dec-10",
+      "authors": "Christina Rohde Ruppert, Jesper Bencke, Jens Bojsen-Møller et al.",
+      "abstract": "OBJECTIVES: Achilles tendon rupture (ATR) is associated with significant short- and long-term ankle plantar flexor functional deficits, likely in consequence of rupture induced tendon elongation and associated changes in muscle contractile properties. This study investigated associations between tendon elongation and plantar flexor function deficits during unilateral hopping 12 months post-ATR, and examined side-to-side performance differences at 6 and 12 months post-ATR. DESIGN: Explorative cross-sectional study. METHODS: Fifty-nine participants were included. Tendon length was measured by ultrasonography at baseline, 6 and 12 months post-ATR. Biomechanical variables of hopping (peak ankle plantar flexor moment (Mpeak), peak ankle plantar flexor concentric and eccentric power (CPpeak and EPpeak) and total work of the hip, knee and ankle with calculations of concentric and eccentric ankle joint work relative to total work (RCWankle and REWankle) were assessed bilaterally at 6 and 12 months. RESULTS: 12 months post-ATR absolute tendon elongation on the injured leg was 19.3 mm (CI: 15.8-22.8 mm) and elongation of the injured leg relative to the non-injnured leg 11.2% (CI: 9.2-13.2%). Significant plantar flexor deficits of the injured leg persisted, despite improvements from 6 to 12 months with increases in LSI of: Mpeak 17 percentage points (pp) (p < 0.001), CPpeak 16 pp (p < 0.001), EPpeak 19 pp (p = 0.001) RCWankle was 15% (p < 0.001) and REWankle 17% (p < 0.001) lower on the injured leg compared to the non-injured. However weak non-significant associations between biomechanical outcomes and tendon elongation were shown. CONCLUSIONS: 12 months post-ATR plantar flexor functional deficits were shown to persist and a observed compensatory movement strategies with increased reliance on the hip joint was shown. Deficits in plantar flexor function was not associated with tendon elongation, suggesting that tendon elongation alone may not explain the persistent functional deficits.",
+      "doi": "10.1016/j.gaitpost.2026.110734",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171972/",
+      "relevance": 10,
+      "matched": [
+        "tendon",
+        "muscle",
+        "joint",
+        "hip",
+        "knee",
+        "biomechanic"
+      ]
+    },
+    {
+      "pmid": "43171147",
+      "title": "Pre-ascent gut microbiome guild depletion associates with acute mountain sickness risk independently of host barrier disruption.",
+      "journal": "Journal of applied physiology (Bethesda, Md. : 1985)",
+      "journal_issn": "8750-7587",
+      "discipline": "physiology",
+      "date": "2026-Dec-11",
+      "authors": "Alex E Mohr, Devin A Connolly, Peter S Figueiredo et al.",
+      "abstract": "Acute mountain sickness (AMS) susceptibility varies widely between individuals exposed to the same high-altitude (HA) environment. The gut microbiome (GM) also varies widely between individuals and may modify physiologic responses to environmental stressors, but whether GM variability contributes to AMS susceptibility is unclear. We tested whether pre-ascent GM composition, function, and guild-level organization are associated with AMS and related physiological responses. Sixty-seven male and eight female soldiers were studied before and during a 4-day HA exposure (3,600m). Pre-ascent fecal metagenomes were profiled, AMS was tracked, and daily biomarkers assessed gut barrier and inflammatory responses. The pre-ascent GM showed modest differences in β-diversity, but not α-diversity, across AMS severity categories. A sparse set of species and microbial gene pathways were enriched in individuals who developed moderate/severe AMS, including several Bacteroides spp. and central carbon, cofactor, and lipid IVA biosynthesis pathways. Network-based species co-associations revealed 30 microbial guilds. Guild-level profiles explained more variance in AMS than species alone and highlighted four guilds with differential abundance across severity groups. One guild (G4) was depleted in individuals who developed moderate/severe AMS. G4 was dominated by Faecalibacterium prausnitzii with minor Roseburia hominis contributions, and encoded coordinated capacity for hexuronate catabolism, fermentative energy production, and glycogen and cell-envelope biosynthesis. G4 depletion was decoupled from host responses at HA, including gut-barrier, inflammatory, and physiologic markers, and mediation analysis provided positive evidence against indirect effects on AMS through any measured intermediary. Findings suggest G4 depletion may comprise an independent dimension of AMS risk, though underlying mechanisms are unclear.",
+      "doi": "10.1152/japplphysiol.90255.2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171147/",
+      "relevance": 1,
+      "matched": [
+        "glycogen"
+      ]
+    },
+    {
+      "pmid": "43171138",
+      "title": "From Trends to Waveforms: A Review of Emerging Temporal Analysis Methods in Diffuse Optical Neuromonitoring.",
+      "journal": "Journal of applied physiology (Bethesda, Md. : 1985)",
+      "journal_issn": "8750-7587",
+      "discipline": "physiology",
+      "date": "2026-Dec-11",
+      "authors": "Farah Kamar, Jaspreet Sanghu, Saeed Samaei et al.",
+      "abstract": "Diffuse optical neuromonitoring provides continuous, non-invasive measurements of oxygenation, blood volume, perfusion, and metabolism. Emerging temporal analyses are expanding these measurements beyond trend monitoring to probe dynamic cerebrovascular physiology, interrogate cerebrovascular regulation, pressure-flow coupling, vascular mechanics, and intracranial dynamics. This review synthesizes emerging analytical frameworks across low-frequency oscillations, cerebral autoregulation, and cardiac pulsatility. We first summarize advances in near-infrared spectroscopy, diffuse correlation spectroscopy, speckle contrast optical spectroscopy, and interferometric methods that have improved sampling rate, signal-to-noise ratio, and cerebral sensitivity. Low-frequency oscillation analyses use Fourier and wavelet methods, coherence and phase relationships, and physiological perturbations to investigate vasomotion, neurovascular regulation, metabolic coupling, and responses to injury. Autoregulation frameworks quantify pressure-oxygenation and pressure-flow coupling using moving correlation indices, individualized autoregulatory limits and optimal pressure targets, and transfer function analysis. Pulsatility analyses examine waveform amplitude, morphology, and timing to characterize vascular stiffness and to estimate physiologically relevant parameters including critical closing pressure, intracranial pressure, and blood pressure. Representative studies demonstrate applications in aging and cognitive impairment, traumatic brain injury, subarachnoid hemorrhage, cardiac arrest, stroke, neonatal brain injury, and intraoperative monitoring. Across these domains, temporal features often reveal physiological dysfunction or treatment responses not apparent in bulk measurements. Although promising, the field continues to face several important limitations, including extracerebral contamination, limited signal quality, and a lack of normative datasets and standardized analytical frameworks. Future work should integrate these complementary temporal analyses to facilitate earlier detection of cerebrovascular dysregulation, support individualized hemodynamic management, and enable continuous monitoring of neurological recovery.",
+      "doi": "10.1152/japplphysiol.90004.2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171138/",
+      "relevance": 5,
+      "matched": [
+        "recovery",
+        "metabolic",
+        "metabolism",
+        "oxygen",
+        "injury"
+      ]
+    },
+    {
+      "pmid": "43171365",
+      "title": "Corticospinal Tract Microstructure and 100-m Sprint Performance.",
+      "journal": "Medicine and science in sports and exercise",
+      "journal_issn": "0195-9131",
+      "discipline": "physiology",
+      "date": "2026-Dec-11",
+      "authors": "Koyo Mizuta, Nobuaki Mizuguchi, Takuya Ozawa et al.",
+      "abstract": "PURPOSE: To characterize whole-brain white matter microstructure in male 100-m sprinters and determine whether intracranial corticospinal tract (CST) microstructure differs between sprinters and controls and is associated with sprint performance. METHODS: Eleven right-footed male 100-m sprinters and 22 age-matched right-footed male controls underwent 3-T brain diffusion MRI. Whole-brain tract-based spatial statistics and bilateral CST tractometry were performed. Neurite orientation dispersion and density imaging (NODDI) yielded intracellular volume fraction (ICVF), isotropic volume fraction (ISOVF), and orientation dispersion index (OD); diffusion tensor imaging (DTI) yielded fractional anisotropy (FA), mean diffusivity (MD), axial diffusivity (AD), and radial diffusivity (RD). Intracranial volume was a covariate, and family-wise error (FWE) correction was applied. RESULTS: Sprinters showed significantly higher ICVF and lower MD, AD, and RD across widespread white matter, with higher ICVF in the bilateral CSTs. No significant group differences were observed for FA, ISOVF, or OD, and whole-brain correlations with 100-m season-best time were not significant. Tractometry showed significantly higher ICVF in sprinters in left CST segments corresponding to the corona radiata and medulla, surviving permutation-based FWE correction (α = 0.05). ICVF was negatively associated with 100-m season-best time at two medulla-level positions (normalized positions 84 and 90), also surviving FWE correction (α = 0.05; peak partial r = -0.860). CONCLUSIONS: ICVF in the left CST showed significant differences between sprinters and controls and was significantly associated with sprint performance. These cross-sectional findings indicate a region-specific relationship between left CST microstructure and 100-m sprint performance.",
+      "doi": "10.1249/MSS.0000000000004227",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171365/",
+      "relevance": 9,
+      "matched": [
+        "sprint",
+        "performance"
+      ]
+    },
+    {
+      "pmid": "43177730",
+      "title": "Electromechanical dynamics and myogenic responses in cerebral smooth muscle cells and capillary pericytes.",
+      "journal": "The Journal of physiology",
+      "journal_issn": "0022-3751",
+      "discipline": "physiology",
+      "date": "2026-Dec-11",
+      "authors": "Niloufar Khakpour, Maria Sancho, Nicholas R Klug et al.",
+      "abstract": "Cerebral blood flow (CBF) control is essential for normal brain function and is disrupted in pathological conditions. Although smooth muscle cells (SMCs) are established regulators of CBF, capillary pericytes (PCs) also exhibit myogenic constrictions and may respond to neuronal activity to fine-tune local perfusion. Thus, mural control of microcirculatory resistance may extend beyond arteries and arterioles. PC's electrophysiology and contractile dynamics have not been thoroughly characterized, limiting an integrated view of brain blood flow control. Here, we present a detailed mathematical model of mural cell electrophysiology, Ca2+ dynamics and biomechanics. The model is informed by electrophysiological data in SMCs or PCs, and predictions are compared against responses in isolated arterioles and capillaries. Simulations reproduce myogenic constrictions and examine differences in contractile dynamics as we move from arterioles to proximal and distal capillaries. In arteriole-to-capillary transition (ACT) zone PCs, increased mechanosensitivity, more Ca2+ influx through non-selective cation channels (NSC) and/or a higher sensitivity of the contractile apparatus to Ca2+ can compensate for reduced voltage-operated Ca2+ channels (VOCCs) Ca2+ influx and promote robust constrictions at the lower operating pressures of capillaries. A significant Ca2+ influx through NSCs, however, can decouple the PC's contractile apparatus from electrical signalling. Vasoactivity to chemomechanical stimuli along the arteriolar-to-capillary axis may be progressively driven by VOCC-independent Ca2+ influx and Ca2+ sensitization with slow kinetics. The proposed cell model can form the basis for detailed multicellular/multiscale models of the cerebral microcirculation that will investigate CBF control in health and disease. KEY POINTS: A mural cell model of electrophysiology, Ca2+ dynamics and biomechanics is adapted for cerebral smooth muscle cells (SMCs) and capillary pericytes. Ion channel activities are characterized by patch-clamp electrophysiology in isolated cerebral SMCs and pericytes, and capillary and arteriolar electromechanical responses to transmural pressure changes are assessed using novel ex vivo preparations. Myogenic constrictions in arterioles can be reproduced by pressure-induced non-selective cation channel (NSC) activation that depolarizes the cell, opens L-type voltage-operated Ca2+ channels (VOCCs) and increases Ca2+ influx. Robust myogenic constrictions in transition zone pericytes may reflect significant Ca2+ influx through NSC, increased mechanosensitivity or higher sensitivity of the contractile apparatus to Ca2+, potentially compensating for reduced VOCC density relative to SMCs. A significant contribution of NSC, relative to VOCC in Ca2+ influx, can decouple the contractile apparatus from electrical signalling. Gradients in ionic activities, mechanosensitivity and/or Ca2+ sensitivity can alter the contractile phenotype and electromechanical coupling along the arteriole-to-capillary continuum.",
+      "doi": "10.1113/JP291687",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43177730/",
+      "relevance": 1,
+      "matched": [
+        "resistance"
+      ]
+    },
+    {
+      "pmid": "43171681",
+      "title": "When Is the Right Moment? Exploring \"Readiness\" in Elite Soccer Players Through Neuromuscular and Psychometric Indicators.",
+      "journal": "Journal of strength and conditioning research",
+      "journal_issn": "1064-8011",
+      "discipline": "physiology",
+      "date": "2026-Dec-11",
+      "authors": "Giampiero Ascenzi, Enrico Perri, Marco Porta et al.",
+      "abstract": "Ascenzi, G, Perri, E, Porta, M, Vittadini, F, Filetti, C, and Ruscello, B. When is the right moment? Exploring \"readiness\" in elite soccer players through neuromuscular and psychometric indicators. J Strength Cond Res XX(X): 000-000, 2026-Assessing player readiness is essential for managing weekly training load (TL) and optimizing performance in elite football. Players with high (starter players, SP) and low (nonstarter players, NSP) match exposure accumulate TL differently, which may affect neuromuscular and perceptual fatigue. This study evaluated the neuromuscular and perceptual status of SP and NSP 72 hours postmatch (MD-4) and examined the relationship between accumulated external TL and countermovement jump (CMJ) performance. Twenty-two professional male football players from an Italian second-division team were monitored over 10 competitive microcycles. Players were categorized as SP (≥60 minutes) or NSP (<60 minutes). Neuromuscular fatigue was assessed at MD-4 using the CMJ on a force platform, whereas psychometric and external TL indicators were recorded daily using the Hooper scale and Global Navigation Satellite System, respectively. Of the 14 CMJ variables, eccentric mean braking force was the only variable differing significantly between groups, being lower in SP than NSP (1,100.60 ± 120.90 vs. 1,138.30 ± 128.70 N; -0.65 SD within-player, 95% CI -0.95 to -0.34; p < 0.001; p_BH = 0.010). In SP, moderate negative Spearman correlations (ρ = -0.31 to -0.63) linked CMJ parameters to high-intensity distances (high speed run, sprint); in NSP, weak-to-moderate positive correlations (ρ = 0.34 to 0.53) linked them to acceleration distances (Dist Acc 2-3 and ≥3 m·s-2). Starter players also reported higher fatigue (2.79 ± 0.88 vs. 2.42 ± 0.79) and muscle soreness (2.74 ± 0.75 vs. 2.40 ± 0.83) than NSP. These findings underscore the importance of group-specific readiness monitoring and individualized load distribution in elite soccer players.",
+      "doi": "10.1519/JSC.0000000000005774",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171681/",
+      "relevance": 10,
+      "matched": [
+        "neuromuscular",
+        "training",
+        "strength",
+        "fatigue",
+        "sprint",
+        "performance"
+      ]
+    },
+    {
+      "pmid": "43171667",
+      "title": "Force and Barbell Velocity Characteristics of Accentuated Eccentric Loaded Back Squats Across Multiple Sets in Resistance-Trained Women.",
+      "journal": "Journal of strength and conditioning research",
+      "journal_issn": "1064-8011",
+      "discipline": "physiology",
+      "date": "2026-Dec-11",
+      "authors": "Conor J Cantwell, Zachary S Schroeder, Lauren K Ciochon et al.",
+      "abstract": "Cantwell, CJ, Schroeder, ZS, Ciochon, LK, Campbell, BA, Sundh, AE, Chard, JB, Taber, CB, and Suchomel, TJ. Force and barbell velocity characteristics of accentuated eccentric loaded back squats across multiple sets in resistance-trained women. J Strength Cond Res XX(X): 000-000, 2026-The purpose of this study was to compare the force production and barbell velocity characteristics of female subjects across multiple accentuated eccentric loaded (AEL) back squat sets performed during different loading conditions. Twelve resistance-trained women performed 3 sets of 3 back squat repetitions with 100% of their 1 repetition maximum (1RM) during the eccentric phase of the first repetition of each set and either 60 (100-60) or 80% (100-80) 1RM on the concentric phase of the first repetition and the eccentric-concentric phases of the remaining repetitions. Differences in braking and propulsion net mean force, duration, and net impulse as well as mean and peak barbell velocity were compared between conditions and sets using a series of two-way repeated-measures ANOVA. Significantly greater set-averaged braking net mean force and impulse, propulsion net mean force, and both mean and peak barbell velocity were produced by the subjects during the 100-60 condition compared with 100-80 (all p < 0.01). In contrast, set-averaged braking and propulsion phase duration was significantly greater during the 100-80 condition (both p < 0.001). Within each loading condition, only trivial-small (g ≤ 0.56) differences existed across sets for all variables. Multiple AEL back squat sets using 100-60 or 100-80 loading schemes can be prescribed for resistance-trained women without negatively affecting force-time or barbell velocity characteristics. Implementing 100-60 loading during AEL back squats may enhance rapid force production while 100-80 may provide a greater maximum strength stimulus.",
+      "doi": "10.1519/JSC.0000000000005786",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171667/",
+      "relevance": 4,
+      "matched": [
+        "resistance",
+        "strength"
+      ]
+    },
+    {
+      "pmid": "43171572",
+      "title": "Meeting recommended eating practices is associated with better mental health among Canadian youth: Findings from the 2019 Canadian Health Survey on Children and Youth.",
+      "journal": "Applied physiology, nutrition, and metabolism = Physiologie appliquee, nutrition et metabolisme",
+      "journal_issn": "1715-5312",
+      "discipline": "physiology",
+      "date": "2026-Dec-11",
+      "authors": "Rita Al Kazzi, Jean-Philippe Chaput, Melissa Anne Fernandez et al.",
+      "abstract": "Eating practices are an important aspect of adolescent health and may also be related to mental health and well-being. This study examined associations between three recommended eating practices (breakfast consumption, evening family meals, and screen restrictions during meals) and mental health indicators (self-rated mental health, anxiety, and depressive symptoms) among Canadian adolescent boys and girls. We analyzed nationally representative, cross-sectional data from the 2019 Canadian Health Survey on Children and Youth. Gender-stratified logistic regression models assessed associations between eating practices and the likelihood of high self-rated mental health and low frequency of depression and anxiety symptoms. Models were adjusted for sociodemographic factors, food security status, weight status, and adherence to sleep duration and physical activity recommendations. Among girls, more frequent breakfast consumption and evening family meals (≥5 days/week) were positively linked with all three mental health indicators. Among boys, frequent breakfast consumption was similarly linked to all indicators, while frequent evening family meals were associated with higher self-rated mental health and fewer depressive symptoms. Restricting screen use during meals was associated with high self-reported mental health among girls only in the unadjusted analysis, while among boys, it was associated with low depressive symptoms in both unadjusted and adjusted analyses. Meeting multiple recommended eating practices was associated with more favourable mental health outcomes, although associations varied by gender, mental health outcome, and number of eating practices met. In conclusion, regular breakfast consumption and evening family meals are associated with better mental health among Canadian youth.",
+      "doi": "10.1139/apnm-2026-0253",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171572/",
+      "relevance": 2,
+      "matched": [
+        "physical activity"
+      ]
+    },
+    {
+      "pmid": "43173464",
+      "title": "From pain to participation: exploring patients' views of rehabilitation following reverse shoulder arthroplasty.",
+      "journal": "BMC musculoskeletal disorders",
+      "journal_issn": "1471-2474",
+      "discipline": "fascia",
+      "date": "2026-Dec-09",
+      "authors": "Moa Stenbäcken, Anette Larsson",
+      "abstract": "BACKGROUND: Surgery with reverse shoulder arthroplasty is a complicated procedure that requires extensive rehabilitation. Previous studies have quantitatively investigated how pain and shoulder function are affected after surgery using quantitative measures, but, to our knowledge, no study has investigated patients' experiences of rehabilitation after the procedure. This study aims to describe patients' experiences of undergoing surgery with reverse shoulder arthroplasty and of associated rehabilitation. METHODS: The study was conducted in the Västra Götaland region of Sweden. Participants were recruited from three hospitals: a local hospital, a county hospital, and a university hospital. Fifteen participants (ten women), with a median age of 74 years (range 53-83), who had undergone reverse shoulder arthroplasty surgery six to twelve months previously, were included in the study. Qualitative semi-structured individual in-depth interviews were analysed using qualitative content analysis. RESULTS: The analysis identified four categories; feeling restricted by pain, shifting experiences and expectations during recovery; the value of communication and preparation in shaping experiences of care; and challenges in managing everyday life. In this study patients who were well prepared for their surgery experienced less anxiety and worry than did those who received little or no information beforehand. After surgery, some perceived having the arm immobilized near the body as reassuring, while others found it restrictive, leading to feelings of confinement and limitation. Participants expressed a high trust in their physiotherapists, relying on their expertise throughout the rehabilitation process. Upon returning to work, employer support in planning the gradual resumption of responsibilities was seen as valuable, providing a sense of security, and allowing patients to adapt at their own pace during the initial phase. CONCLUSIONS: The findings in this study indicate the importance of individualizing postoperative care to create security for all patients following reverse shoulder arthroplasty. Thorough preparation before surgery is crucial for shaping patients' post-operative experience. The new shoulder joint makes it possible to return to activities that had previously been challenging or impossible, creating value for the patients. TRIAL REGISTRATION: Clinical Trials.gov Identifier NCT06897124. Retrospectively registered, 2025/03/25.",
+      "doi": "10.1186/s12891-026-10811-2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173464/",
+      "relevance": 6,
+      "matched": [
+        "rehabilitation",
+        "pain"
+      ]
+    },
+    {
+      "pmid": "43170987",
+      "title": "Motor Skills and Health-Related Physical Fitness of School-Aged Children at Risk for Developmental Coordination Disorder and Typically Developing Peers in Rural Indonesia.",
+      "journal": "Physical therapy",
+      "journal_issn": "0031-9023",
+      "discipline": "fascia",
+      "date": "2026-Dec-11",
+      "authors": "Wika Yuniarwati, Ling-Yi Lin",
+      "abstract": "IMPORTANCE: Developmental coordination disorder (DCD) is associated with reduced participation and poorer health-related physical fitness; however, evidence on motor skills, physical activity, and multidomain fitness among children in rural low-resource settings in Southeast Asia remains limited. OBJECTIVE: The objective was to compare motor skills, habitual physical activity, and health-related physical fitness between school-aged children at risk for DCD and typically developing peers in rural Indonesia, and examine associations with contextual factors. DESIGN: This study was a cross-sectional observational study. SETTING: The settings were public elementary schools in rural Indonesia. EXPOSURE(S): The exposure was defined as classification as at risk for DCD or typically developing based on MABC-2 performance. PARTICIPANTS: A total of 240 children aged 7 to 10 years were assessed. Forty three children scoring at or below the 15th percentile on the Movement Assessment Battery for Children-2 were classified as at risk for DCD; 197 scored above the 15th percentile. MAIN OUTCOME(S) AND MEASURE(S): Movement Assessment Battery for Children-Second Edition, Physical Activity Questionnaire for Children, body composition, cardiorespiratory fitness, muscle strength, and flexibility were used to examine motor skills and physical activity. RESULTS: Children at risk for DCD had lower motor skills, lower physical activity scores, weaker muscle strength, and larger waist circumference than typically developing peers. Body mass index, cardiorespiratory fitness, and flexibility did not differ between groups. In children at-risk DCD group, motor skills were positively associated with push-up performance (ρ = 0.340) and family income (ρ = .819). CONCLUSIONS: Rural Indonesian children at risk for DCD showed a selective fitness profile characterized by impaired motor competence, reduced upper-body strength, lower habitual activity, and higher central adiposity. RELEVANCE: Physical therapists working in schools and community settings should lead or support programs that integrate structured motor-skill practice, strength-oriented exercises, and participation-focused strategies.",
+      "doi": "10.1093/ptj/pzag137",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43170987/",
+      "relevance": 3,
+      "matched": [
+        "exercise",
+        "physical activity",
+        "performance"
+      ]
+    },
+    {
+      "pmid": "43175088",
+      "title": "Ecologically and Conventionally Grown Edible Vegetable Extracts Differentially Modulate Ex Vivo Human LDL Oxidation but Similarly Attenuate Macrophage-Mediated Inflammation.",
+      "journal": "Nutrients",
+      "journal_issn": "2072-6643",
+      "discipline": "nutrition",
+      "date": "2026-Dec-07",
+      "authors": "Zacnicté Olguín-Hernández, Quinatzin Yadira Zafra-Rojas, Victor Manuel Muñoz-Pérez et al.",
+      "abstract": "BACKGROUND/OBJECTIVES: Vegetables are important sources of antioxidant and anti-inflammatory bioactive compounds that may contribute to cardiometabolic health. However, agricultural production practices may influence their phytochemical composition and biological properties. This study aimed to compare the antioxidant and anti-inflammatory activities of extracts from ecologically grown and conventionally produced vegetables, focusing on their ability to protect against low-density lipoprotein (LDL) oxidation and modulate inflammatory responses in human macrophages. METHODS: Extracts were obtained from lyophilized vegetables using standardized procedures. Antioxidant activity was evaluated by measuring copper-induced LDL oxidation through conjugated diene formation. Anti-inflammatory activity was assessed by analyzing inflammatory gene expression in lipopolysaccharide-stimulated THP-1-derived macrophages. RESULTS: All vegetable extracts, except radish, significantly prolonged LDL oxidation lag time. Ecologically grown extracts exhibited greater antioxidant activity than conventional extracts in five of the eight vegetables. The largest increases in LDL oxidation lag time were observed for lettuce and tomato (4.1- and 3.3-fold, respectively), followed by chard and coriander (1.9-fold each) and beet (1.7-fold). All extracts reduced inflammatory gene expression, with no significant differences between ecologically grown and conventional production systems. CONCLUSIONS: Ecologically grown vegetable extracts showed greater protection against LDL oxidation than conventional extracts in five of the eight vegetables, whereas no significant differences in anti-inflammatory effects were detected between production systems.",
+      "doi": "10.3390/nu18234123",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175088/",
+      "relevance": 1,
+      "matched": [
+        "protein"
+      ]
+    },
+    {
+      "pmid": "43175087",
+      "title": "Sex-Dependent Effects of Dietary Daidzein and (S)-Equol on Food Intake and Biliary Equol Conjugate Profiles in Rats.",
+      "journal": "Nutrients",
+      "journal_issn": "2072-6643",
+      "discipline": "nutrition",
+      "date": "2026-Dec-07",
+      "authors": "Balikagala Joanita, Takuhiro Kobayashi, Akira Yashiki et al.",
+      "abstract": "Background/Objectives: Sex-dependent responses to dietary soy isoflavones have been reported, but their relationship to equol metabolism remains unclear. This study examined the effects of dietary daidzein and (S)-equol on food intake and body weight and characterized sex-related differences in biliary equol conjugate profiles in male and female Sprague-Dawley rats. Methods: Rats were fed a control diet or diets containing daidzein or (S)-equol (150 mg/kg diet) for 14 days. Food intake and body weight were recorded daily, and biliary equol and its conjugates were analyzed at the end of the intervention. Results: In females, body weight gain was lower in the daidzein and (S)-equol groups than in controls (37 ± 3 and 28 ± 2 vs. 55 ± 2 g/14 days), as was cumulative food intake (178 ± 5 and 165 ± 5 vs. 210 ± 4 g/14 days). No corresponding effects were observed in males. Biliary equol 4'-O-glucuronide concentrations were higher in females than in males in the daidzein (1.86 ± 0.42 vs. 0.32 ± 0.04 mM) and (S)-equol groups (3.29 ± 0.41 vs. 0.56 ± 0.08 mM). This sex difference was maintained when equol 4'-O-glucuronide was expressed as the amount excreted during the 30-min bile collection period, whereas the corresponding differences in total equol and equol 7-O-sulfate were not maintained after accounting for bile volume. Conclusions: Dietary daidzein and (S)-equol reduced food intake and body weight gain in female but not male rats. Equol 4'-O-glucuronide showed the most consistent sex-related difference in the biliary measurements. However, exploratory correlation analyses did not provide consistent evidence that individual biliary equol measurements were directly related to food intake. Thus, the present findings do not establish that biliary equol conjugate profiles directly account for the female-specific physiological response.",
+      "doi": "10.3390/nu18234122",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175087/",
+      "relevance": 10,
+      "matched": [
+        "diet",
+        "dietary",
+        "food",
+        "fat"
+      ]
+    },
+    {
+      "pmid": "43175086",
+      "title": "Adverse Food Reactions as Potential Modifiers of the Hypercoagulability-Bleeding Balance in Maternal Haemostasis.",
+      "journal": "Nutrients",
+      "journal_issn": "2072-6643",
+      "discipline": "nutrition",
+      "date": "2026-Dec-07",
+      "authors": "Miruna Samfireag, Cristina Potre, Ovidiu Potre et al.",
+      "abstract": "Pregnancy is associated with a hypercoagulable state, and hemorrhage is still the most important obstetrical complication. The purpose of this narrative review is to determine possible risk factors for the impact of allergic and food-related disorders on the thrombosis-bleeding equilibrium. Four issues are covered: distinctions between immune-mediated food allergy, coeliac disease, gluten-related diseases, and lactose intolerance; disease severity, inflammation and other clinical factors that influence predisposition to thrombosis or bleeding; markers of acute allergic reaction, chronic inflammation, nutritional deficiency and abnormal hemostasis; and parameters related to obstetric risk assessment considering the lack of direct data. Original research, systematic reviews, narrative reviews and clinical study articles published in English were selected for this study. Food allergy diagnosed by physicians is seen in about 5% of Europeans, which could be a large vulnerable group, but the data do not include pregnant women and cannot be used to determine pregnancy prevalence through demography alone. European-based studies estimated pregnancy-induced anaphylaxis to occur in 1.5/100,000 pregnancies, but a study from an American hospital found the incidence to be 3.8/100,000 pregnancies, which required hospitalization for pregnancy-induced problems. Food sensibilisation, lactose intolerance, and gluten sensitivity apart from coeliac disease are distinct clinical conditions, but their specific relationship to thrombosis in pregnancy is yet to be identified. The only potential risk phenotype is severe systemic reaction with hypoxemia, intensive care unit treatment, immobility, or other pregnancy risk factors, coeliac disease with inflammation, malabsorption or deficiency. The influence of possible allergic and food-related diseases on maternal haemostasis may depend on their specific phenotypes, severity and clinical picture. Current data on the influence of food allergies, food sensitization, lactose intolerance, or non-coeliac gluten sensitivity on hemostasis in pregnant women are limited, and, due to the complexity of the identification process as an independent risk factor, they require an indirect approach in which the nutritional factor is linked to hemostasis through the amplitude and type of immune reaction that occurs. Further investigation is necessary to establish an allergy-haemostasis biomarker panel for pregnant women. A proposed three-step strategy provides a basis for future studies.",
+      "doi": "10.3390/nu18234121",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175086/",
+      "relevance": 4,
+      "matched": [
+        "food",
+        "nutrition"
+      ]
+    },
+    {
+      "pmid": "43175085",
+      "title": "Sources, Therapeutic Effects, and Mechanisms of Natural Polysaccharides in the Regulation of Reproductive Aging: A Review.",
+      "journal": "Nutrients",
+      "journal_issn": "2072-6643",
+      "discipline": "nutrition",
+      "date": "2026-Dec-07",
+      "authors": "Xin Jin, Lu Chen, Binbin Kang et al.",
+      "abstract": "Background: Against the backdrop of global population aging, clinical issues such as declining male fertility and diminished female ovarian function have become prominent. The global trend of falling fertility rates and delayed marriage and childbearing has intensified, making reproductive aging a major public health challenge. Existing intervention approaches have notable limitations; for instance, Hormone Replacement Therapy carries side effects that increase the risks of breast cancer and thrombosis. As naturally derived functional molecules, natural polysaccharides are diverse bioactive compounds of growing interest in reproductive-aging research. Methods: Based on literature sourced from PubMed, Web of Science and CNKI, this review synthesizes evidence for natural polysaccharides in reproductive aging, organizes the experimental models, and compares reported mechanisms, structural features, and translational pathways. Conclusions: Across the reviewed studies, natural polysaccharides are associated with reproductive effects involving redox balance, inflammatory signaling, mitochondrial function, endocrine regulation, and related pathways. This synthesis organizes the findings by model, preparation, and mechanism to support cross-study comparison. These findings identify candidate mechanisms and model-specific effects that can inform nutritional and biomedical research in reproductive health. Future efforts should further integrate clinical studies to verify their mechanisms and provide more scientific intervention strategies.",
+      "doi": "10.3390/nu18234120",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175085/",
+      "relevance": 1,
+      "matched": [
+        "nutrition"
+      ]
+    },
+    {
+      "pmid": "43175084",
+      "title": "1,25-DihydroxyVitamin D3 (Calcitriol) Enhances FLT3-Targeted Therapy Through Suppression of the E2F1-CMG DNA Replication Axis in Preclinical Models of FLT3-Mutated Acute Myeloid Leukemia.",
+      "journal": "Nutrients",
+      "journal_issn": "2072-6643",
+      "discipline": "nutrition",
+      "date": "2026-Dec-07",
+      "authors": "Samiksha Wasnik, Eunkyul Lee, Emma Roltgen et al.",
+      "abstract": "Background: Acute myeloid leukemia (AML) is a genetically complex hematopoietic malignancy. FLT3-mutated AML is associated with aggressive disease, frequent relapse, and limited durability of response to FLT3 tyrosine kinase inhibitors (TKIs). Although 1,25-dihydroxyvitamin D3 (calcitriol; 1,25VD3) promotes myeloid differentiation, the mechanisms underlying its antileukemic activity remain incompletely defined. Building on our previous study on CYP27B1-mediated vitamin D gene therapy in FLT3-mutated AML, we investigated how 1,25VD3 modulates DNA replication programs and the response to FLT3-targeted therapy. Methods and Results: Transcriptomic, promoter-reporter, and functional analyses showed that 1,25VD3 suppressed expression of the CDC45-MCM2-7-GINS (CMG) replicative helicase machinery and reduced expression of E2F transcription factor 1 (E2F1), a major regulator of DNA replication and cell cycle progression. Putative vitamin D receptor (VDR)-binding motifs were identified within the CDC45 promoter region, and 1,25VD3 reduced CDC45 promoter-reporter activity in human AML cells. Functionally, 1,25VD3 decreased proliferating Ki67+CD44+ cells, promoted myeloid differentiation, and enhanced the anti-leukemic activity of FLT3 inhibitors in FLT3-mutated AML cell lines and primary refractory AML samples. 1,25VD3 treatment also increased myeloid cell leukemia 1 (MCL1) expression while reducing BCL2 expression, revealing MCL1 upregulation as a potential adaptive survival response. The addition of the MCL1 inhibitor S63845 to midostaurin plus 1,25VD3 induced greater leukemic cell death than the corresponding single-agent and double treatments in vitro. In parallel, 1,25VD3 reduced growth differentiation factor 15 (GDF15) expression, consistent with our previously reported preservation of body weight and neurologic function in a CYP27B1-expressing AML xenograft model. Conclusions: Collectively, these findings identify suppression of the E2F1-CMG DNA-replication program as a candidate mechanism underlying the anti-leukemic activity of 1,25VD3. These results provide a mechanistic rationale for integrating vitamin D signaling with FLT3 inhibition and targeting MCL1-mediated adaptive survival as a therapeutic strategy for relapsed/refractory FLT3-mutated AML.",
+      "doi": "10.3390/nu18234118",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175084/",
+      "relevance": 3,
+      "matched": [
+        "vitamin"
+      ]
+    },
+    {
+      "pmid": "43175083",
+      "title": "Mechanistic Association Underlying the Effects of Broccoli Glucoraphanin in Mitigating High-Fat Diet-Induced Metabolic Dysfunction-Associated Steatotic Liver Disease.",
+      "journal": "Nutrients",
+      "journal_issn": "2072-6643",
+      "discipline": "nutrition",
+      "date": "2026-Dec-07",
+      "authors": "Taiwo Bankole, Li Feng, Yue Jiang et al.",
+      "abstract": "Background: Metabolic dysfunction-associated steatotic liver disease (MASLD) is one of the most common metabolic disorders characterized by excessive hepatic fat accumulation. Glucoraphanin (GRN) is a bioactive compound enriched in cruciferous vegetables such as broccoli. However, the mechanisms underlying GRN-induced health benefits remain poorly understood. Methods: To induce MASLD, male C57BL/6J mice were fed a control diet, a high-fat diet (HFD), or a GRN-supplemented HFD for 20 weeks. Liver histology and transcriptome were analyzed. MixOmics integration analysis across the liver transcriptome, gut microbiome, and serum metabolome was conducted. Mechanistic pathways were validated using sulforaphane, the bioactive metabolite of GRN, and oleate/palmitate to model the HFD environment in vitro. Results: We discovered that broccoli GRN significantly reduced the risk of MASLD under HFD. Furthermore, the GRN diet significantly downregulated genes involved in de novo lipogenesis, endoplasmic reticulum stress, and pro-inflammation, and upregulated genes involved in proteasome-mediated proteostasis pathway and mitochondrial biogenesis. Integrative analysis revealed that broccoli GRN may attenuate HFD-induced metabolic disorders by modulating the gut-liver axis, at least in part, through the selective enrichment of beneficial gut microbes and metabolites, and hepatic transcriptional reprogramming related to lipogenesis, inflammation, and antioxidant defense. Conclusions: This study indicates that the metabolic benefits of broccoli-derived GRN may be associated with coordinated remodeling of the intestinal bacterial community, metabolomic profile, and hepatic transcription across the gut-liver axis. These findings provide preclinical support for the adoption of broccoli or its derived supplement as a potential dietary strategy for MASLD prevention.",
+      "doi": "10.3390/nu18234119",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175083/",
+      "relevance": 8,
+      "matched": [
+        "fat",
+        "diet",
+        "dietary",
+        "supplement"
+      ]
+    },
+    {
+      "pmid": "43175082",
+      "title": "Diet and Colorectal Cancer: Risk, Prognosis and Nutritional Management-A Narrative Review.",
+      "journal": "Nutrients",
+      "journal_issn": "2072-6643",
+      "discipline": "nutrition",
+      "date": "2026-Dec-07",
+      "authors": "Agnieszka Decyk, Ayşe Refia Özkan, Agnieszka Rogowska et al.",
+      "abstract": "Colorectal cancer (CRC) remains one of the leading causes of cancer-related morbidity and mortality worldwide, and diet is one of the modifiable factors associated with the risk of its development. This narrative review aimed to evaluate current scientific evidence on the relationships between dietary patterns, selected dietary components, and colorectal cancer risk; the role of post-diagnosis nutrition in prognosis and survival; and clinical nutritional management during and after oncological treatment. The analysis focused primarily on systematic reviews, meta-analyses, randomized controlled trials and selected clinical and observational studies published in recent years. The available data indicate that the role of nutrition in colorectal carcinogenesis should be considered primarily in the context of long-term dietary patterns. Higher intake of dietary fiber and dietary patterns characterized by a high proportion of plant foods are associated with a lower risk of CRC, whereas higher consumption of red and processed meat and dietary patterns with a high pro-inflammatory potential are associated with a higher risk. Potential biological mechanisms include, among others, modulation of the gut microbiota, production of short-chain fatty acids, bile acid metabolism, and regulation of inflammatory and immune processes. Observational evidence for higher calcium intake is relatively consistent, whereas the evidence for vitamin D and omega-3 fatty acids is less consistent; for all of these components, the results of intervention studies do not always confirm the associations observed in epidemiological studies. Following a diagnosis of CRC, greater adherence to healthy dietary patterns may be associated with improved overall survival, although evidence concerning CRC-specific mortality, disease recurrence, and disease-free survival remains less consistent and predominantly observational. During oncological treatment, nutritional priorities include early identification of nutritional risk, prevention and treatment of malnutrition, assessment of sarcopenia and cancer cachexia, and individualized nutritional support. Nutritional management should also address treatment-related complications, perioperative nutritional needs, and persistent gastrointestinal symptoms, including stoma-related problems and low anterior resection syndrome. Emerging strategies, including amino acid restriction, ketogenic diets, fasting-mimicking diets, and microbiota-directed interventions, remain investigational in CRC and require clinical evaluation of both efficacy and nutritional safety.",
+      "doi": "10.3390/nu18234117",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175082/",
+      "relevance": 13,
+      "matched": [
+        "nutrition",
+        "diet",
+        "fat",
+        "dietary",
+        "vitamin",
+        "amino acid"
+      ]
+    },
+    {
+      "pmid": "43175081",
+      "title": "The Role of Omega-3 Fatty Acids in Depression: From Biological Mechanisms to Clinical Targets and Evidence in Randomized Controlled Studies.",
+      "journal": "Nutrients",
+      "journal_issn": "2072-6643",
+      "discipline": "nutrition",
+      "date": "2026-Dec-07",
+      "authors": "Cornelius Schüle, Anna Sobieraj, Caroline Plett",
+      "abstract": "Background/Objectives: Omega-3 fatty acids modulate neuronal membrane function, inflammatory signaling, and neuroplasticity, providing a biological rationale for potential antidepressant effects. However, their preventive and therapeutic efficacy in depression remains uncertain. This review critically examines biological mechanisms, translational clinical targets, and randomized clinical evidence, with particular emphasis on blinding adequacy. Methods: A critical narrative review was complemented by an exploratory random-effects meta-analysis based on a targeted, non-exhaustive update of eight placebo-controlled adult trials previously classified as having a low risk of performance bias, supplemented by one subsequent adult trial with adequate masking precautions. Two reviewers independently assessed risk of bias using the revised Cochrane risk-of-bias tool (RoB 2). Results: Observational associations between fish consumption and depression risk are susceptible to confounding and reverse causality, while large randomized prevention trials have generally yielded negative results. The nine adult treatment trials randomized 963 participants, of whom 850 contributed to the selected continuous depression outcomes. The pooled Hedges' g was -0.080 (95% confidence interval (CI) -0.483 to +0.323). Excluding the only adult trial at high overall risk of bias did not establish a significant benefit (eight trials; g = -0.125, 95% CI -0.587 to +0.337). Evidence certainty was very low. A pediatric trial was appraised narratively but excluded from pooling because of population and estimand differences. Conclusions: Despite biological plausibility, the selected trials do not convincingly corroborate a clinically relevant average antidepressant benefit. The imprecise estimates neither establish ineffectiveness nor exclude subgroup-specific benefits. Future trials should prioritize rigorous blinding and prospectively defined biological and clinical subgroups.",
+      "doi": "10.3390/nu18234116",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175081/",
+      "relevance": 8,
+      "matched": [
+        "fat",
+        "omega-3",
+        "supplement",
+        "performance"
+      ]
+    },
+    {
+      "pmid": "43172328",
+      "title": "Reassessing Mendelian Randomization Evidence on Folate and Cervical Cancer: Ancestry Matching and Instrument Validity.",
+      "journal": "Nutrition reviews",
+      "journal_issn": "0029-6643",
+      "discipline": "nutrition",
+      "date": "2026-Dec-11",
+      "authors": "Lingling Tang, Xuan Fu, Shan Zhang et al.",
+      "abstract": "",
+      "doi": "10.1093/nutrit/nuag181",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172328/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43172322",
+      "title": "Author's Reply: Letter to the Editor: Reassessing Mendelian Randomization Evidence on Folate and Cervical Cancer: Ancestry Matching and Instrument Validity.",
+      "journal": "Nutrition reviews",
+      "journal_issn": "0029-6643",
+      "discipline": "nutrition",
+      "date": "2026-Dec-11",
+      "authors": "Yan Hua, Yuanxing Li, Hong Qin et al.",
+      "abstract": "",
+      "doi": "10.1093/nutrit/nuag184",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172322/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43171301",
+      "title": "Global Implementation of Whole-Food Protein Interventions Requires Nutrition Education Specific to the Patient, Locality, and Socioeconomic Status: The Case of Bangladesh.",
+      "journal": "Nutrition reviews",
+      "journal_issn": "0029-6643",
+      "discipline": "nutrition",
+      "date": "2026-Dec-11",
+      "authors": "Umme Shaila Sultana",
+      "abstract": "",
+      "doi": "10.1093/nutrit/nuag182",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171301/",
+      "relevance": 6,
+      "matched": [
+        "nutrition",
+        "protein",
+        "food"
+      ]
+    },
+    {
+      "pmid": "43171300",
+      "title": "Whole-Food Interventions to Increase Protein Intake: From Theory to Practice.",
+      "journal": "Nutrition reviews",
+      "journal_issn": "0029-6643",
+      "discipline": "nutrition",
+      "date": "2026-Dec-11",
+      "authors": "Lotte Koopmans, Maria T E Hopman, Thijs M H Eijsvogels",
+      "abstract": "",
+      "doi": "10.1093/nutrit/nuag183",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171300/",
+      "relevance": 4,
+      "matched": [
+        "protein",
+        "food"
+      ]
+    },
+    {
+      "pmid": "43171298",
+      "title": "The Effect of Soy Milk Consumption on Lipid Profile and Selected Glycemic Indices in Adults: A Systematic Review and Meta-Analysis of Randomized Controlled Trials with GRADE Assessment.",
+      "journal": "Nutrition reviews",
+      "journal_issn": "0029-6643",
+      "discipline": "nutrition",
+      "date": "2026-Dec-11",
+      "authors": "Fatemeh Barforoush, Erfan Shakouri, Mohammad Mehdi Haghighat Lari et al.",
+      "abstract": "CONTEXT: Metabolic syndrome and type 2 diabetes are prevalent non-communicable diseases characterized by insulin resistance, chronic inflammation, and lipid metabolism disturbances, increasing cardiovascular disease risk. Dietary modification, including increased consumption of plant protein sources such as soy, may help improve metabolic health. OBJECTIVE: This study investigated the effects of soy milk-based interventions on lipid profile and glycemic indices in adults through a systematic review and meta-analysis of randomized controlled trials. DATA SOURCES: PubMed, Scopus, and Web of Science were systematically searched from inception to January 2026. Eighteen randomized controlled trials involving 627 participants were included. DATA EXTRACTION: Two investigators independently extracted data on participant characteristics, study design, intervention dose and duration, and metabolic outcomes. Risk of bias was assessed using the Cochrane tool, and certainty of evidence was evaluated using GRADE. DATA ANALYSIS: Effect sizes for LDL-C, HDL-C, triglycerides, total cholesterol, fasting glucose, insulin, and HOMA-IR were calculated using a random-effects model. Subgroup and meta-regression analyses examined intervention dose, duration, and baseline metabolic status. RESULTS: Soy milk consumption significantly reduced LDL-C (WMD: -5.22 mg/dL; 95%CI: -8.83 to -1.61; P = .005) and total cholesterol (WMD: -5.97 mg/dL; 95%CI: -10.47 to -1.48; P = .009). HOMA-IR also decreased significantly (WMD: -0.32; 95%CI: -0.56 to -0.08; P = .009). Changes in HDL-C, triglycerides, fasting glucose, HbA1c, and insulin were not statistically significant. More favorable lipid effects were observed with longer intervention durations, higher doses, and higher baseline LDL-C levels. CONCLUSIONS: Soy milk-based interventions may modestly improve selected lipid parameters, particularly LDL-C and total cholesterol, although the magnitude of these effects is limited. Evidence regarding glycemic outcomes remains inconclusive. Further well-designed randomized controlled trials are required to clarify the long-term metabolic effects of soy milk.",
+      "doi": "10.1093/nutrit/nuag162",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171298/",
+      "relevance": 3,
+      "matched": [
+        "protein",
+        "diet",
+        "dietary"
+      ]
+    }
+  ]
+}
