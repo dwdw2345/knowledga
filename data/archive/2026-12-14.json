@@ -1,0 +1,171 @@
+{
+  "updated": "2026-12-14",
+  "articles": [
+    {
+      "pmid": "43181185",
+      "title": "Rheological characterization of brain tissue preservation for experimental biomechanics: co-influence of temperature and duration.",
+      "journal": "Journal of biomechanics",
+      "journal_issn": "0021-9290",
+      "discipline": "anatomy",
+      "date": "2026-Dec-08",
+      "authors": "Hadi Nosrati, Nabiollah Abolfathi, Mehdi Shafieian",
+      "abstract": "Characterizing ex vivo brain tissue mechanics is important for understanding brain behavior and for experimental and computational studies of neurological and biomechanical processes. However, post-mortem changes during preservation remain a source of variability, and the combined effects of storage temperature and duration are not comprehensively characterized. Here, we investigated the viscoelastic properties of bovine brain tissue stored in phosphate-buffered saline at 4°C or 27°C for 4, 12, and 24 h using oscillatory shear rheometry (1% strain; 0.1-100 rad/s). A generalized Maxwell model was used to quantify preservation-dependent changes in viscoelastic parameters. At 4°C, no significant deterioration was detected over 24 h, as indicated by the fitted model parameters, model-derived instantaneous modulus, and loss tangent. In contrast, storage at 27°C induced mechanical softening, characterized by significant reductions in several elastic parameters, most pronounced at 24 h, and in model-derived instantaneous modulus across all pairwise comparisons. However, no significant change in loss tangent was detected, suggesting no clear alteration in the elastic-viscous balance at 27°C over 24 h. Normalization of the constitutive model parameters at 27°C further demonstrated time-dependent changes in the relative contributions of elastic and viscous components, with increased equilibrium elasticity and decreased fast viscous contribution, most pronounced at 24 h, resulting in altered stress-relaxation behavior. By linking preservation conditions to frequency-dependent mechanical behavior and constitutive parameters, this study provides insights for improving the consistency and reproducibility of experimental brain tissue mechanics. These findings support the development of mechanically informed preservation guidelines for ex vivo brain tissue characterization.",
+      "doi": "10.1016/j.jbiomech.2026.113734",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181185/",
+      "relevance": 3,
+      "matched": [
+        "biomechanic"
+      ]
+    },
+    {
+      "pmid": "43179389",
+      "title": "Beverage Composition and Post-exercise Fluid Retention: Evidence from a Rapid Review, Meta-analysis, and Meta-regression of Randomized Controlled Trials.",
+      "journal": "Sports medicine (Auckland, N.Z.)",
+      "journal_issn": "0112-1642",
+      "discipline": "physiology",
+      "date": "2026-Dec-12",
+      "authors": "Sajjad Rezaei, Holly Emmanuel, Habte Tadesse Likassa et al.",
+      "abstract": "BACKGROUND: Fluid intake during exercise is typically less than fluid losses, resulting in some degree of dehydration. Post-exercise rehydration is a critical component of recovery, yet no consensus exists on optimal beverage composition for maximizing fluid retention following exercise-induced dehydration. OBJECTIVE: The aim was to determine the effects of beverage sodium, potassium, carbohydrate (CHO), and osmolality on post-exercise fluid retention. METHODS: A rapid systematic review and meta-analysis was conducted. PubMed/MEDLINE, Cochrane Library, and SPORTDiscus were searched up to January 2026 for randomized controlled trials with exercise-induced dehydration (≥ 1.8% body mass loss) and fixed-volume beverage consumption within 60-90 min, reporting fluid retention at ≥ 60 min post-ingestion. The primary analyses were continuous meta-regressions of beverage composition, fitted as three-level random-effects models with cluster-robust variance estimation, separately at 60, 120, and 180 min and in an overall model including time as a covariate. Multivariable models were adjusted for fluid intake, dehydration degree, and protein content. Pooled fluid retention estimates (% of ingested volume retained) with 95% confidence intervals (CIs) and categorical subgroup contrasts were of secondary interest; subgroup contrasts were between model-estimated arm means. RESULTS: A total of 32 studies (358 participants: 53 female, 305 male) were included. Water retained 68% (95% CI 64-72) at 60 min, 56% (48-64) at 120 min, and 48% (40-57) at 180 min. In the covariate-adjusted multivariable model, sodium was the beverage component most consistently associated with post-exercise fluid retention (2.5% per 10 mmol/L; P < 0.001), with CHO as a significant secondary predictor (0.78% per 1% weight/volume [w/v]; P = 0.001). Volume of fluid intake was a significant negative predictor of fluid retention (P = 0.016), while protein content was a significant positive predictor at each individual time point and in the overall model (P < 0.01). High-sodium (high-Na) (> 32 mmol/L) and moderate-Na (15-32 mmol/L) retained 17.5-31.4% and 8.6-13.1% more fluid than water, respectively (all P < 0.05). Low-CHO (> 0.1-3.0%) and moderate-CHO (> 3.0- < 10%) retained 9.2-14.6% more than water at 60 and 120 min, with no clear evidence of a statistical difference between the two categories (all P > 0.05). CONCLUSIONS: Sodium was the beverage component most consistently associated with post-exercise fluid retention, in a positive concentration-response pattern. CHO contributed secondarily, and beverage protein content was positively associated with fluid retention. SYSTEMATIC REVIEW REGISTRATION: PROSPERO registration no. CRD420251185810.",
+      "doi": "10.1007/s40279-026-02581-7",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43179389/",
+      "relevance": 7,
+      "matched": [
+        "exercise",
+        "recovery"
+      ]
+    },
+    {
+      "pmid": "43179388",
+      "title": "Children's Rights, Safeguarding and Brain Health in Youth Sport: A Comment on 'The Contact Conundrum' by West et al.",
+      "journal": "Sports medicine (Auckland, N.Z.)",
+      "journal_issn": "0112-1642",
+      "discipline": "physiology",
+      "date": "2026-Dec-12",
+      "authors": "Jack Hardwicke, Matthew P Shaw",
+      "abstract": "",
+      "doi": "10.1007/s40279-026-02599-x",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43179388/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43179923",
+      "title": "Training Quality and Periodization in Elite Road Cycling: Perspectives From Elite and International Road Cycling Coaches.",
+      "journal": "International journal of sports physiology and performance",
+      "journal_issn": "1555-0265",
+      "discipline": "physiology",
+      "date": "2026-Dec-11",
+      "authors": "Miguel Ángel Galán Rioja, Øyvind Sandbakk, Aaron Agudo-Ortega et al.",
+      "abstract": "PURPOSE: This work describes the training quality and periodization practices reported by elite and international road cycling coaches, with specific attention to understanding shared principles and individual variations. METHODS: Eighteen coaches with a mean coaching experience of 10 (6.6) years, spanning national to international/professional road-cycling contexts (8 of 18 coaching level 5, 14 level 4, and 10 level 3), completed a structured questionnaire. Responses were analyzed descriptively using absolute (n) and relative (%) frequencies. RESULTS: Seventeen of 18 participating coaches (94%) agreed with the questionnaire definition of training quality as the degree of excellence related to how the holistic training processes or training sessions are carried out to optimize adaptations and/or improve overall performance. Periodization was implemented through flexible, competition-driven approaches integrating traditional (56%, n = 10), block (50%, n = 9), and day-to-day models (33%, n = 6), and competition demands were rated as highly influential by 94% (n = 17). Training load organization was phase dependent and nonlinear. Monitoring included power output (94%, n = 17), heart rate (89%, n = 16), heart rate variability (44%, n = 8), rating of perceived exertion (89%, n = 16), and readiness measures (72%, n = 13). Coaches reported adaptive training adjustments before and during sessions with rating of perceived exertion (72%, n = 13), power/critical power-based metrics (61%, n = 11), and lactate (44%, n = 8) among the information used to guide adjustments. CONCLUSIONS: Elite and international road cycling coaches described training quality through flexible periodization, phase-specific training-load organization, multidimensional monitoring, and adaptive training adjustment within an iterative feedback process. These descriptive findings provide an interpretative conceptual framework to guide future research and coaching practice in elite road cycling.",
+      "doi": "10.1123/ijspp.2026-0245",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43179923/",
+      "relevance": 12,
+      "matched": [
+        "training",
+        "power",
+        "adaptation",
+        "lactate",
+        "heart rate",
+        "performance"
+      ]
+    },
+    {
+      "pmid": "43179921",
+      "title": "A Water-Based Shuttle Paddle Test for Kayak Polo: Test-Retest Stability and Heart Rate Agreement.",
+      "journal": "International journal of sports physiology and performance",
+      "journal_issn": "1555-0265",
+      "discipline": "physiology",
+      "date": "2026-Dec-12",
+      "authors": "Tim Below, Gerd Thienes",
+      "abstract": "PURPOSE: This work sought to develop a continuous, water-based shuttle paddle test for kayak polo (formerly canoe polo) and report its test-retest stability, association with the 20-m shuttle run, and reference values. METHODS: The test protocol, developed during pilot testing (2023), requires athletes to paddle 29-m shuttles at a starting speed of 5.5 km·h-1, increasing by 0.25 km·h-1·min-1 until exhaustion. A total of 92 German national team athletes (50 male and 42 female; age 21.6 [4.9] y; senior and U21 squads) completed the test (2024-2026). Test-retest stability (n = 58; median interval: 263 d), association with the 20-m shuttle run (n = 62), and maximum heart rate (HRmax) agreement (n = 34) were assessed. RESULTS: Mean time to exhaustion was 9.1 (1.5) min. The intraclass correlation coefficient (A,1) was .763 (95% CI, .63-.85; no systematic bias); HRmax stability was moderate to excellent (intraclass correlation coefficient [A,1] = .903, 95% CI, .58-.98; n = 11). Shuttle paddle distance correlated moderately with shuttle run distance (r = .527, P < .001). HRmax was 8.7 beats per minute lower in the paddle test than the shuttle run (P < .001; 95% limits of agreement: -25.9 to +8.5 beats·min-1). CONCLUSIONS: The shuttle paddle test shows acceptable test-retest stability as a sport-specific alternative to running-based assessments. The wide individual variability in HRmax agreement suggests that on-water HRmax should be determined individually. Preliminary sex- and level-specific reference values are provided.",
+      "doi": "10.1123/ijspp.2026-0379",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43179921/",
+      "relevance": 4,
+      "matched": [
+        "heart rate",
+        "athlete"
+      ]
+    },
+    {
+      "pmid": "43179917",
+      "title": "Stretching Within the Warm-up: Electromyography Evidence on Neuromuscular Function and Running Performance.",
+      "journal": "International journal of sports physiology and performance",
+      "journal_issn": "1555-0265",
+      "discipline": "physiology",
+      "date": "2026-Dec-11",
+      "authors": "Marco Panascì, Gennaro Apollaro, Vittoria Ferrando et al.",
+      "abstract": "PURPOSE: This study examined muscle activation and myoelectric fatigue manifestations during exhaustive running after different warm-up stretching modalities. METHODS: Seventeen recreational runners completed 3 time-to-exhaustion tests at the speed associated with VO2max (vVO2max), preceded by different warm-ups: 5 minutes of running plus 10 minutes of static or dynamic stretching (SS or DS conditions), and 15 minutes of running without stretching (NS condition). Surface electromyography assessed muscle activation and myoelectric fatigue; performance outcome (time to exhaustion), physiological responses, and rating of perceived exertion were also measured. RESULTS: In DS, myoelectric fatigue was attenuated, as indicated by a lower median frequency slope, with differences versus SS and NS in the final phase (75% to 100% of the trial; P ≤ .05). Electromyography activity was reduced in DS compared with SS and NS, with effects (P ≤ .05) across several muscles during ≥50% of the trial. Muscle activation duration did not differ (P > .30). In DS, time to exhaustion (vs SS: P = .001; vs NS: P = .0001) was improved. VO2 was lower in DS at 25% to 50% of trial compared with SS (P < .0001; P = .004) and NS (P < .0001; P < .0001). No differences were observed in VO2max, HRmax, lactate, or rating of perceived exertion. CONCLUSIONS: Preexercise DS enhanced neuromuscular efficiency by promoting more economical muscle recruitment, delaying fatigue onset, and lowering VO2 values in the initial relative phases of the time-to-exhaustion test, thereby improving running performance. Coaches and distance runners should include a single DS bout (60 s per muscle group) within the warm-up, as a time-efficient strategy to improve neuromuscular readiness and optimize endurance performance.",
+      "doi": "10.1123/ijspp.2026-0257",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43179917/",
+      "relevance": 15,
+      "matched": [
+        "performance",
+        "neuromuscular",
+        "exercise",
+        "endurance",
+        "vo2",
+        "fatigue"
+      ]
+    },
+    {
+      "pmid": "43179916",
+      "title": "Acute Performance Decrement Varies Across Iso-Training Stress Score Cycling Sessions: Limitations of Traditional Load Metrics.",
+      "journal": "International journal of sports physiology and performance",
+      "journal_issn": "1555-0265",
+      "discipline": "physiology",
+      "date": "2026-Dec-12",
+      "authors": "Borja Alfaraz, Domingo J Ramos-Campo, Daniel Mon-López",
+      "abstract": "PURPOSE: This study examined whether 10 training load metrics discriminate between cycling sessions matched for Training Stress Score (TSS) but differing in intensity distribution and work-to-rest structure, and which metrics best track the resulting acute performance decrement (APD) in elite cyclists. METHODS: Twenty-one Union Cycliste Internationale Elite-Professional male cyclists (age: 24.3 [3.4] y; V˙O2max: 73.5 [3.5] mL·kg-1·min-1) completed 4 TSS-matched (75 AU) sessions: low-intensity continuous, moderate-intensity long intervals, long-duration intervals, and short-duration intervals. APD was the percentage reduction in mean power output during 3-km time trials performed before and after each session. Training load was quantified using 8 objective metrics and 2 perceptual measures (rating of perceived exertion and session-rating of perceived exertion). RESULTS: Power output decreased after all sessions (time × session interaction: F3,60 = 198.0, P < .001), yet APD differed markedly: short-duration intervals induced the greatest decrement (8.0% [1.6%]), followed by moderate-intensity long intervals (6.5% [0.7%]), long-duration interval (5.0% [0.9%]), and low-intensity continuous (1.1% [0.4%]; P < .001). The objective metrics tested (TSS, total work load, and power- and heart rate-based TRIMP variants) detected between-session differences (ηp2=.26-.94) but did not reproduce the APD hierarchy, and none related to individual fatigue responses after Holm correction. Rating of perceived exertion and session-rating of perceived exertion correlated strongly with APD in every session (ρ = .91-.98, P < .001). CONCLUSIONS: TSS-matched sessions elicited up to 7-fold differences in exercise-induced fatigue. Complementing TSS with perceptual measures offers practitioners a low-cost means of monitoring the acute fatigue that objective metrics fail to capture.",
+      "doi": "10.1123/ijspp.2026-0299",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43179916/",
+      "relevance": 17,
+      "matched": [
+        "training",
+        "performance",
+        "exercise",
+        "fatigue",
+        "power",
+        "heart rate"
+      ]
+    },
+    {
+      "pmid": "43180924",
+      "title": "Effects of six weeks of Pyrroloquinoline quinone supplementation on exercise substrate utilization, resting metabolism, and metabolomic profiles in recreational basketball players: a randomized placebo-controlled trial.",
+      "journal": "Journal of the International Society of Sports Nutrition",
+      "journal_issn": "1550-2783",
+      "discipline": "nutrition",
+      "date": "2026-Dec-30",
+      "authors": "Luca Simoni, Davide Charrier, Giuseppe Cerullo et al.",
+      "abstract": "BACKGROUND: Basketball involves repeated high-intensity efforts that rely on both aerobic and anaerobic metabolism. Therefore, nutritional interventions aimed at enhancing aerobic metabolism may be relevant for basketball players. Pyrroloquinoline quinone (PQQ) is a redox-active quinone involved in mitochondrial biogenesis, redox regulation, and anti-inflammatory signaling. Evidence suggests that PQQ enhances mitochondrial function via PGC-1α activation, promoting a more oxidative metabolic phenotype. However, human data on the metabolic and ergogenic effects of PQQ remain limited. This study aimed to assess whether six weeks of PQQ supplementation modulates exercise-related metabolic responses, focusing on substrate utilization and oxygen consumption during a standardized FATmax-VO2peak test in recreational basketball players. Secondary objectives encompassed the evaluation of body composition, resting energy expenditure (REE), respiratory quotient (RQ), and circulating biomarkers, whereas exploratory 1H NMR metabolomic profiling of plasma and urine was undertaken to investigate systemic metabolic adaptations. METHODS: In a randomized, double-blind, placebo-controlled, parallel-group trial (ClinicalTrials.gov NCT07148726), 24 healthy male and female recreational basketball players (aged 18-40 years) received either a PQQ formulation (20 mg·day-1) or a matched placebo for six weeks while maintaining their habitual diet and training. A graded cycling FATmax-VO₂peak test was used to determine substrate oxidation and oxygen consumption, measured by gas analyser. Body composition was assessed by dual-energy X-ray absorptiometry (DXA) and REE was measured via indirect calorimetry. Fasting blood and urine samples were collected for clinical chemistry analyses and untargeted 1H NMR metabolomics. RESULTS: PQQ supplementation did not significantly affect fat oxidation at any exercise stage (all P > 0.05), oxygen consumption (all P > 0.05), respiratory quotient (all P > 0.05), or blood lactate concentration (all P > 0.05) during the FATmax-VO₂peak test. Likewise, no significant effects of the intervention were observed for body composition (all P > 0.05). Exploratory metabolomics showed no treatment-related clustering in plasma or urine. The only significant OPLS-DA model discriminated male from female plasma metabolomes (Q2 = 0.581). CONCLUSIONS: Under the present experimental conditions, six weeks of daily PQQ supplementation at a dose of 20 mg did not elicit measurable effects on substrate utilization, oxygen consumption, body composition, resting metabolism, or systemic metabolic profiles in recreational basketball players. Sex emerged as the primary source of metabolic variability in the exploratory metabolomic analysis. Our findings suggest that, in this population, short-term PQQ supplementation does not significantly modulate exercise-related metabolic responses and thereby provides a rationale for future studies designed to explore different supplementation strategies with respect to duration and dosage.",
+      "doi": "10.1080/15502783.2026.2732721",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43180924/",
+      "relevance": 11,
+      "matched": [
+        "supplement",
+        "exercise",
+        "nutrition",
+        "fat",
+        "diet",
+        "body composition"
+      ]
+    },
+    {
+      "pmid": "43179911",
+      "title": "Early-Life Programming of White Adipose Tissue by Maternal Obesity and Obesogenic Diets: A Sex-Specific Perspective.",
+      "journal": "Nutrition reviews",
+      "journal_issn": "0029-6643",
+      "discipline": "nutrition",
+      "date": "2026-Dec-12",
+      "authors": "Ludmila de Tânia Nunes Silva, Tatiana Palotta Minari, Luciana Pellegrini Pisani",
+      "abstract": "Maternal obesity is a major risk factor for the developmental programming of obesity and metabolic disorders in offspring. White adipose tissue (WAT), a key regulator of energy homeostasis and inflammation, is particularly sensitive to early-life environmental exposures. Increasing evidence suggests the effects of maternal obesity on offspring WAT development are sex specific; however, this literature remains fragmented. In this review, current evidence is synthesized on how maternal obesity, including that induced by obesogenic or high-fat diets, programs offspring WAT development, with a specific focus on sexual dimorphism. A narrative review with a structured search strategy was conducted using the PubMed/MEDLINE, Scopus, Web of Science, and SciELO databases, covering studies published between 2000 and 2025. Eligible studies investigated maternal obesity, including diet-induced models, and reported outcomes related to offspring WAT development and function. A total of 40 studies were included in the final synthesis. Across animal and human studies, maternal obesity, including diet-induced models, was associated with altered offspring WAT development, including increased adiposity, inflammation, and impaired insulin signaling. These effects were consistently more pronounced in male offspring, whereas female offspring often exhibited relative metabolic protection, characterized by preferential subcutaneous fat expansion, reduced inflammatory responses, and greater adipose tissue plasticity. Maternal obesity, including that induced by obesogenic or high-fat diets, was sufficient to induce adverse WAT programming in offspring. Maternal metabolic status programs offspring WAT development in a sex-specific manner, with male offspring displaying greater vulnerability to adverse outcomes. These findings highlight the importance of sex-aware research designs and maternal nutritional interventions to mitigate intergenerational metabolic risk.",
+      "doi": "10.1093/nutrit/nuag185",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43179911/",
+      "relevance": 5,
+      "matched": [
+        "diet",
+        "nutrition",
+        "fat"
+      ]
+    }
+  ]
+}
