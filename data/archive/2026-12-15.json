@@ -1,0 +1,264 @@
+{
+  "updated": "2026-12-15",
+  "articles": [
+    {
+      "pmid": "43183115",
+      "title": "Mandibular growth and rotation: A biomechanical hypothesis of aponeurotic tension and pterygomasseteric sling mechanics.",
+      "journal": "Journal of anatomy",
+      "journal_issn": "0021-8782",
+      "discipline": "anatomy",
+      "date": "2026-Dec-14",
+      "authors": "Richard G Standerwick, Benedikt Sagl, Edwin H K Yen et al.",
+      "abstract": "We hypothesize that calvarial expansion, muscular growth, and connective-tissue maturation generate tension transmitted from the galea aponeurotica through the superficial musculoaponeurotic system (SMAS) and lower facial tissues to the anterior-inferior mandibular attachments. This proposed mechanical input (F_SMAS) may contribute to anterior mandibular translocation and true rotation during growth. The pterygomasseteric sling (PtMS), established by the early masseter and medial-pterygoid fascicular attachments near the mandibular angle, provides a posteroinferior reference for evaluating mandibular rotation. In a computational model of jaw closing, the combined elevator-force resultant passes close to this region, supporting its use as a mechanical reference for comparing the moment arms of masticatory forces and F_SMAS. In contrast, F_SMAS is proposed to transmit tension from the forehead and glabellar region through the superficial facial tissues to the lower anterior mandibular attachments. When the superior anchorage lies anterior to these attachments, the resulting force would pull the mandible cephalad and ventral, with a different moment arm from the V3 elevators. We propose investigating mechanical transmission using cine-ultrasonography to track superficial tissue movement following controlled displacement of the galea aponeurotica or electrical stimulation of the occipitofrontalis muscle.",
+      "doi": "10.1111/joa.70291",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183115/",
+      "relevance": 4,
+      "matched": [
+        "biomechanic",
+        "muscle",
+        "muscular"
+      ]
+    },
+    {
+      "pmid": "43182172",
+      "title": "A comparative study on grasping-related mechanical performance of digit I talon bones in five Accipitriformes species.",
+      "journal": "Journal of anatomy",
+      "journal_issn": "0021-8782",
+      "discipline": "anatomy",
+      "date": "2026-Dec-13",
+      "authors": "Shijie Liu, Xinsen Wei, Zihui Zhang",
+      "abstract": "Raptor talons are specialized for prey capture, restraint and control, with the talon bone transmitting grasping force and bearing mechanical loads. However, little is known about how talon bone mechanical performance varies among raptors with different grasping demands. In the present study, we examined the digit I talon bone of the Japanese sparrowhawk (Accipiter gularis), Eurasian sparrowhawk (Accipiter nisus), common buzzard (Buteo buteo), northern goshawk (Accipiter gentilis), and cinereous vulture (Aegypius monachus). Micro-CT was used to quantify structural parameters, bone mineral density and lever mechanics, while finite element analysis simulated grasping driven by M. flexor hallucis longus to estimate stress, strain energy and talon-tip reaction force. These results were integrated with the maximum muscle force and muscle architectural index to compare grasping function among groups. The results showed that A. gentilis, B. buteo, and female A. nisus had higher reaction force and muscle force, indicating greater grasping force output. A. gularis and male A. nisus showed lower strain energy, lower effective mechanical advantage and higher muscle architectural index, suggesting greater capacity for rapid grasping and agile control. These biomechanical patterns can be interpreted within a force-agility framework in association with variation in prey size and predatory ecology. By contrast, the scavenging Ae. monachus showed lower talon-tip reaction force, reduced bone structural performance and lower grasping-related muscle performance, consistent with reduced reliance on predatory grasping. Overall, this study suggests a musculoskeletal basis for variation in raptor talon bone mechanical performance and provides an integrative framework for understanding the form-function relationships in the raptorial grasping system.",
+      "doi": "10.1111/joa.70292",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43182172/",
+      "relevance": 10,
+      "matched": [
+        "bone",
+        "performance",
+        "muscle",
+        "hip",
+        "biomechanic",
+        "skeletal"
+      ]
+    },
+    {
+      "pmid": "43187230",
+      "title": "Regional realignment of the developing human foot during attenuation of the physiological clubfoot: A three-dimensional morphometric study.",
+      "journal": "Anatomical record (Hoboken, N.J. : 2007)",
+      "journal_issn": "1932-8486",
+      "discipline": "anatomy",
+      "date": "2026-Dec-14",
+      "authors": "Kouki Matsuda, Syotaro Tamura, Yuki Yamato et al.",
+      "abstract": "Physiological clubfoot is a normal transient configuration of the developing human foot, but the morphogenetic processes by which this configuration becomes attenuated during prenatal development remain incompletely understood. We analyzed 47 human embryonic and early fetal specimens from the Kyoto Collection using high-resolution three-dimensional reconstruction and morphometric measurements. Representative axes and planes were defined for the lower leg and major foot regions, and projection-based angular relationships were quantified in posterior, lateral, and plantar projections. The physiological clubfoot configuration became progressively attenuated from Carnegie stage 20 through the early fetal period. In posterior projection, posterior tibial inclination was associated primarily with proximal projected angular relationships during the late embryonic period, but with more integrated regional realignment involving the hindfoot and transverse tarsal region during the early fetal period. In lateral projection, sagittal tibial inclination showed its strongest association with the talocrural region and the talocrural-subtalar angular relationship during the early fetal period. In plantar projection, forefoot abduction progressively decreased, accompanied by remodeling across the midfoot and forefoot. Differential projected rotation among adjacent representative planes further suggested the emergence of a spiral-like projection pattern of regional alignment in the developing foot. These findings suggest that attenuation of physiological clubfoot represents a coordinated, stage-dependent morphogenetic transition involving the hindfoot, midfoot, and forefoot. This study provides a three-dimensional morphometric framework for understanding regional skeletal realignment during prenatal human foot development.",
+      "doi": "10.1002/ar.70411",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43187230/",
+      "relevance": 5,
+      "matched": [
+        "foot",
+        "hip",
+        "skeletal"
+      ]
+    },
+    {
+      "pmid": "43186014",
+      "title": "For Resistance Training-Induced \"Whole\" Muscle Growth Ultrasound Muscle Thickness Is a Poor Index of Criterion Magnetic Resonance Imaging Measures.",
+      "journal": "Medicine and science in sports and exercise",
+      "journal_issn": "0195-9131",
+      "discipline": "physiology",
+      "date": "2026-Dec-14",
+      "authors": "Thomas G Balshaw, Mark P Funnell, Emmet J McDermott et al.",
+      "abstract": "",
+      "doi": "10.1249/MSS.0000000000004239",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186014/",
+      "relevance": 6,
+      "matched": [
+        "training",
+        "resistance"
+      ]
+    },
+    {
+      "pmid": "43185981",
+      "title": "Ultrasound Muscle Thickness and MRI Derived Measures of Muscle Growth: Different Dimensions, Different Inferences.",
+      "journal": "Medicine and science in sports and exercise",
+      "journal_issn": "0195-9131",
+      "discipline": "physiology",
+      "date": "2026-Dec-14",
+      "authors": "Eduardo O De Souza, Alysson Enes, Witalo Kassiano et al.",
+      "abstract": "",
+      "doi": "10.1249/MSS.0000000000004240",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185981/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43184048",
+      "title": "39,X Monosomy mouse models early glucometabolic dysfunction seen in Turner syndrome.",
+      "journal": "American journal of physiology. Endocrinology and metabolism",
+      "journal_issn": "0193-1849",
+      "discipline": "physiology",
+      "date": "2026-Dec-14",
+      "authors": "Kaitie N Phillips, Nehwon J Bleah, Hannah F A Fox et al.",
+      "abstract": "Turner syndrome, a disorder of phenotypic females with one intact X chromosome and the partial or complete loss of the second X chromosome, is associated with a high risk of diabetes mellitus. Identifying early drivers of this risk is complicated by overlapping features of type 1 and type 2 diabetes mellitus, and by hormone therapies, and would benefit from a relevant animal model. The 39,X monosomy (XO) mouse possesses several features of Turner syndrome, but its metabolic phenotype is currently unknown. This study investigated whether XO mice exhibit glucometabolic dysregulation on a high fat diet. Wild-type (XX) and XO female mice were fed a 60%kcal high fat diet for 12 weeks to challenge glucoregulatory tissues. Fasting blood glucose, insulin, and free fatty acid levels were measured. Systemic glucose regulation was assessed by glucose and insulin tolerance tests. Muscle insulin sensitivity was evaluated by ex vivo glucose uptake assays, adipose insulin sensitivity by adipose tissue insulin resistance (Adipo-IR) index, and pancreatic β-cell function by in vivo glucose-stimulated insulin secretion (GSIS). While XO mice did not exhibit fasting hyperglycemia, they had ∼50% lower fasting blood insulin, and ∼10% higher free fatty acid levels. XO mice showed no changes in glucose tolerance, insulin tolerance, or insulin-stimulated muscle glucose uptake. However, they exhibited a ∼50% reduction in Adipo-IR index, and a ∼60% reduction in GSIS. In conclusion, these findings demonstrate that high fat diet fed XO mice exhibit glucometabolic dysregulation and support their use for investigating early drivers of diabetes mellitus in Turner syndrome.",
+      "doi": "10.1152/ajpendo.90113.2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184048/",
+      "relevance": 5,
+      "matched": [
+        "metabolic",
+        "resistance",
+        "hormone"
+      ]
+    },
+    {
+      "pmid": "43189073",
+      "title": "A scoping review of physiological heat therapy research.",
+      "journal": "Experimental physiology",
+      "journal_issn": "0958-0670",
+      "discipline": "physiology",
+      "date": "2026-Dec-15",
+      "authors": "Earric Lee, Amine Dahhak, Sascha Ketelhut et al.",
+      "abstract": "Observational studies have documented associations between heat therapy and health outcomes. However, studies that investigated the physiological adaptations underlying these associations report variable results. Given the growing interest in this field, it is important to map how research has been performed to identify knowledge gaps and avenues for future research. This scoping review mapped the existing literature on interventional heat therapy studies. We systematically searched six databases to retrieve sources published in English, French and/or German related to heat therapy interventions (≥2 weeks or at least six sessions), conducted on human adults, that reported at least one physiological outcome variable. Using the PICO framework, we extracted information related to the populations (age, sex and health status), interventions (frequency, intensity, time and type), comparators and outcomes (based on classification into 10 physiological systems). The searches retrieved 8495 sources, to which 117 were added through cross-referencing. After screening, 163 sources were included for analyses. The sample size across all studies was 8513 participants (51% female). The studies assessed interventions using hot water (46%), hot air (29%) or infrared radiation (18%). Most studies (58%) had comparators, with the majority (87%) having one comparator group. The outcomes most studied were related to the cardiovascular (72%), endocrine (37%) and immune (23%) systems. The results highlight that physiological heat therapy research has primarily used water-based interventions and cardiovascular outcome measurements. Important knowledge gaps include identifying the optimal heat therapy modality and dose, and the effect of heat therapy on the reproductive, skeletal and muscular systems.",
+      "doi": "10.1113/EP092248",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189073/",
+      "relevance": 1,
+      "matched": [
+        "adaptation"
+      ]
+    },
+    {
+      "pmid": "43187091",
+      "title": "Wingate anaerobic and V ̇ O 2 peak tests elicit augmented splenic contractions compared to apnoea.",
+      "journal": "Experimental physiology",
+      "journal_issn": "0958-0670",
+      "discipline": "physiology",
+      "date": "2026-Dec-14",
+      "authors": "Johan P A Andersson, Marc S Tudosoiu, Pontus Samuelsson et al.",
+      "abstract": "The spleen acts as a dynamic reservoir of erythrocytes, contracting in response to sympathetic activation and thereby increasing haemoglobin concentration. While splenic responses to apnoea and prolonged exercise are well documented, the effects of short-duration, high-intensity anaerobic exercise remain unclear. We hypothesized that the Wingate anaerobic exercise test (WAnT) would cause splenic contraction and increase haemoglobin concentration. Twenty-two healthy participants completed a maximal-duration apnoea, a WAnT and an incremental aerobic exercise ( V ̇ O 2 peak test) in a fixed order on the same day. Splenic volume was assessed using ultrasound imaging before, immediately after and during recovery for 10 min following each trial. Venous haemoglobin concentration was measured before and after each trial. All trials induced significant splenic contraction (-25% to -45%, P < 0.0001) and increases in haemoglobin concentration (2.4%-4.1%, P ≤ 0.0008) compared to pre-trial levels. Both the WAnT and the V ̇ O 2 peak test elicited greater reductions in splenic volume compared to apnoea (-45% vs. -25%). Despite marked differences in duration, the magnitude of contraction was similar between the WAnT and the V ̇ O 2 peak test. Recovery of splenic volume was rapid after apnoea (within 2 min), but delayed after exercise, with incomplete recovery after 10 min following the V ̇ O 2 peak test. The observations show that splenic contraction is a robust response to both apnoea and exercise, with magnitude primarily determined by stimulus intensity rather than duration. These findings highlight the spleen as a sensitive effector in the physiological response to acute stress and support its role in modulating circulating haemoglobin during exercise.",
+      "doi": "10.1113/EP094166",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43187091/",
+      "relevance": 9,
+      "matched": [
+        "aerobic",
+        "anaerobic",
+        "exercise",
+        "recovery"
+      ]
+    },
+    {
+      "pmid": "43187073",
+      "title": "The physiology of survival: Fluid and food and the survival of a zombie statistic.",
+      "journal": "Experimental physiology",
+      "journal_issn": "0958-0670",
+      "discipline": "physiology",
+      "date": "2026-Dec-14",
+      "authors": "Harriet A Carroll",
+      "abstract": "",
+      "doi": "10.1113/EP094665",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43187073/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43182894",
+      "title": "Born to be doubted: On confidence, validation and the fine balance of high-stakes work.",
+      "journal": "Experimental physiology",
+      "journal_issn": "0958-0670",
+      "discipline": "physiology",
+      "date": "2026-Dec-14",
+      "authors": "Meghana Helder",
+      "abstract": "",
+      "doi": "10.1113/EP094450",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43182894/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43181866",
+      "title": "Graded acute hypobaric hypoxia impairs aerobic exercise capacity and elevates inflammatory cytokines and eHSP70 in healthy males.",
+      "journal": "Experimental physiology",
+      "journal_issn": "0958-0670",
+      "discipline": "physiology",
+      "date": "2026-Dec-13",
+      "authors": "Eunjoo Lee, Hun-Young Park, Jae-Ho Choi et al.",
+      "abstract": "Acute hypobaric hypoxia impairs aerobic performance, but its integrated effects on inflammatory and stress-related responses remain unclear. In this study, we examined the effects of graded hypobaric hypoxia on aerobic capacity and circulating inflammatory and stress markers following short-term hypoxic exposure. Eleven healthy, physically active men completed four randomized crossover trials at simulated altitudes: sea level (SL, 0 m), low altitude (LA, 1500 m), moderate altitude (MA, 3000 m) and high altitude (HA, 4500 m). Participants were exposed to each altitude for 30 min before performing graded cycling to exhaustion. Blood biomarkers, including interleukin-6 (IL-6), tumour necrosis factor-α (TNF-α), interleukin-1β (IL-1β) and extracellular heat shock protein 70 (eHSP70), were assessed 30 min after altitude exposure (pre-exercise) and immediately postexercise. Aerobic performance declined progressively with increasing altitude. Resting IL-6 concentrations were higher at MA [3.97 (1.83) pg/mL; P = 0.003] and HA [4.58 (1.67) pg/mL; P < 0.0001] than at SL [2.10 (0.92) pg/mL]. Resting TNF-α was elevated at all altitudes, reaching 107.19 (39.54) pg/mL at HA compared with 35.14 (12.08) pg/mL at SL (P = 0.002). Baseline eHSP70 was also higher at HA than at SL [1.60 (0.65) vs. 0.43 (0.42) ng/mL, P = 0.002]. Exercise increased IL-6 (SL, P = 0.018; LA, P = 0.029) and TNF-α (SL, P = 0.017; LA, P = 0.001; HA, P = 0.015), but exercise-induced changes did not differ significantly between altitudes. Short-term exposure to hypobaric hypoxia elevates baseline inflammatory and stress markers and imposes progressive constraints on aerobic capacity, reflecting acute hypoxic strain.",
+      "doi": "10.1113/EP094295",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181866/",
+      "relevance": 11,
+      "matched": [
+        "exercise",
+        "aerobic",
+        "performance"
+      ]
+    },
+    {
+      "pmid": "43186925",
+      "title": "Prenatal calcium supplementation and biomarkers associated with the pathogenesis of preeclampsia in Tanzania: a nested case-cohort analysis.",
+      "journal": "The American journal of clinical nutrition",
+      "journal_issn": "0002-9165",
+      "discipline": "nutrition",
+      "date": "2026-Dec-14",
+      "authors": "Nandita Perumal, Alfa Muhihi, Christopher R Sudfeld et al.",
+      "abstract": "BACKGROUND: Prenatal calcium supplementation can reduce the risk of preeclampsia and preterm birth; yet the mechanisms underlying these effects remain unclear. OBJECTIVE: To estimate the dose-response effect of daily prenatal calcium supplementation on biomarkers involved in the pathogenesis of preeclampsia. METHODS: A nested case-cohort study embedded within an individually randomized, non-inferiority trial of prenatal calcium supplementation (1500 mg/day vs. 500 mg/day) in 11,000 nulliparous pregnant individuals enrolled at <20 weeks of gestation in Dar es Salaam, Tanzania, was conducted. An observational cohort of pregnant individuals (n=1000) not receiving any calcium supplements was also enrolled in parallel. Blood samples were collected at ≥20 weeks and 32 weeks of gestation. Plasma angiogenic (soluble fms-like tyrosine kinase receptors [sFlt1], placental growth factor [PlGF], soluble endoglin [sEng]), inflammatory (C-reactive protein [CRP], soluble tumor necrosis factor receptor 2 [sTNFR2], IFN-gamma, interleukin 6), and endocrine (parathyroid hormone [PTH], leptin, and renin) biomarkers were quantified. Percent differences in the geometric means of biomarkers concentrations in the third trimester by calcium dose (1500 mg, 500 mg, and no calcium) were estimated using linear regression models with log-transformed values, adjusting for confounders. RESULTS: Biomarker levels did not differ between individuals who received 500 mg/day compared with 1500 mg/day of calcium supplements. Compared to 1500 mg/day calcium supplementation, individuals not receiving any calcium supplements had higher concentrations of angiogenic (sFlt-1, 95% confidence intervals [CI]: 19.9% [7.54, 32.2]; sEng: 18.5% [7.36, 29.7]), inflammatory (TNFR2: 10.7% [0.97, 20.4]), and endocrine biomarkers (renin: 30.7% [14.3, 47.1]) in the third trimester. CONCLUSION: In the context of low calcium diets, biomarkers concentrations did not differ among individuals supplemented with 500 mg/day compared to 1500 mg/day of prenatal calcium. Pregnant individuals in the observational cohort had higher angiogenic, inflammatory, and endocrine biomarker concentrations, highlighting the possible mechanism through which prenatal calcium may affect preeclampsia risk. REGISTRATION OF CLINICAL TRIALS: The parent non-inferiority trial was registered at Clinicaltrials.gov (https://clinicaltrials.gov/study/NCT03350516).",
+      "doi": "10.1016/j.ajcnut.2026.101672",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186925/",
+      "relevance": 5,
+      "matched": [
+        "supplement",
+        "protein",
+        "diet"
+      ]
+    },
+    {
+      "pmid": "43186924",
+      "title": "Development of a representative database for dietary glycemic index and load using national dietary surveys conducted in the Mediterranean region.",
+      "journal": "The American journal of clinical nutrition",
+      "journal_issn": "0002-9165",
+      "discipline": "nutrition",
+      "date": "2026-Dec-14",
+      "authors": "Angela D'Angelo, Bo Yang, Karen Della Corte et al.",
+      "abstract": "BACKGROUND: Dietary carbohydrates are a major energy source in the Mediterranean region. While the quality of carbohydrate-containing foods has been measured using the glycemic index (GI), a representative database of dietary glycemic index (dGI) and load (dGL) integrating carbohydrate quality and quantity across this region is lacking. OBJECTIVES: To develop a harmonized Mediterranean database of dGI and dGL for adults in national surveys and evaluate the validity of GI assignment methods using expert and artificial intelligence (AI)-based approaches. METHODS: Food consumption data were obtained from nationally representative surveys in Croatia, France, Italy, Montenegro, Portugal, and Spain. Three distinct approaches were used to assign GI values to carbohydrate-containing foods: manual assignment by a nutritionist, AI-enabled textual-similarity assignment, and AI-assisted expert-curation. Country-specific dGI and dGL were estimated for 956 carbohydrate-containing foods, and top dGL-contributing foods were identified. The triad method was used to calculate validity coefficients, representing estimated correlations between each method's assigned GI values and the latent true GI values. RESULTS: Dietary data of 14,020 participants from seven surveys were analyzed. Mean age ranged from 43 to 58 years, body mass index (BMI) from 25 to 27 kg/m2, and carbohydrate intake from 182 to 256 g/day. dGI ranged from 52.1 (95%CI: 51.7-52.4) in Spain to 57.8 (95%CI:57.7-58.0) in Italy 2005-2006, while energy-adjusted dGL ranged from 103.3 (95%CI:101.9-104.6) in Croatia to 149.3 (95%CI: 148.4-150.3) in Italy 2005-2006. Males had a higher mean dGI than females [57.5 (95%CI: 57.4-57.6) vs. 55.5 (95%CI: 55.4-55.6); p<0.001], whereas females had a higher energy-adjusted dGL than males [127.9 (95%CI: 127.4-128.5) vs. 125.6 (95%CI: 124.8-126.4); p<0.001]. The top dGL contributors were wheat bread (29%), potatoes (8%), pasta (6%) and rice (6%). Validity coefficients were 0.78 for AI, 0.80 for manual assignment, and 0.91 for AI-assisted expert-curation. CONCLUSIONS: The dGI and dGL database derived from national surveys in the Mediterranean region facilitate nutritional surveillance and epidemiological studies of diet and health outcomes. AI-based assignment alone showed moderate validity, while expert curation remained essential for accurate GI assignment.",
+      "doi": "10.1016/j.ajcnut.2026.101670",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186924/",
+      "relevance": 10,
+      "matched": [
+        "diet",
+        "dietary",
+        "nutrition",
+        "carbohydrate",
+        "food",
+        "pain"
+      ]
+    },
+    {
+      "pmid": "43186923",
+      "title": "Higher Protein Quantity and Quality in Ready-to-Use Therapeutic Food Enhances Growth and IGF-1 Response in Children Recovering from Severe Wasting: A Proof-of-Concept Randomised Controlled Trial.",
+      "journal": "The American journal of clinical nutrition",
+      "journal_issn": "0002-9165",
+      "discipline": "nutrition",
+      "date": "2026-Dec-14",
+      "authors": "Isabel Potani, Geoffrey Manda, Chisomo Eneya et al.",
+      "abstract": "BACKGROUND: Children treated for severe wasting typically achieve catch-up weight gain but have limited linear catch-up growth. Insufficient protein quantity and quality in standard protein ready-to-use therapeutic food (SP-RUTF) may limit growth. OBJECTIVE: To compare ready-to-use therapeutic food with higher protein quantity and quality (HP-RUTF) with SP-RUTF on growth biomarkers and growth in children with severe wasting. METHODS: In a proof-of-concept randomised controlled trial, children aged 6-23 months with severe wasting (weight-for-length z-score [WLZ] < -3 and/or a mid-upper-arm circumference [MUAC] < 11.5 cm) were randomised to HP-RUTF or SP-RUTF at 150-220 kcal/kg/day for eight weeks. Changes in insulin-like growth factor-1 (IGF-1; primary outcome) and IGF-binding protein-3 (IGFBP-3) were compared at four weeks, and anthropometry at four and eight weeks. Data were analysed by intention-to-treat using linear regression of changes from baseline, adjusted for clinic, with multiple imputation, with sex- and age-adjusted sensitivity analyses. RESULTS: Each arm included 64 children. At four weeks, increases were greater with HP-RUTF for IGF-1 (8.5 ng/mL; 95% CI: 1.6, 15.4; P = 0.017), IGFBP-3 (181 ng/mL; 95% CI: 9, 353; P = 0.040), WLZ (0.36; 95% CI: 0.08, 0.64), weight-for-age z-score (0.27; 95% CI: 0.09, 0.44), weight (0.21 kg; 95% CI: 0.06, 0.36) and weight gain velocity (1.22 g/kg/day; 95% CI: 0.33, 2.12). After adjustment for sex and age, the IGF-1 estimate was 7.1 ng/mL (95% CI: 0.3, 13.9; P = 0.042) and the IGFBP-3 estimate was 163 ng/mL (95% CI: -13, 339; P = 0.07). Eight-week anthropometric differences were not statistically significant. Time-to-recovery favoured HP-RUTF (HR: 1.61; 95% CI: 1.02, 2.53; P = 0.042). Differences in linear growth and MUAC were not statistically significant. CONCLUSION: Among children aged 6-23 months with severe wasting, HP-RUTF enhanced the IGF-1 response and early ponderal growth compared with standard RUTF, but eight-week anthropometric differences were not statistically significant. CLINICAL TRIAL REGISTRATION: ClinicalTrials.gov identifier: NCT05737472 https://clinicaltrials.gov/ct2/show/NCT05737472.",
+      "doi": "10.1016/j.ajcnut.2026.101671",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186923/",
+      "relevance": 6,
+      "matched": [
+        "protein",
+        "food"
+      ]
+    },
+    {
+      "pmid": "43187522",
+      "title": "Defining the Exposure Contrast Before Pooling Fatty Acid Mendelian Randomization Estimates.",
+      "journal": "Nutrition reviews",
+      "journal_issn": "0029-6643",
+      "discipline": "nutrition",
+      "date": "2026-Dec-14",
+      "authors": "Yuan Gao, Xiuli Chen, Jingya Tang",
+      "abstract": "",
+      "doi": "10.1093/nutrit/nuag194",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43187522/",
+      "relevance": 2,
+      "matched": [
+        "fat"
+      ]
+    }
+  ]
+}
