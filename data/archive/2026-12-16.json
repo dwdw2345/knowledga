@@ -1,0 +1,346 @@
+{
+  "updated": "2026-12-16",
+  "articles": [
+    {
+      "pmid": "43191366",
+      "title": "Shifts in epiphyseal bone micro-architecture upon physeal closure in the normal and osteoarthritic canine femoral head.",
+      "journal": "Journal of anatomy",
+      "journal_issn": "0021-8782",
+      "discipline": "anatomy",
+      "date": "2026-Dec-15",
+      "authors": "G M C Jones, M Hopkinson, L Evans et al.",
+      "abstract": "This study explores whether epiphyseal bone micro-architecture is associated with growth plate status, and examines changes following physeal closure in ageing healthy and osteoarthritic (OA) joints. Ex vivo femoral heads from healthy and OA dogs (28 healthy femoral heads from 19 dogs and 36 OA femoral heads from 33 dogs) underwent whole-bone 3D micro-computed tomography (μCT) analysis and were compared based on the presence of an open or closed physis. Trabecular bone differed in mass but not configuration/arrangement between immature and mature healthy femoral head epiphyses, with model-estimated percentage bone volume being 28.6% higher in femoral heads with closed physes (p < 0.001), while degree of anisotropy (DA) remained broadly unchanged between the two groups (model-estimated difference in DA of 0.8% between the two groups, p = 0.879). Furthermore, the physis delineated distinct epiphyseal and metaphyseal trabecular compartments, which were preserved with healthy ageing but reduced or absent in OA. These findings suggest that healthy femoral head epiphyseal trabecular architecture follows a conserved structural blueprint, established early and maintained following physeal closure, while loss of compartmental delineation in OA may reflect disruption of this structural organisation in OA. Together, these findings provide new insight into the relationship between skeletal maturation, physeal integrity and bone remodelling in health and disease.",
+      "doi": "10.1111/joa.70289",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43191366/",
+      "relevance": 6,
+      "matched": [
+        "bone",
+        "joint",
+        "hip",
+        "skeletal"
+      ]
+    },
+    {
+      "pmid": "43191364",
+      "title": "Morphological characterization of human cranial growth from birth to adulthood in a Chinese population.",
+      "journal": "Journal of anatomy",
+      "journal_issn": "0021-8782",
+      "discipline": "anatomy",
+      "date": "2026-Dec-15",
+      "authors": "Han Ye, Xin Ye, Ce Liang et al.",
+      "abstract": "A thorough understanding of the growth and developmental patterns of the calvarial region is of substantial value for both human evolutionary biology and the clinical management of craniofacial disorders. However, systematic reference data on cranial development from birth to adulthood for the Chinese population remain lacking. In this study, we analyzed a large-scale dataset of head CT images from the Chinese population aged 0-18 years, using three-dimensional reconstruction, multivariate morphometric analysis based on three-dimensional landmarks and semi-landmarks, linear measurements, and cranial volume analysis, to systematically characterize the growth trajectories and morphological changes of the calvarial bones in terms of size, shape, and relevant indices. Our results show that intracranial volume (ICV) increased most rapidly during the first year of life, followed by sustained but decelerating growth between 1 and 5 years of age, after which it slowed markedly and gradually approached a plateau phase towards adulthood. Sex differences in ICV begin to emerge after the 1-3 years age period. The ontogenetic trajectories of overall cranial size were broadly consistent with that of ICV. The cephalic index (CI) exhibited no significant fluctuation across the entire age range, indicating that the length-width proportion of the calvarial region remained relatively stable throughout postnatal development in Chinese children. Furthermore, cranial growth was predominantly driven by size increase, with particularly pronounced local expansion observed in the frontal bone, parietal bones, squamous part of the temporal bone, and the upper middle portion of the occipital bone. A cross-population comparison of ICV and CI between Chinese and European infants aged 0-12 months was also performed, which showed no significant differences in either measurement across any age-sex subgroup after correction for multiple comparisons. This study establishes the first comprehensive reference system for cranial developmental parameters in Chinese individuals from birth to 18 years of age, providing foundational data to support future research on craniofacial growth and development, early diagnosis and surgical timing for cranial developmental anomalies such as craniosynostosis, and cross-population comparisons of cranial developmental differences.",
+      "doi": "10.1111/joa.70286",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43191364/",
+      "relevance": 1,
+      "matched": [
+        "bone"
+      ]
+    },
+    {
+      "pmid": "43192253",
+      "title": "A novel method for in vivo lumbar spine neutral zone quantification.",
+      "journal": "Journal of biomechanics",
+      "journal_issn": "0021-9290",
+      "discipline": "anatomy",
+      "date": "2026-Dec-09",
+      "authors": "Emma J Conway, Joshua S M Lowery, Mackenzie L Campbell et al.",
+      "abstract": "The lumbar spine neutral zone has been identified as a sensitive indicator for tissue injury in vitro. To date, in vivo neutral zone work has been limited, with stiffness literature commonly identifying only broad regions of low stiffness rather than discrete neutral zone boundaries. The aim of this study was threefold: (1) to implement a motorized jig to quantify the lumbar spine neutral zone in healthy participants using methods consistent with in vitro tissue testing, (2) to investigate how participants stand and respond to perturbations relative to their neutral zone boundaries, and (3) to explore sex-based differences in neutral zone properties. Twenty healthy participants completed standing and perturbation trials, followed by measurements of lumbar spine passive stiffness using a motorized jig. Motion capture and torque data were collected and analyzed using previously established in vitro methods. Neutral zone range, neutral zone stiffness, and normalized lumbar spine angle during standing and in response to perturbation were compared between sexes. Only the neutral zone range significantly differed between sexes (p = 0.033). These findings identify sex-based differences in neutral zone properties and provide new insight into lumbar spine posture relative to individual neutral zone boundaries during standing and perturbation tasks.",
+      "doi": "10.1016/j.jbiomech.2026.113735",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192253/",
+      "relevance": 8,
+      "matched": [
+        "spine",
+        "lumbar",
+        "posture",
+        "injury"
+      ]
+    },
+    {
+      "pmid": "43193005",
+      "title": "Adaptation of the Péronnet-Thibault Model to Time-Trial Cycling: Internal Validation in 50 Trained Athletes.",
+      "journal": "Journal of applied physiology (Bethesda, Md. : 1985)",
+      "journal_issn": "8750-7587",
+      "discipline": "physiology",
+      "date": "2026-Dec-15",
+      "authors": "Florian Douzery, Thomas Lambolais, Georges Soto-Romero et al.",
+      "abstract": "The Péronnet-Thibault model, originally developed for running performance, has been widely used to predict endurance performance from physiological determinants for nearly 40 years. The aim of this study was to adapt this model to time-trial cycling by incorporating the effect of riding position on the bike, and to evaluate its validity through internal validation. Fifty trained cyclists and triathletes (39 male, 11 female) performed 4 min time-trials at six trunk angle positions (8°, 13°, 18°, 28°, 48°, and preferred). Mechanical power output, net efficiency, gas exchange, and anaerobic energy expenditure were measured and used to parameterize the model. For the overall model, predicted mechanical power output closely matched measured mechanical power output (mean bias: 0.01 Wmech·kg-1; mean absolute error: 0.16 Wmech·kg-1; R2 = 0.94, 95% CI [0.92; 0.95]). Internal validation confirmed that the model was not overfitted to the development sample, with minimal optimism in both predictive accuracy and calibration. Predictive accuracy was lower for the most constrained position (8°), which showed poorer agreement indices than the other positions (mean bias: -0.16 Wmech·kg-1; mean absolute error: 0.22 Wmech·kg-1). This position also displayed a significant proportional bias (p = 0.01), suggesting heterogeneous individual tolerance to this posture that was not captured by the model. In conclusion, this position-adjusted Péronnet-Thibault model accurately predicted short-duration time-trial mechanical power output from laboratory-derived physiological and mechanical parameters, providing an internally validated framework for performance modeling in time-trial cycling. External validation across broader athlete populations and time-trial distances is warranted before wider application.",
+      "doi": "10.1152/japplphysiol.90137.2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193005/",
+      "relevance": 11,
+      "matched": [
+        "adaptation",
+        "athlete",
+        "endurance",
+        "aerobic",
+        "anaerobic",
+        "power"
+      ]
+    },
+    {
+      "pmid": "43193003",
+      "title": "Cardiopulmonary Changes at Birth in Spontaneously Breathing Versus Mechanically Ventilated Lambs.",
+      "journal": "Journal of applied physiology (Bethesda, Md. : 1985)",
+      "journal_issn": "8750-7587",
+      "discipline": "physiology",
+      "date": "2026-Dec-15",
+      "authors": "Indya M Davies, Kelly J Crossley, Douglas A Blank et al.",
+      "abstract": "Lung aeration at birth drives the increase in pulmonary blood flow (PBF) and cardiovascular adaptations essential for postnatal survival. We compared the increase in PBF at birth in anaesthetised, mechanically ventilated (MV) lambs with conscious, spontaneously breathing (SB) lambs. We hypothesised that PBF increases to the same degree, but the onset may be slower in SB lambs. Data were analysed from MV or SB near-term lambs from birth. Blood flow probes and catheters were implanted immediately prior to caesarean section delivery (CS; 138/147 days gestation) in MV lambs (n=8) while under general anaesthesia. SB lambs (n=9) were instrumented 2-3 days before delivery by CS (139 days) under maternal spinal anaesthesia. At delivery, MV or SB commenced prior to umbilical cord clamping (UCC). PBF, carotid artery blood flow (CaBF), and other physiological parameters were measured for two hours after birth. At UCC, PBF was not different between groups (MV: 70.6 ± 9.7 vs. SB: 55.7 ± 7.7 mL/min/kg, P=0.24). Following UCC, PBF increased and reached a similar peak (MV: 120.0 ± 13.6 vs. SB: 110.0 ± 6.5 mL/min/kg, P=0.50). However, MV lambs required significantly fewer inflations than breaths (684 ± 111 inflations vs. 1390 ± 218 breaths, P=0.01) and took less time (13.8 ± 2.3 vs. 26.2 ± 3.0 mins, P=0.006) to achieve peak PBF. SB lambs had higher CaBF (P=0.004) and oxygen delivery (P=0.0013) compared to MV lambs. MV and SB lambs experience the same maximum increase in PBF at birth, however MV lambs achieved it earlier than SB lambs.",
+      "doi": "10.1152/japplphysiol.90352.2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193003/",
+      "relevance": 2,
+      "matched": [
+        "adaptation",
+        "oxygen"
+      ]
+    },
+    {
+      "pmid": "43192097",
+      "title": "Human Cancer Risk from Space Radiation Beyond Low Earth Orbit: Mechanisms, Evidence, and Countermeasures for Deep Space Exploration.",
+      "journal": "Journal of applied physiology (Bethesda, Md. : 1985)",
+      "journal_issn": "8750-7587",
+      "discipline": "physiology",
+      "date": "2026-Dec-15",
+      "authors": "Samer G Salman, Ethan Waisberg, Verónica Castañeda et al.",
+      "abstract": "Background: Deep space missions expose astronauts to mixed-field radiation including high-charge, high-energy particles, that can create cancer and circulatory risks not fully reflected by conventional dosimetry measures. This scoping review synthesized current evidence linking space radiation with oncogenesis, genomic susceptibility, DNA damage, and cardiovascular risk. Methods: A PRISMA-ScR-guided scoping review was performed across Ovid MEDLINE, Embase, Cochrane Central Register of Controlled Trials, Scopus, and Web of Science from inception through April 15, 2026. Eligible studies included original research, reviews, modeling analyses, dosimetry reports, and translational particle-radiation studies addressing high-LET biology, NASA space cancer risk modeling, clonal hematopoiesis, genomic biomarkers, DNA damage, non-targeted effects, or circulatory outcomes. Data were narratively synthesized across cancer-risk modeling, genomic susceptibility, high-LET injury mechanisms, translational hadrontherapy, and countermeasure development. Results: The search identified 1,326 records, of which 39 studies met the inclusion criteria after de-duplication and screening. The evidence demonstrated progressive refinement of the NASA Space Cancer Risk model based primarily on transferred terrestrial epidemiology toward biologically informed models incorporating radiation quality, dose-rate effects, circulatory endpoints, and non-targeted effects. Mechanistic studies demonstrated that high-LET particles can induce clustered DNA lesions, chromosomal instability, telomeric perturbation, mitochondrial stress, inflammatory signaling, and bystander responses. Astronaut and terrestrial data further identified clonal hematopoiesis, specifically genomic instabilities involving TP53, DNMT3A, and TET2, as a potential modifier of hematologic malignancy and cardiovascular risk. Hadrontherapy and GCR-simulation studies provided translational platforms for evaluating human-relevant radiation responses, refining risk assumptions and testing radioprotective countermeasures. Conclusion: Deep-space radiation protection should progress beyond exposure-centered dose estimation toward individualized, biologically informed risk assessment. Integrating genomic susceptibility screening, longitudinal molecular and clinical biomarkers, advanced mixed-field radiation simulation, and targeted countermeasure development strategies may improve the characterization and mitigation of cancer and circulatory risks during long-duration deep-space missions.",
+      "doi": "10.1152/japplphysiol.90368.2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192097/",
+      "relevance": 2,
+      "matched": [
+        "mitochondrial",
+        "injury"
+      ]
+    },
+    {
+      "pmid": "43191369",
+      "title": "An emerging mother-newborn dialogue: From milk IL-10 to secretin and brown adipose tissue thermogenesis.",
+      "journal": "The Journal of physiology",
+      "journal_issn": "0022-3751",
+      "discipline": "physiology",
+      "date": "2026-Dec-15",
+      "authors": "Clarissa Maria Dias Mota",
+      "abstract": "",
+      "doi": "10.1113/JP292862",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43191369/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43190521",
+      "title": "Polyendocrine Metabolic Ovarian Syndrome and Obstructive Sleep Apnea: Mechanistic Intersections and Unresolved Questions.",
+      "journal": "American journal of physiology. Endocrinology and metabolism",
+      "journal_issn": "0193-1849",
+      "discipline": "physiology",
+      "date": "2026-Dec-15",
+      "authors": "Ahmed M Abdelhameed, Licy L Yanes Cardozo, Rebecca L Cunningham",
+      "abstract": "Polyendocrine metabolic ovarian syndrome (PMOS), formerly polycystic ovary syndrome, and obstructive sleep apnea (OSA) frequently coexist and share several pathophysiological features. This review examines three shared major pathways implicated in both conditions: mitochondrial dysfunction and oxidative stress, sympathetic nervous system and renin-angiotensin-aldosterone system activation, and disruption of the hypothalamic-pituitary-gonadal axis and androgen signaling. Evidence from clinical and experimental studies supports involvement of these pathways in PMOS and OSA; however, direct evidence establishing how they interact when both conditions coexist remains limited. Hyperandrogenism may influence ventilatory control and neuroendocrine regulation, whereas OSA-associated chronic intermittent hypoxia can disrupt metabolic and neuroendocrine homeostasis. Substantial metabolic overlaps are also evident, although whether and how OSA contributes directly to PMOS pathophysiology remains uncertain. This review critically distinguishes established evidence from proposed mechanisms, identifies important limitations in the current literature, and highlights critical knowledge gaps. Whether OSA exacerbates PMOS pathophysiology remains an important unanswered question requiring experimental and prospective clinical investigation.",
+      "doi": "10.1152/ajpendo.90153.2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43190521/",
+      "relevance": 4,
+      "matched": [
+        "metabolic",
+        "mitochondrial"
+      ]
+    },
+    {
+      "pmid": "43191689",
+      "title": "Statistical Parametric Mapping Analysis of Vertical Jump Force-Time Metrics After a Basketball-Specific Fatigue Protocol.",
+      "journal": "Journal of strength and conditioning research",
+      "journal_issn": "1064-8011",
+      "discipline": "physiology",
+      "date": "2026-Dec-15",
+      "authors": "Dimitrije Cabarkapa, Tsuyoshi Nagatani, G Gregory Haff",
+      "abstract": "Cabarkapa, D, Nagatani, T, and Haff, GG. Statistical parametric mapping analysis of vertical jump force-time metrics after a basketball-specific fatigue protocol. J Strength Cond Res XX(X): 000-000, 2026-The purpose of this study was to examine the effects of a basketball-specific fatigue protocol on lower-body neuromuscular performance characteristics from ground reaction force-time curves using both traditional discrete outcome measures (i.e., jump height, reactive strength index (RSI)-modified, and propulsive phase duration) and statistical parametric mapping (SPM). Twenty-four recreationally active male basketball players (height = 1.87 ± 0.11 m; body mass = 89.6 ± 12.5 kg; age = 23.6 ± 5.3 years) performed 3 countermovement vertical jumps (CMJs) before and immediately after a shooting-based fatigue protocol consisting of 100 three-point shots completed in 10 sets (1:1 work-to-rest ratio), with each set performed within 60 seconds. All CMJs were executed without arm swing on a force plate sampling at 1,000 Hz. In addition to discrete CMJ variables, time-normalized net vertical ground reaction force-time curves were analyzed using SPM to assess waveform-level differences before and after the fatigue protocol. The results revealed no significant differences in jump height, propulsive phase duration, countermovement depth, or RSI-modified (p > 0.05). Although propulsive phase duration was significantly shorter after the fatiguing protocol, the associated effect size was small in magnitude. Furthermore, SPM analysis revealed no suprathreshold clusters across the CMJ force-time waveform, indicating no significant phase-specific differences pre-post testing. Overall, these findings suggest that acute basketball-specific fatigue does not meaningfully disrupt CMJ performance or underlying force-time characteristics in well-trained basketball players. Waveform-level analysis using SPM corroborated the absence of meaningful changes observed in discrete performance metrics, indicating preserved neuromuscular function after sport-specific loading.",
+      "doi": "10.1519/JSC.0000000000005781",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43191689/",
+      "relevance": 7,
+      "matched": [
+        "fatigue",
+        "strength",
+        "performance",
+        "neuromuscular"
+      ]
+    },
+    {
+      "pmid": "43192053",
+      "title": "Differences in glycemic regulation between top female athletes versus bottom female athletes during a six-day ultramarathon.",
+      "journal": "Applied physiology, nutrition, and metabolism = Physiologie appliquee, nutrition et metabolisme",
+      "journal_issn": "1715-5312",
+      "discipline": "physiology",
+      "date": "2026-Dec-15",
+      "authors": "Alexa A Robertson, Sian Allen, Sameen R Kavani et al.",
+      "abstract": "Ultramarathon running poses a substantial metabolic challenge, impacting glucose regulation. While endurance training typically improves insulin sensitivity, emerging evidence suggests glycemic regulation may be compromised in well-trained athletes. This study examined glucose regulation in female athletes during a six-day ultramarathon, assessing whether responses varied by training status and investigating associations between glucose dynamics, exercise intensity, energy intake, sleep, and inflammation. Nine female athletes (5 top athletes, 4 bottom athletes) completed a six-day self-paced ultramarathon. Continuous glucose monitors (Abbott Libre Sense, Supersapiens) recorded interstitial glucose every minute (time above range (TAR): >7.77 mM; time below range (TBR): <3.88 mM). Race pace, exercise intensity, energy intake, sleep, and inflammatory markers (IL-6, IL-18, CK) were assessed. Mixed-effects models evaluated the impact of training status and temporal changes on glucose metrics, while repeated measures correlations assessed associations between glycemic dynamics and physiological stressors. Top athletes covered more distance (612.4±172.5 vs 348.4±108.5 km, p=0.03) and spent more TAR (19.7±6.4% vs 8.4±2.9%, p=0.003)], despite similar moving time and lower relative intensity. Glycemic variability measured as mean amplitude glycemic excursions (MAGE) remained stable across days (top: 2.9±0.3 vs bottom: 2.6±0.4, p=0.25). Higher glucose concentration was positively associated with IL-6 (r=0.54, p<0.001) and CK (r=0.58, p<0.001), and inversely with sleep (r=-0.40, p=0.003). TBR was negligible (<1%). Top athletes experienced increased TAR, likely reflecting the accumulation of multiple stressors; however, stable glycemic variability indicates that even under extreme load, glucose excursions were effectively regulated.",
+      "doi": "10.1139/apnm-2026-0189",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192053/",
+      "relevance": 9,
+      "matched": [
+        "athlete",
+        "exercise",
+        "training",
+        "endurance",
+        "metabolic"
+      ]
+    },
+    {
+      "pmid": "43192052",
+      "title": "Exercise \"Snack\"-like Distribution of Resistance Exercise Training is Similarly Effective for Muscle Adaptation as Straight-sets over 8-Weeks of Training.",
+      "journal": "Applied physiology, nutrition, and metabolism = Physiologie appliquee, nutrition et metabolisme",
+      "journal_issn": "1715-5312",
+      "discipline": "physiology",
+      "date": "2026-Dec-15",
+      "authors": "Ella Vrbanac, Jonah D Dekker, Daniel Basile et al.",
+      "abstract": "Resistance training is an effective strategy for improving muscle mass and performance. However, participation remains low, with perceived lack of time frequently cited as a primary barrier. Exercise \"snacks\", or short bouts of activity performed throughout the day, may offer a time-efficient alternative, though their effectiveness for resistance training is unclear. Therefore, the purpose of this study was to compare the effects of distributed resistance training (exercise \"snacks\") and traditional straight-set training on muscle thickness and muscle performance. Twelve recreationally active females completed an 8-week unilateral resistance training intervention 3x/week, comprised of three sets of 8-12 repetitions of biceps curls. On each day, with one limb, they performed straight sets with 2 minutes rest between sets, and with the other limb they performed distributed sets with >1.5 hours rest between sets. Muscle thickness was measured using ultrasound, while muscle strength, power, and endurance were measured using a dynamometer, before and after the 8-weeks of training. Significant main effects for time were observed for muscle thickness (p ≤ 0.032), peak power (p = 0.009), and muscular endurance (p = 0.006), but were not observed for strength (p=0.093). However, there were no group*time interactions, or significant main effects observed between conditions (p ≥ 0.118). Distribution of resistance training throughout the day like \"snacks\" produces adaptations comparable to those of traditional straight-set training and may serve as a practical, time-efficient strategy to integrate exercise into daily routines.",
+      "doi": "10.1139/apnm-2026-0324",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192052/",
+      "relevance": 23,
+      "matched": [
+        "exercise",
+        "training",
+        "resistance",
+        "adaptation",
+        "strength",
+        "endurance"
+      ]
+    },
+    {
+      "pmid": "43192051",
+      "title": "Is it always necessary to control menstrual cycle status in thermoregulation research?",
+      "journal": "Applied physiology, nutrition, and metabolism = Physiologie appliquee, nutrition et metabolisme",
+      "journal_issn": "1715-5312",
+      "discipline": "physiology",
+      "date": "2026-Dec-15",
+      "authors": "Normand Richard, Stephen S Cheung, Anita Cote",
+      "abstract": "Variations in basal body temperature across the menstrual cycle has frequently led some researchers to exclude females from thermoregulation research. This perspective highlights key studies examining females and the menstrual cycle in heat adaptation studies (HA), in situations of high metabolic rate self-paced exercise in heat, and scenarios of constant work-rate exercise in heat. We offer suggestions to environmental physiologists on future study design and female participant inclusion.",
+      "doi": "10.1139/apnm-2026-0156",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192051/",
+      "relevance": 7,
+      "matched": [
+        "thermoregulation",
+        "exercise",
+        "metabolic",
+        "adaptation"
+      ]
+    },
+    {
+      "pmid": "43192050",
+      "title": "Advancing the Role of Qualified Exercise Professionals in Healthcare in Canada: A Position Stand of Exercise is Medicine Canada.",
+      "journal": "Applied physiology, nutrition, and metabolism = Physiologie appliquee, nutrition et metabolisme",
+      "journal_issn": "1715-5312",
+      "discipline": "physiology",
+      "date": "2026-Dec-15",
+      "authors": "Jonathon R Fowles, John Sasso, Kirstin N Lane et al.",
+      "abstract": "Despite extensive evidence for physical activity and exercise to prevent and manage chronic disease, physical activity counselling and exercise prescription are underused in healthcare. Registered Kinesiologists (R.Kins), Kinesiologists (Kins), and Clinical Exercise Physiologists (CEPs), referred to collectively as the Qualified Exercise Professionals (QEPs) for this paper, can bridge this practice gap and help relieve the burden of chronic disease on the Canadian healthcare system. However, these QEPs are under-utilized, in part due to specific challenges related to their integration in healthcare service delivery. To address these issues, Exercise is Medicine Canada (EIMC) coordinated a research initiative complemented by interest-holder engagement, to identify barriers and develop evidence-informed recommendations. This position stand summarizes findings from the EIMC research program and draws on broader literature and international frameworks, to identify priority actions to enhance the QEP integration and utilization in Canadian healthcare. Our primary position is that these QEPs are insufficiently integrated in healthcare, and varied credentialling structures, inconsistent training pathways, and unclear roles have contributed to this. We recommend that academia, professional organizations, sector partners and practicing professionals, work collectively to: (1) clearly delineate educational pathways for QEP training; (2) create independent accreditation of QEP training; (3) clarify QEP titles and roles; (4) establish a national QEP 'registry'; (5) systematically evaluate QEP-led services; and (6) advance unified advocacy for the recognition and funding of QEP services. Collectively, these strategies aim to improve conditions to access QEP exercise services in healthcare and improve the health of Canadians.",
+      "doi": "10.1139/apnm-2026-0329",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192050/",
+      "relevance": 10,
+      "matched": [
+        "exercise",
+        "training",
+        "physical activity"
+      ]
+    },
+    {
+      "pmid": "43191087",
+      "title": "The host as the missing dimension in tendinopathy: thyroid function, multimorbidity and the soft tissue healing diamond.",
+      "journal": "Connective tissue research",
+      "journal_issn": "0300-8207",
+      "discipline": "fascia",
+      "date": "2026-Dec-15",
+      "authors": "Filippo Spiezia, Francesco Oliva, Nicola Maffulli",
+      "abstract": "",
+      "doi": "10.1080/03008207.2026.2775429",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43191087/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43192771",
+      "title": "Fermented Honeysuckle Flower (Lonicerae flos) Promotes Myofiber Hypertrophy and Shifts Myofiber Composition Toward a Fast-Twitch Phenotype in Weanling Pigs.",
+      "journal": "The Journal of nutrition",
+      "journal_issn": "0022-3166",
+      "discipline": "nutrition",
+      "date": "2026-Dec-15",
+      "authors": "Tianle He, Jiaxin Chen, Dengjun Ma et al.",
+      "abstract": "BACKGROUND: Weaning stress impairs skeletal muscle development and restricts growth efficiency in piglets, creating demand for nutritional strategies to support muscle accretion. OBJECTIVE: This study investigated the effects of fermented Lonicerae flos (FLF) on growth performance, longissimus dorsi (LD) muscle development, and myofiber remodeling in weanling pigs, and characterized the associated molecular changes through integrated proteomic and metabolomic analyses. METHODS: Twenty-four 28-day-old castrated male Duroc × Landrace × Yorkshire piglets were randomly assigned to a basal diet (control group, CON) or an isocaloric/isonitrogenous diet supplemented with 2% FLF for 28 days. Growth performance and LD muscle characteristics were evaluated using morphological, histological, immunofluorescence, and molecular assays. Proteomic and untargeted metabolomic profiling was performed using six biological replicates per group. Data were analyzed using Student's t-test or the Mann-Whitney U test, as appropriate, and omics differential analyses were adjusted for multiple comparisons using the Benjamini-Hochberg procedure. RESULTS: Compared with the CON group, FLF supplementation significantly increased LD muscle weight (208.33 compared with 246.67; P < 0.05) and LD muscle cross-sectional area (825.87 compared with 998.75; P < 0.05). Myofiber diameter, myofiber cross-sectional area, and muscle protein concentration were also significantly increased (42.07 compared with 58.76, 797.12 compared with 1361.47, and 5.55 compared with 6.19; P < 0.05), whereas myofiber density was not significantly altered. FLF supplementation increased the proportion of fast-twitch fibers (73.61% compared with 81.60%; P < 0.01). Consistently, MYHC I mRNA expression was significantly reduced (1.00 compared with 0.72; P < 0.01), whereas MYHC IIa and MYHC IIx mRNA expression levels were significantly increased in the FLF group (1.00 compared with 1.87 and 1.00 compared with 1.72; P < 0.01). Multi-omics analysis identified 267 differentially expressed proteins and 60 differentially expressed metabolites between the two groups. Integrated analysis further identified a candidate associative network involving ADSL, NFATC1, L-anserine, and GMP. CONCLUSIONS: Dietary supplementation with 2% FLF enhanced LD muscle development in weanling pigs, characterized by myofiber hypertrophy and a shift toward a fast-twitch phenotype. Multi-omics integration identified candidate molecular associations involving ADSL, NFATC1, L-anserine, and GMP, whose relationships with muscle remodeling require further functional validation.",
+      "doi": "10.1016/j.tjnut.2026.101990",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192771/",
+      "relevance": 10,
+      "matched": [
+        "fiber",
+        "nutrition",
+        "protein",
+        "fat",
+        "diet",
+        "dietary"
+      ]
+    },
+    {
+      "pmid": "43192770",
+      "title": "Early-pregnancy iron deficiency anemia is associated with preterm birth: a pooled cohort study from the BRINDA Project.",
+      "journal": "The Journal of nutrition",
+      "journal_issn": "0022-3166",
+      "discipline": "nutrition",
+      "date": "2026-Dec-15",
+      "authors": "Lei Liu, Hanqi Luo, E Rochelle Werner et al.",
+      "abstract": "BACKGROUND: Anemia during pregnancy may adversely affect fetal and infant health, but the relative contribution of different anemia types remains unclear. OBJECTIVE: To examine the association between anemia category (anemia with iron deficiency [IDA], anemia without iron deficiency [non-IDA], and no anemia), as well as changes in anemia category during pregnancy, with birth outcomes (preterm birth [PTB], small for gestational age [SGA], and low birth weight [LBW]). METHODS: Data from the Biomarkers Reflecting Inflammation and Nutritional Determinants of Anemia (BRINDA) Project included 10 datasets across 9 countries (n=7,117). Pregnant women were categorized as having IDA (anemia per WHO hemoglobin cutoffs and inflammation-adjusted serum ferritin <15 μg/L or soluble transferrin receptor >8.3 mg/L), non-IDA, or no anemia based on the first study visit. A subset of women (n=5,080) had repeat measurements to assess changes in anemia category across pregnancy. Associations between anemia category and birth outcomes were assessed using modified Poisson regression, with adjustment of age, dataset, socioeconomic status, and study intervention, as well as malaria. RESULTS: At the first visit (median gestational age: 13 weeks), IDA was associated with a higher risk of PTB (risk ratio, RR [95%CI]: 1.55 [1.17, 2.04]) than no anemia. Among women without anemia at the first visit, those who subsequently developed IDA later in pregnancy had a lower risk of LBW (0.76 [0.62, 0.94]) than those who remained without anemia. In contrast, women who developed non-IDA had a higher risk of LBW (1.34 [1.17, 1.54]) and SGA (1.12 [1.01, 1.24]). CONCLUSIONS: IDA early in pregnancy was associated with an increased risk of PTB. Associations between changes in anemia category across pregnancy and LBW are mixed, underscoring the need to better understand the underlying mechanisms of different types of anemia to inform strategies to reduce adverse birth outcomes.",
+      "doi": "10.1016/j.tjnut.2026.101989",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192770/",
+      "relevance": 1,
+      "matched": [
+        "nutrition"
+      ]
+    },
+    {
+      "pmid": "43192769",
+      "title": "Antenatal fortified balanced energy-protein supplementation improves gestational weight gain adequacy: a community-based randomized trial in southern Nepal.",
+      "journal": "The Journal of nutrition",
+      "journal_issn": "0022-3166",
+      "discipline": "nutrition",
+      "date": "2026-Dec-15",
+      "authors": "Eleonor Zavala, Daniel J Erchick, Tsering P Lama et al.",
+      "abstract": "BACKGROUND: Inadequate gestational weight gain (GWG) is associated with adverse birth outcomes, but effective interventions remain limited. OBJECTIVE: To assess whether GWG differed between supplemented and non-supplemented pregnant women in a randomized controlled trial of fortified balanced energy-protein (BEP) supplementation in Sarlahi, Nepal. METHODS: The Maternal Infant Nutrition Trial (MINT) was a 2x2 factorial, household-randomized, efficacy trial evaluating daily fortified BEP supplements vs. no supplements starting at 14 weeks gestation, then from delivery to 6 months postpartum, to evaluate independent and combined effects of antenatal and postpartum supplementation on birth outcomes and infant growth. This secondary analysis assessed antenatal BEP impact on observed GWG and GWG rate (enrollment to 32-34 weeks), GWG adequacy based on the 2009 Institute of Medicine (IOM) guidelines, and estimated total GWG, net weight gain and mid-upper arm circumference (MUAC) from enrollment to delivery. Continuous and categorical outcomes were analyzed using linear and log-binomial regression models, respectively, and effect modification was assessed by body mass index (BMI), age, parity, height, household food security, and supplement consumption. RESULTS: Among 1,550 participants with singleton live births, enrollment characteristics were similar across groups. Observed GWG was not different in the supplement vs no supplement groups (7.1±3.0 kg vs 6.9±3.0 kg; MD: 0.18 kg, 95CI: -0.12, 0.48). GWG adequacy was 4.22% higher in the BEP group (80.0±36.1% vs 75.9±34.9%, MD: 4.22, 95CI: 0.63, 7.80), with reductions in severely inadequate GWG (RR: 0.89, 95CI: 0.80, 1.00) and inadequate GWG (RR: 0.93, 95CI: 0.87, 1.00). No differences were observed in excessive GWG, net weight gain, or MUAC change. Benefits appeared greater among women who were normal BMI, age >20 years, multiparous, food secure, and had high supplement consumption. CONCLUSIONS: Overall, fortified BEP improved GWG adequacy among pregnant women in rural Nepal, but further research to improve GWG among high-risk women is needed. CLINICAL TRIAL REGISTRY NUMBER: NCT03668977, clinicaltrials.gov.",
+      "doi": "10.1016/j.tjnut.2026.101981",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192769/",
+      "relevance": 8,
+      "matched": [
+        "protein",
+        "supplement",
+        "nutrition",
+        "food"
+      ]
+    },
+    {
+      "pmid": "43193365",
+      "title": "Dietary Index for Gut Microbiota and Human Health: A Scoping Review and Critical Appraisal of Emerging Evidence.",
+      "journal": "Nutrition reviews",
+      "journal_issn": "0029-6643",
+      "discipline": "nutrition",
+      "date": "2026-Dec-15",
+      "authors": "Dong-Run Li, Lei Wang, Xue Qin et al.",
+      "abstract": "The gut microbiota is a plausible intermediary between habitual diet and chronic disease risk, yet established diet-quality indices were not originally designed to capture the microbiota-supportive potential of diet. The dietary index for gut microbiota (DI-GM), a literature-derived 14-component score, was developed to fill this gap, and its applications have expanded rapidly. The evidence on DI-GM development and validation, its application to human health outcomes, and the level of evidence supporting its interpretation as a microbiota-oriented dietary exposure are mapped, synthesized, and critically interpreted in this scoping review and critical appraisal. The PubMed and Europe PubMed Central databases were searched from inception through May 24, 2026. Two reviewers independently screened records and charted data using a piloted extraction form. Of 174 unique records screened, 158 were included. Findings were not pooled. A total of 99 records were charted individually into a 4-tier evidence map by study design, direct microbiome or omics measurement, and outcome domain, and 59 additional cross-sectional National Health and Nutrition Examination Survey (NHANES) analyses were catalogued separately. Higher DI-GM scores were most consistently associated with favorable findings for obesity, metabolic syndrome, type 2 diabetes, metabolic dysfunction-associated steatotic liver disease, hypertension, cardiovascular disease, chronic kidney disease, colorectal and other gastrointestinal cancers, irritable bowel syndrome, constipation, cognitive function, frailty, sarcopenia, and death. However, most evidence derives from cross-sectional analyses of overlapping NHANES cycles, and direct validation against measured gut microbiome composition remains limited to component-level findings. The DI-GM is at an early stage of development: validation relies predominantly on reanalysis of a single data set, and its fixed set of 14 dietary variables does not capture the full complexity of diet-microbiome interactions. Its use should be restricted, presently, to research purposes and is not recommended for clinical settings or public health policy.",
+      "doi": "10.1093/nutrit/nuag178",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193365/",
+      "relevance": 7,
+      "matched": [
+        "diet",
+        "dietary",
+        "nutrition"
+      ]
+    },
+    {
+      "pmid": "43192974",
+      "title": "A Reference-Negative Nutrition Screen Does Not Establish an Unnecessary Referral.",
+      "journal": "Nutrition reviews",
+      "journal_issn": "0029-6643",
+      "discipline": "nutrition",
+      "date": "2026-Dec-15",
+      "authors": "Fang Jiang, Dan Wu",
+      "abstract": "",
+      "doi": "10.1093/nutrit/nuag192",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192974/",
+      "relevance": 2,
+      "matched": [
+        "nutrition"
+      ]
+    }
+  ]
+}
