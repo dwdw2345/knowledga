@@ -1,0 +1,391 @@
+{
+  "updated": "2026-12-18",
+  "articles": [
+    {
+      "pmid": "43199331",
+      "title": "Corrigendum to \"Open and closed-chain shoulder joint position sense: inter-day reliability and normative profiles in male contact sport athletes\" [J. Biomech. 209 (2026) 113636].",
+      "journal": "Journal of biomechanics",
+      "journal_issn": "0021-9290",
+      "discipline": "anatomy",
+      "date": "2026-Dec-16",
+      "authors": "Matthew Slopecki, Edel Fanning, Stacey Kung et al.",
+      "abstract": "",
+      "doi": "10.1016/j.jbiomech.2026.113739",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199331/",
+      "relevance": 6,
+      "matched": [
+        "joint",
+        "shoulder",
+        "athlete"
+      ]
+    },
+    {
+      "pmid": "43198395",
+      "title": "SPEED-UP: artificial intelligence for easy detection of gait alterations in those with chronic ankle instability.",
+      "journal": "Journal of biomechanics",
+      "journal_issn": "0021-9290",
+      "discipline": "anatomy",
+      "date": "2026-Dec-11",
+      "authors": "Jaeyoung Cho, Victor M Bonilla, Erik A Wikstrom et al.",
+      "abstract": "Chronic ankle instability (CAI) is a prevalent musculoskeletal condition associated with a broad range of neuromechanical alterations. Altered gait biomechanics are common in individuals with CAI and may contribute to cartilage degeneration; however, comprehensive 3-D biomechanical assessments are not widely available. This highlights the need to determine whether reduced kinematic inputs can still preserve CAI-related movement information. In this regard, the present study developed a data-driven classification model, SPEED-UP, that used exclusively 3-D trajectory data from individual lower-limb markers derived from marker-based motion capture. Forty-seven participants with and without CAI were analyzed. The time-series trajectory data were transformed into frequency-domain representations using fast Fourier transform (FFT), reduced to an nPCA×1 feature vector using principal component analysis (PCA), and then provided as input to a multilayer perceptron (MLP) to estimate the likelihood of CAI. The resulting FFT-PCA-MLP architecture successfully differentiated individuals with CAI from uninjured controls, with the best performance achieved from the 3-D trajectory of the tip of the first toe during walking (AUC = 0.84). The same architecture was also tested using trajectories from the calcaneus, lateral malleolus, heads of the first and fifth metatarsals, and lateral epicondyle, all of which showed lower discriminative performance than the tip of the first toe. These findings demonstrate that minimal kinematic input from a single anatomical landmark can retain meaningful discriminatory information about CAI-related gait patterns during walking, supporting a reduced-marker proof-of-concept approach for AI-based movement classification.",
+      "doi": "10.1016/j.jbiomech.2026.113736",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198395/",
+      "relevance": 12,
+      "matched": [
+        "gait",
+        "ankle",
+        "cartilage",
+        "biomechanic",
+        "kinematic",
+        "skeletal"
+      ]
+    },
+    {
+      "pmid": "43198393",
+      "title": "A Novel Biofeedback Intervention Improves and Retains Squat Symmetry following Anterior Cruciate Ligament Reconstruction: A Secondary Analysis of a Randomized Controlled Trial.",
+      "journal": "Journal of biomechanics",
+      "journal_issn": "0021-9290",
+      "discipline": "anatomy",
+      "date": "2026-Dec-15",
+      "authors": "Vaibhavi Rathod, Samantha Weiss, Sara Arena et al.",
+      "abstract": "Persistent movement asymmetries following anterior cruciate ligament reconstruction (ACLR) may contribute to impaired function and increased risk of second injury. Biofeedback has been shown to improve selected biomechanical outcomes during landing tasks following ACLR, however, its effects on the bilateral squat remain unknown. Twenty-nine adolescent athletes following primary unilateral ACLR participated in a randomized controlled trial (biofeedback: n = 13; control: n = 16). The biofeedback group completed a 6-week intervention consisting of visual and tactile biofeedback during bilateral squats, while the control group completed an attention-control program. Three-dimensional motion analysis and force plate data were collected at baseline, post-intervention, and 6-week retention. For this secondary analysis, normalized symmetry indices (NSI) were calculated for peak vertical ground reaction force (vGRF), peak knee extension moment (pKEM), peak knee flexion angle (pKFA), and frontal-plane knee range of motion (KROM). Linear mixed-effects models evaluated group, time, and interaction effects. Significant group × time interactions were observed for the symmetry measures including peak vGRF (p < 0.001), pKFA (p = 0.019), and frontal-plane KROM (p < 0.001), but not pKEM (p = 0.380). The biofeedback group improved peak vGRF (p < 0.001; p < 0.001) and frontal-plane KROM (p = 0.018; p = 0.014) symmetry from baseline to post-intervention that were maintained at retention. Improvements in pKFA symmetry were observed only at retention (p = 0.022). For pKEM symmetry, significant main effects of group (p = 0.036) and time (p < 0.001) were observed. A 6-week biofeedback intervention improved and retained lower-extremity loading symmetry and frontal-plane movement symmetry during bilateral squatting following ACLR. These findings support the use of task-specific biofeedback to improve movement quality during rehabilitation. Clinical Trial Registration - ClinicalTrials.gov identifier: NCT03273673.",
+      "doi": "10.1016/j.jbiomech.2026.113742",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198393/",
+      "relevance": 10,
+      "matched": [
+        "ligament",
+        "knee",
+        "biomechanic",
+        "acl",
+        "range of motion",
+        "athlete"
+      ]
+    },
+    {
+      "pmid": "43198128",
+      "title": "Impact of below-knee and minor foot amputations on postural control: A systematic review.",
+      "journal": "Gait & posture",
+      "journal_issn": "0966-6362",
+      "discipline": "anatomy",
+      "date": "2026-Dec-16",
+      "authors": "Christine Chee, Ryan Causby, Emilee Ong et al.",
+      "abstract": "BACKGROUND: Postural control underpins daily activities, and individuals facing below-knee or minor foot amputation commonly express concerns about balance post-amputation. While outcomes following major amputations, particularly above-knee amputation are well documented; the impact of minor foot amputations remains less clear. This review examines the impact of below-knee and minor foot amputations affect postural control to guide clinician education and patient preparation. METHODS: This systematic review followed the PRISMA 2020 statement (PROSPERO: CRD420251113727); OSF DOI: 10.17605/OSF.IO/DFGE5. Six databases were searched for studies comparing adults with below-knee and/or minor foot amputation to able-bodied controls using instrumented or validated assessment tools of postural control. Methodological quality was appraised using the McMaster Critical Appraisal Tool for Quantitative Studies, and meta-analyses conducted where appropriate. RESULTS: Database searches yielded 5254 records, 2155 unique articles. Twenty-one studies (796 participants) were included; 11 contributed to meta-analyses. Pooled analyses showed increased mediolateral sway (d = 0.75, p < 0.05) and total excursion (d = 2.20, p < 0.05), with reduced anterior (d = -0.20, p < 0.05) and posterior (d = -0.85, p < 0.05) movement velocity Narrative synthesis found impaired postural sway across all parameters (n = 8), direction-specific sway changes (n = 4), reduced stability (n = 5), reduced functional balance across amputation groups (n = 3), and reduced balance confidence (n = 2). CONCLUSION: Below-knee and minor foot amputations alters postural control. Nevertheless, compensatory adaptations enable most individuals to preserve functional standing and walking. Clinicians should reassure patients that balance alterations are expected but manageable.",
+      "doi": "10.1016/j.gaitpost.2026.110728",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198128/",
+      "relevance": 6,
+      "matched": [
+        "knee",
+        "foot"
+      ]
+    },
+    {
+      "pmid": "43198127",
+      "title": "Do between-limb strength deficits exist before hamstring injury following ACL reconstruction? Insights from angle-specific analysis.",
+      "journal": "Gait & posture",
+      "journal_issn": "0966-6362",
+      "discipline": "anatomy",
+      "date": "2026-Dec-11",
+      "authors": "Javier Pecci, Vasileios Sideris, Nuno Nascimento et al.",
+      "abstract": "OBJECTIVES: To investigate whether isokinetic strength asymmetries were present prior to hamstring injury in team sport athletes who had previously undergone anterior cruciate ligament reconstruction (ACLR). DESIGN: Retrospective cohort study. PARTICIPANTS: This retrospective observational study included 19 competitive male athletes engaged in team sports who underwent ACLR and sustained a hamstring injury within one-year post-discharge. MAIN OUTCOME MEASURES: Isokinetic strength testing performed prior to the identified hamstring injury was analyzed. Concentric and eccentric knee flexor torque were assessed, and Statistical Parametric Mapping (SPM) was used to analyze between-limb differences across the full range of motion (ROM). Sub-analyses were conducted for ipsilateral and early occurrence hamstring injuries, as well as splitting by graft donor site. RESULTS: No statistically significant differences between limbs were observed across the full ROM for either contraction mode. However, moderate effect sizes were observed at greater knee flexion angles (i.e., near 80° of knee flexion) during concentric testing in the ipsilateral-injury subgroup, and during eccentric testing in the early-occurrence subgroup. CONCLUSIONS: Team sport athletes who subsequently sustained a hamstring injury showed no significant between-limb differences in isokinetic knee flexor strength across the full ROM following ACLR. Exploratory subgroup analyses (i.e., ipsilateral and early-occurrence injuries) identified small-to-moderate between-limb differences at specific joint angles (i.e., inner range).",
+      "doi": "10.1016/j.gaitpost.2026.110715",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198127/",
+      "relevance": 16,
+      "matched": [
+        "hamstring",
+        "acl",
+        "injury",
+        "joint",
+        "knee",
+        "ligament"
+      ]
+    },
+    {
+      "pmid": "43204260",
+      "title": "CHO intake of 120 g·h-1 increases whole body and exogenous CHO oxidation and reduces oxygen cost of running in female marathoners compared with 60 & 90 g·h-1.",
+      "journal": "Journal of applied physiology (Bethesda, Md. : 1985)",
+      "journal_issn": "8750-7587",
+      "discipline": "physiology",
+      "date": "2026-Dec-17",
+      "authors": "Samanvita Ravikanti, Kathelijne G Silang, Julien B Louis et al.",
+      "abstract": "Carbohydrate (CHO) guidelines for endurance athletes are largely derived from males, and <4% of studies have adopted female only cohorts. Accordingly, we evaluated the effects of 60 (maltodextrin:fructose 1:0), 90 (2:1), and 120 (1:1) g·h⁻¹ of CHO on whole-body substrate metabolism, exogenous CHO oxidation (via U-¹⁳C-enriched glucose-fructose drinks) and gastrointestinal (GI) symptoms in highly-trained and elite female marathoners (n = 8; mean ± SD marathon PB: 02:40:18 ± 00:06:19). Following a 24 h high-CHO diet (8 g·kg⁻¹) and pre-exercise meal (2 g·kg⁻¹), participants completed three 120-min running trials comprising 15 min at 95% lactate threshold (LT), 90 min at 94% lactate turnpoint, and 15 min at 95% LT. Mean whole-body CHO oxidation (EMM [95% CI]; 120 g·h⁻¹: 2.43 [2.21, 2.65]; 90 g·h⁻¹: 2.02 [1.79, 2.24]; 60 g·h⁻¹: 1.76 [1.54, 1.98] g·min⁻¹) and hour-2 exogenous CHO oxidation (120: 1.51 [1.38, 1.64]; 90: 1.25 [1.12, 1.38]; 60: 0.81 [0.68, 0.94] g·min⁻¹) increased in a dose dependent manner such that 120 > 90 > 60 (P < 0.01). The oxygen cost of running with 120 g·h⁻¹ was reduced by 1.5 and 2.1% versus 90 and 60 g·h⁻¹ (P < 0.01) respectively. Moderate-to-severe (≥4) GI symptoms occurred in all trials but were highest at 120 g·h⁻¹ (P < 0.05) for nausea, regurgitation, stomach fullness, abdominal cramps and gas/flatulence. Data demonstrate increased whole body and exogenous CHO oxidation and improved running economy with 120 g·h⁻¹ versus traditional CHO guidelines (i.e. 60-90 g.h-1), though the high prevalence of GI symptoms suggest personalised fueling is warranted.",
+      "doi": "10.1152/japplphysiol.90517.2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43204260/",
+      "relevance": 9,
+      "matched": [
+        "oxygen",
+        "exercise",
+        "endurance",
+        "metabolism",
+        "lactate",
+        "athlete"
+      ]
+    },
+    {
+      "pmid": "43204258",
+      "title": "Irisin is a sex-dependent myokine and is negatively associated with maximal workload in advanced CKD.",
+      "journal": "Journal of applied physiology (Bethesda, Md. : 1985)",
+      "journal_issn": "8750-7587",
+      "discipline": "physiology",
+      "date": "2026-Dec-17",
+      "authors": "Hannah E Wilson, Ashley D Giourdas, Gayatri Narayanan et al.",
+      "abstract": "Irisin is a myokine released from skeletal muscle in response to exercise. Emerging evidence suggests that irisin may act in a sex-specific manner and serve as a biomarker for cardiovascular risk in patients with advanced chronic kidney disease (CKD). Despite this, the association between irisin and cardiovascular structure and/or function, and the influence of sex on this relationship are largely unknown in CKD. We performed a cross-sectional analysis of the Cardiopulmonary Exercise Testing in Renal Failure and After Kidney Transplantation (CAPER) cohort where patients with advanced CKD underwent cardiopulmonary exercise testing (CPET) and echocardiography. Irisin was measured in 149 CKD patients who were stratified by sex and dialysis status. We observed significantly higher circulating irisin in males receiving dialysis compared to pre-dialysis males (p<0.001), while females had similar between group levels. Males receiving dialysis had lower VO2Peak (p<0.001), VO2AT (p=0.008), and maximal workload (p<0.001), and higher left ventricular mass index (p=0.005), left atrial diameter (p=0.006) and augmentation index (p<0.001) than pre-dialysis males, while no significant difference was found for females. Before adjustment for covariates, circulating irisin was positively correlated with augmentation index (p<0.02) and negatively correlated with maximal workload (p<0.02) in males but not in females. After adjusting for BMI, phosphate, LVMI, sex, age, and dialysis status, multiple linear regression models showed no significant association between irisin and VO2Peak, LVMI or augmentation index. However, there was a negative correlation between irisin and maximal workload (p=0.04). Our findings suggest that irisin levels are sex-dependent in advanced CKD and that irisin has a greater role in non-cardiovascular system oxygen transport and utilization given its negative association with maximal workload but not other indices of cardiovascular function.",
+      "doi": "10.1152/japplphysiol.90300.2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43204258/",
+      "relevance": 4,
+      "matched": [
+        "exercise",
+        "vo2",
+        "oxygen"
+      ]
+    },
+    {
+      "pmid": "43204228",
+      "title": "Heat stress in adults with obesity: From mechanisms to methodological considerations.",
+      "journal": "Journal of applied physiology (Bethesda, Md. : 1985)",
+      "journal_issn": "8750-7587",
+      "discipline": "physiology",
+      "date": "2026-Dec-17",
+      "authors": "Ayla M Gabel, David Hostler, Riana R Pryor et al.",
+      "abstract": "Over one billion people worldwide are affected by obesity, a number projected to increase, while, during this same period of time, extreme heat events are becoming more frequent, intense, and prolonged. The intersection between obesity and extreme heat events represents a growing public health concern, as obesity has been identified as a risk factor for heat-related morbidity and mortality. Exercise or work in hot environments may further compound this vulnerability, yet the underlying mechanisms remain poorly understood. Obesity-related differences in body size, composition, and tissue properties may constrain heat exchange through a lower body surface area-to-mass ratio, reduced thermal conductivity of adipose tissue, greater evaporative and skin wettedness requirements, impaired cutaneous blood flow regulation, reduced skin vascularity, and altered thermal perception. Although some studies report higher core temperatures in adults with obesity during exercise in the heat, findings are heterogeneous. Cardiovascular and thermoeffector responses may also differ under certain conditions, even without differences in core temperature. Interpretation is complicated by differences in obesity classification, body composition assessment, aerobic fitness matching, exercise prescription, exposure duration, and control of metabolic heat production. This narrative review synthesizes evidence on thermal, cardiovascular, and thermoeffector responses during passive and exertional heat exposure in adults with obesity and highlights methodological considerations to advance mechanistic understanding and health outcomes.",
+      "doi": "10.1152/japplphysiol.90260.2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43204228/",
+      "relevance": 4,
+      "matched": [
+        "exercise",
+        "aerobic",
+        "metabolic"
+      ]
+    },
+    {
+      "pmid": "43203446",
+      "title": "Upper Reference Limits for Resting and Post-Exercise Cardiac Troponin Concentrations in Middle-Aged Recreational Athletes.",
+      "journal": "Sports medicine (Auckland, N.Z.)",
+      "journal_issn": "0112-1642",
+      "discipline": "physiology",
+      "date": "2026-Dec-17",
+      "authors": "Sylvan L J E Janssen, Sacha K Lamers, Wim H M Vroemen et al.",
+      "abstract": "BACKGROUND AND OBJECTIVE: Exercise increases cardiac troponin (cTn) concentrations and assay specific upper reference limits (URL) are often exceeded, which may lead to clinical confusion. We aimed to establish athlete-specific URLs for resting and post-exercise high-sensitivity cTnT (hs-cTnT) and hs-cTnI concentrations. METHODS: Pre- and post-exercise hs-cTnT (Roche) and hs-cTnI (Abbott) concentrations were assessed in 1,010 Dutch recreational athletes (56 [49-62] years, 37.3% female) participating in long-distance walking, cycling or running events between June 2022 and November 2023. We determined outlier-adjusted 99th percentile URLs using non-parametric analyses and Tukey's outlier detection method. RESULTS: Hs-cTnT increased from 5.8 [4.4-7.9] ng/L at rest to 14.3 [8.6-23.1] ng/L post-exercise -and hs-cTnI increased from 2.0 [1.1-3.7] ng/L to 7.4 [3.8-17.0] ng/L. Following exercise, 512 participants (51.3%) exceeded the manufacturer's URL for hs-cTnT (14 ng/L), and 159 participants (15.9%) for hs-cTnI (26 ng/L). We identified the athlete-specific resting URL at 18 (95% CI 14-20) ng/L for hs-cTnT, and 12 (11-13) ng/L for hs-cTnI, whereas the post-exercise URL was 67 (57-75) ng/L for hs-cTnT and 74 (67-85) ng/L for hs-cTnI. Lower post-exercise hs-cTnT and hs-cTnI URLs were found for walkers compared with cyclists and runners. CONCLUSIONS: Athlete-specific resting URLs were comparable to the manufacturer's URL for hs-cTnT and lower for hs-cTnI. In contrast, post-exercise athlete-specific URLs were 4.8× higher for hs-cTnT compared with the manufacturer's URL and 2.8× higher for hs-cTnI. These findings emphasize that elevated hs-cTnT and hs-cTnI concentrations are highly prevalent following exercise, whereas athlete-specific URLs may serve as a descriptive reference for cTn measured shortly after exercise. However, their clinical utility remains to be validated and the URLs apply only to samples collected shortly after exercise cessation. TRIAL REGISTRATION NUMBER: NCT06295081 (ClinicalTrials.gov).",
+      "doi": "10.1007/s40279-026-02605-2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43203446/",
+      "relevance": 9,
+      "matched": [
+        "exercise",
+        "athlete"
+      ]
+    },
+    {
+      "pmid": "43199806",
+      "title": "Differential contributions of descending motor pathways in post-stroke recovery.",
+      "journal": "The Journal of physiology",
+      "journal_issn": "0022-3751",
+      "discipline": "physiology",
+      "date": "2026-Dec-16",
+      "authors": "Myriam Taga, Leticia Hayes, Emily Fokas et al.",
+      "abstract": "After corticospinal tract (CST) stroke, strength, motor control and muscle individuation recover to different extents across proximal and distal upper extremity muscles. Animal studies implicate the ipsilesional CST and contralesional corticoreticulospinal tract (CReST), but their longitudinal, muscle-specific contributions to human recovery remain unclear. We studied 28 adults with subacute stroke at 1, 3 and 6 months post-stroke; 19 healthy adults provided reference values for deficits at 1 month. Strength, motor control and muscle individuation were quantified in the paretic biceps (BIC) and first dorsal interosseous (FDI) muscles. In the ipsilesional CST and contralesional CReST, transcranial magnetic stimulation was used to assess pathway excitability, indexed as motor evoked potential (MEP) magnitude, and pathway integrity, indexed as MEP presence. Both muscles showed behavioural deficits at 1 month, with strength and individuation improving over 6 months. During this period, CST excitability increased in BIC while CReST excitability increased in FDI. However, these changes were not strongly associated with behavioural recovery trajectories. Instead, CST excitability was associated with BIC strength and FDI motor control only at 1 month. CReST integrity was associated with steeper BIC strength recovery across 6 months, although this association was attenuated after adjustment for prestimulus EMG. These findings indicate that pathway contributions to recovery were muscle- and behaviour-specific. CST excitability appears most behaviourally relevant early after stroke, whereas CReST integrity may provide permissive support for proximal strength recovery. Continued behavioural improvement may depend on reorganization in distributed motor networks beyond the CST and CReST. KEY POINTS: The corticospinal tract (CST) and corticoreticulospinal tract (CReST) are descending motor pathways implicated in recovery after stroke, but their muscle-specific contributions remain unclear. This study provides a detailed longitudinal examination of human CST and CReST neurophysiology and motor recovery in an arm and hand muscle over the first 6 months after stroke. We show that pathway reorganization after stroke was muscle-specific: ipsilesional CST excitability increased for the arm, whereas contralesional CReST excitability increased for the hand. However, these excitability changes did not broadly explain recovery. Greater CST excitability was transiently linked to better arm strength and hand control early after stroke, whereas CReST integrity was associated with steeper recovery of arm strength. These findings suggest that motor recovery after stroke may rely on more than one descending pathway, with their contributions varying across muscles, motor behaviours and stages of recovery.",
+      "doi": "10.1113/JP292060",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199806/",
+      "relevance": 4,
+      "matched": [
+        "recovery",
+        "strength"
+      ]
+    },
+    {
+      "pmid": "43199772",
+      "title": "Respiration as a precision bottleneck for brain stability.",
+      "journal": "The Journal of physiology",
+      "journal_issn": "0022-3751",
+      "discipline": "physiology",
+      "date": "2026-Dec-16",
+      "authors": "Meikui Wu, Wen-Jie Song",
+      "abstract": "",
+      "doi": "10.1113/JP291881",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199772/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43199389",
+      "title": "Estimating arterial P O 2 at altitude: Talk to the hand (vein)?",
+      "journal": "Experimental physiology",
+      "journal_issn": "0958-0670",
+      "discipline": "physiology",
+      "date": "2026-Dec-16",
+      "authors": "Rachel A Gioscia-Ryan, Benjamin J Ryan",
+      "abstract": "",
+      "doi": "10.1113/EP094726",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199389/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43198517",
+      "title": "Effects of Velocity Loss Programming in the Full Squat Exercise on Strength Gains and Muscle Hypertrophy.",
+      "journal": "International journal of sports physiology and performance",
+      "journal_issn": "1555-0265",
+      "discipline": "physiology",
+      "date": "2026-Dec-15",
+      "authors": "Gonzalo Mariscal Campón, Iván Asín Izquierdo, Pedro Jesús Cornejo Daza et al.",
+      "abstract": "PURPOSE: To examine the effects of 2 full squat (SQ) training programs differing in how velocity loss (VL) was modulated over the training period, stable versus progressive, on strength and hypertrophic adaptations. METHODS: Twenty-five resistance-trained men were randomly assigned to either a stable VL group (STA) or a progressive VL group (PRO). Subjects followed an 8-week resistance training program, twice weekly, performing 3 sets per session at 65% to 75% of 1-repetition maximum in the SQ exercise. The STA group was consistently trained at a VL of 20%, whereas the PRO group followed a progressive approach using VL thresholds of 0%, 10%, 20%, 30%, and 40% for each relative load, resulting in an equivalent mean VL across the intervention. Before and after the resistance training program, subjects were evaluated for: (1) vastus lateralis muscle size, (2) vertical jump, (3) progressive loading SQ test, and (4) SQ fatigue test. RESULTS: No significant group × time interactions were detected. Both groups significantly improved 1-repetition maximum, bar velocity across the loading spectrum, fatigue-test performance, and jump height. All muscle-size measures increased with PRO, whereas midthigh cross-sectional area did not increase with STA. Hypertrophy effect sizes were consistently larger with PRO (g = 0.29-0.54) than STA (g = 0.21-0.27). CONCLUSION: With mean VL matched at 20%, stable and progressive VL programming produced comparable strength performance gains. Although progressive VL did not statistically outperform constant VL, its more consistent hypertrophic response and larger effect sizes support further investigation when muscle growth is prioritized.",
+      "doi": "10.1123/ijspp.2026-0498",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198517/",
+      "relevance": 19,
+      "matched": [
+        "exercise",
+        "strength",
+        "hypertrophy",
+        "training",
+        "fatigue",
+        "resistance"
+      ]
+    },
+    {
+      "pmid": "43198516",
+      "title": "Navigating a Research Career in Applied Sport Science: Challenges and Opportunities.",
+      "journal": "International journal of sports physiology and performance",
+      "journal_issn": "1555-0265",
+      "discipline": "physiology",
+      "date": "2026-Dec-15",
+      "authors": "Robert P Lamberts, Jordan Santos-Concejero, Karen E Welman et al.",
+      "abstract": "",
+      "doi": "10.1123/ijspp.2026-0700",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198516/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43198509",
+      "title": "Cardiopulmonary Capacity, Metabolic Responses, and Body Composition in Elite Wheelchair Rugby Athletes.",
+      "journal": "International journal of sports physiology and performance",
+      "journal_issn": "1555-0265",
+      "discipline": "physiology",
+      "date": "2026-Dec-15",
+      "authors": "Maximilian Vater, Zoe-Sofia Schöndorf, Fabian Tobias et al.",
+      "abstract": "PURPOSE: Tetraplegia can significantly affect sensory and motor function, body composition, and autonomic regulation, thereby impacting performance capacity. Evidence regarding physiological differences across impairment types in elite wheelchair rugby athletes remains limited. Understanding these physiological profiles is essential for individualized training, evidence-based medical assessment, and objective sports classification. METHODS: A total of N = 45 elite athletes (n = 5 females, n = 40 males) from the German National Wheelchair Rugby Team underwent standardized sports medicine assessments between 2015 and 2024. We categorized participants into 2 groups: athletes ≤C6 level (n = 23) and athletes with other physical impairments resulting in tetraplegia (n = 22). Assessments included clinical, spirometry, bioimpedance, and cardiopulmonary exercise testing. RESULTS: The ≤C6 group showed significantly reduced peak power output (q = .011), relative power output (q = .006), VO2max (q = .011), and maximal heart rate (q = .011) than athletes with other impairments. Apart from body height, no other between-group differences remained statistically significant after applying the Benjamini-Hochberg-adjusted P values (q) for multiple comparisons. CONCLUSION: In this cohort of elite wheelchair rugby athletes, the ≤C6 group demonstrated significantly lower peak and relative peak power output, VO2max, and maximal heart rate than athletes with other tetraplegic or functionally comparable impairments. Given the heterogeneous comparator group, these findings should be interpreted with caution and cannot be attributed specifically to the level of spinal cord lesion. Further studies in larger, neurologically homogeneous cohorts are needed.",
+      "doi": "10.1123/ijspp.2026-0268",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198509/",
+      "relevance": 15,
+      "matched": [
+        "metabolic",
+        "athlete",
+        "exercise",
+        "training",
+        "vo2",
+        "power"
+      ]
+    },
+    {
+      "pmid": "43198505",
+      "title": "Resistance Application During Single Resisted Sprinting Sessions With Linear Encoder in Elite Rugby Union Players.",
+      "journal": "International journal of sports physiology and performance",
+      "journal_issn": "1555-0265",
+      "discipline": "physiology",
+      "date": "2026-Dec-16",
+      "authors": "Samuel Grimbert Le Mer, Adrien Vachon, Iñigo Mujika et al.",
+      "abstract": "PURPOSE: This study aimed to describe force, velocity, and power characteristics of resistance modes proposed by the linear encoder (1080 Sprint 2) for resisted sprint training. METHODS: Seventeen elite rugby union players participated in a testing session and 3 training sessions. The sessions were performed with the 1080 Sprint 2. Testing sessions consisted of resisted sprints and an unresisted sprint to determine individual loads. Training sessions were conducted with specific loading conditions (30%, 50%, and 65% of velocity decrement [VDEC]). During each session, participants performed 3 resisted sprints with different resistance modes: No Flying Weight (NFW), which reproduces the same inertial constraints as a sprint with a sled; Isotonic (ISO), which suppresses inertia; Limited Velocity (VLIM), which limits the velocity of the players. RESULTS: The ISO mode elicited a higher peak velocity than other modes (session 1: P < .001, ISO-NFW effect size [ES] = 1.11; session 2: P < .001, ISO-NFW ES = 2.72, ISO-VLIM ES = 1.55; session 3: P < .001, ISO-NFW ES = 2.69, ISO-VLIM ES = 3.69). Peak force production was higher in NFW in session 2 (P < .001, NFW-ISO ES = 5.44, NFW-VLIM ES = 3.22) and session 3 (P < .001, NFW-ISO ES = 8.28, NFW-VLIM ES = 1.29). Percent distance covered at targeted velocity zones was longest with VLIM in sessions 1, 2, and 3 (distance between 35% and 10% VDEC: P < .001, 55% and 35% VDEC: P < .001, 65% and 55% VDEC: P < .001, respectively). CONCLUSIONS: The ISO mode elicited high velocity, while the NFW mode allowed high force and power production. The VLIM mode targeted specific velocity zones while maintaining high force and power production.",
+      "doi": "10.1123/ijspp.2026-0333",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198505/",
+      "relevance": 9,
+      "matched": [
+        "sprint",
+        "resistance",
+        "training",
+        "power"
+      ]
+    },
+    {
+      "pmid": "43198786",
+      "title": "Egg consumption modulates gut microbiome composition, but not diversity, decision-making, or inflammation, in healthy adults: a randomized controlled trial.",
+      "journal": "The American journal of clinical nutrition",
+      "journal_issn": "0002-9165",
+      "discipline": "nutrition",
+      "date": "2026-Dec-16",
+      "authors": "Nessmah Sultan, Nicole J Kellow, Caroline J Tuck et al.",
+      "abstract": "BACKGROUND: Food modulates the gut microbiome, with downstream effects on inflammation and cognitive function. Eggs are a nutrient-dense whole food, yet their impact on the microbiome-gut-brain axis has not been examined in randomized trials. OBJECTIVE: We determined the effect of consuming two eggs per day for six weeks on gut microbiome composition and diversity, interoception, decision-making, and inflammatory markers in healthy younger and older adults. METHODS: In this six-week, four-parallel-arm randomized controlled trial, healthy younger (18-40 y; n = 90) and older adults (≥65 y; n = 48) were randomly assigned within age strata to consume two eggs per day or to exclude eggs. Gut microbiome alpha diversity, interoception, and decision-making (Iowa Gambling Task) were co-primary outcomes. Secondary outcomes were risk-taking, reaction time, and circulating inflammatory markers. An exploratory analysis measured fecal concentrations of microbial metabolites. RESULTS: In sensitivity analyses, egg consumption increased abundance of short-chain fatty acid-producing taxa (Megamonas, Clostridium, Lachnospiraceae) but did not influence alpha or beta diversity, or microbial metabolites. Egg consumption was not associated with interoception or decision-making in linear mixed models, although interoception improved within the older egg group (Cohen's d = 0.6,p < 0.001). Both younger groups improved on the Iowa Gambling Task, likely reflecting practice. Risk-taking increased within the younger no-egg group (+5.3, Cohen's d = 0.3, p = 0.013). Inflammatory markers were unchanged. CONCLUSIONS: In healthy adults, six weeks of daily egg consumption modulated the gut microbiome composition, but not its diversity, nor were cognitive tests or serum markers of inflammation affected. CLINICAL TRIAL REGISTRY NUMBER: Registered on ANZCTR on 08/09/2022: ACTRN1262200121274 (https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=12622001212741).",
+      "doi": "10.1016/j.ajcnut.2026.101673",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198786/",
+      "relevance": 3,
+      "matched": [
+        "nutrient",
+        "fat",
+        "food"
+      ]
+    },
+    {
+      "pmid": "43198790",
+      "title": "REPLACING ANIMAL WITH PLANT PROTEIN REDUCES BLOOD PRESSURE IN PREHYPERTENSION AND HYPERTENSION: A SYSTEMATIC REVIEW AND META-ANALYSIS OF RANDOMIZED TRIALS.",
+      "journal": "The Journal of nutrition",
+      "journal_issn": "0022-3166",
+      "discipline": "nutrition",
+      "date": "2026-Dec-16",
+      "authors": "Zeinab Houshialsadat, Constança Silva, Diana Ghidanac et al.",
+      "abstract": "BACKGROUND: Clinical practice guidelines recommend plant-forward diets enriched in plant proteins for hypertension prevention and management, however, the effects of replacing animal with plant proteins on blood pressure remain unclear. OBJECTIVE: We aimed to assess the effects of replacing animal with plant proteins on blood pressure in individuals with prehypertension or hypertension in a systematic review and meta-analysis of randomized trials. METHODS: We searched three databases through November 2026 and included randomized trials of ≥3 weeks that evaluated the replacement of animal with matched amounts of plant proteins. Primary outcomes were systolic and diastolic blood pressure (SBP and DBP). Two independent reviewers extracted data and assessed the Risk of Bias. Certainty of evidence was assessed using the Grading of Recommendations Assessment, Development, and Evaluation (GRADE) tool. RESULTS: We included 13 randomized trials (15 trial comparisons) involving 870 participants with prehypertension or hypertension. Trial comparisons used plant proteins at a median dose of 18 g/day, predominantly from soy-based products, versus comparators that were mainly milk and dairy products. Replacing animal with plant proteins reduced both SBP (mean difference, -4.38 mmHg [95% CI, -6.62 to -2.15 mmHg], P < 0.001) and DBP (mean difference, -2.27 mmHg [95% CI, -3.74 to -0.81 mmHg], P = 0.002), from a median baseline SBP/DBP of 136/85 mmHg. The certainty of evidence was moderate for SBP and low for DBP, owing to a downgrade for inconsistency, and downgrades for inconsistency and imprecision, respectively. CONCLUSION: Current evidence provides a good indication that replacing animal (predominantly dairy) with matched amounts of plant (predominantly soy) proteins results in moderate reductions in SBP in individuals with prehypertension or hypertension over the moderate term. The evidence was less certain for moderate reductions in DBP. These findings support existing guidelines recommending plant-forward dietary patterns for the prevention and management of hypertension. REGISTRATION: ClinicalTrials.gov identifier, NCT02037321.",
+      "doi": "10.1016/j.tjnut.2026.101988",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198790/",
+      "relevance": 5,
+      "matched": [
+        "protein",
+        "diet",
+        "dietary"
+      ]
+    },
+    {
+      "pmid": "43203267",
+      "title": "Effects of taurine supplementation at different times of day on anaerobic performance, neuromuscular fatigue, and cognitive function in elite boxers: a randomized double-blind crossover study.",
+      "journal": "Journal of the International Society of Sports Nutrition",
+      "journal_issn": "1550-2783",
+      "discipline": "nutrition",
+      "date": "2026-Dec-30",
+      "authors": "Murat Ozan, Yusuf Buzdağli, Umut Yilmaz et al.",
+      "abstract": "BACKGROUND: Whether the ergogenic effect of acute taurine depends on the time of day at which it is ingested has not been tested with an explicit supplement × time-of-day design. METHODS: In a randomized, double-blind, placebo-controlled crossover trial, 20 elite male boxers completed four counterbalanced conditions in a 2 (supplement: taurine [TAU] vs. placebo [PLA]) × 2 (time of day: warm-up at 09:00 h [AM] vs. 21:00 h [PM]) design. Taurine (60 mg·kg-1 body mass) or a mass-matched aspartame placebo was ingested in identical opaque capsules 60 min before the warm-up preceding a 30-s Wingate anaerobic test (WAnT). Peak power (PP) was the pre-specified primary outcome; mean and minimum power, time to PP, rating of perceived exertion, blood lactate, countermovement jump (CMJ), Illinois agility and Stroop performance were secondary, exploratory outcomes. Data were analysed with 2 × 2 repeated-measures ANOVA and linear mixed models; CMJ and agility were analysed as pre-to-post changes. RESULTS: Taurine increased PP (main effect of supplement: F(1, 19) = 22.63, p < 0.001, ηp2 = 0.544), and PP was higher in the evening than in the morning (main effect of time of day: F(1, 19) = 5.25, p = 0.034, ηp2 = 0.216). The supplement × time-of-day interaction was not significant (F(1, 19) = 0.06, p = 0.803, ηp2 = 0.003): compared with placebo, taurine increased PP by 185 W (95% CI 82 to 288) in the morning and by 201 W (95% CI 88 to 314) in the evening. For secondary outcomes, taurine was associated with lower lactate 5 min after exercise and faster Stroop responses with fewer errors, without supplement × time-of-day interactions after correction for multiplicity; the pre-to-post change in CMJ height was not affected. Blinding was successful (Bang Blinding Index: TAU 0.15, PLA 0.03), and three mild, transient gastrointestinal complaints were reported. CONCLUSIONS: Acute taurine improved peak anaerobic power in elite boxers, but its effect did not differ between morning and evening ingestion. Because clock time rather than circadian phase was manipulated and chronotype was not assessed, these findings should be regarded as exploratory.",
+      "doi": "10.1080/15502783.2026.2779918",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43203267/",
+      "relevance": 9,
+      "matched": [
+        "fat",
+        "supplement",
+        "performance",
+        "exercise"
+      ]
+    },
+    {
+      "pmid": "43200232",
+      "title": "Translation, cultural adaptation, and psychometric evaluation of the 49-item sports nutrition knowledge instrument (49-SNKI) in Arabic-speaking athletes and recreationally active adults.",
+      "journal": "Journal of the International Society of Sports Nutrition",
+      "journal_issn": "1550-2783",
+      "discipline": "nutrition",
+      "date": "2026-Dec-30",
+      "authors": "Sundus Malaikah, Sahar Afeef",
+      "abstract": "BACKGROUND: Sports nutrition knowledge plays an important role in supporting dietary decision-making among athletes. Valid and culturally appropriate instruments are required to assess this knowledge accurately; however, such tools remain limited in Arabic-speaking populations. OBJECTIVE: To translate, culturally adapt, and validate an Arabic version of the Sports Nutrition Knowledge Instrument (49-SNKI), and to assess sports nutrition knowledge among athletes and recreationally active adults. METHODS: The 49-SNKI was translated using forward-backward procedures, reviewed by experts, and pretested through cognitive interviews. Content validity was assessed using item- and scale-level content validity indices. Internal consistency was examined via Cronbach's alpha, and Rasch analysis was used to evaluate item fit and difficulty. Construct validity was evaluated through known-groups comparisons based on known prior exercise or nutrition-related education or training. A total of 411 participants completed an online survey, including sociodemographic questions and the Arabic 49-SNKI. RESULTS: The Arabic 49-SNKI demonstrated acceptable total-score internal consistency (α = 0.761), while domain-level internal consistency was limited (α = 0.156-0.604). Rasch analysis showed acceptable fit for 48 of 49 items, with item 46 demonstrating misfit. After excluding item 46, Cronbach's alpha for the 48-SNKI score (item 46 excluded) was 0.777. Participants with prior exercise- or nutrition-related education or training scored higher than those without such background (25.0 vs 5.4; p < 0.001). The mean net 48-SNKI score (item 46 excluded) was 13.9 ± 10.8. After Holm adjustment, recreational participants scored higher in micronutrient and weight-management domains (adjusted p = 0.007 for both), while carbohydrate differences were not significant. CONCLUSION: The Arabic 49-SNKI demonstrated acceptable total-score reliability and supportive evidence of content and construct validity, although several individual domains demonstrated limited internal consistency and one item showed Rasch misfit.",
+      "doi": "10.1080/15502783.2026.2763851",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200232/",
+      "relevance": 15,
+      "matched": [
+        "nutrition",
+        "sports",
+        "athlete",
+        "nutrient",
+        "carbohydrate",
+        "diet"
+      ]
+    },
+    {
+      "pmid": "43198604",
+      "title": "Benefits and Safety of Using Prenatal Multiple Micronutrient Supplements (MMS) in Selected Health Conditions during Pregnancy: A Narrative Review.",
+      "journal": "Nutrition reviews",
+      "journal_issn": "0029-6643",
+      "discipline": "nutrition",
+      "date": "2026-Dec-16",
+      "authors": "Filomena Gomes, Ibraheem Abioye, Rina Agustina et al.",
+      "abstract": "Prenatal Multiple Micronutrient Supplements (MMS) are increasingly being introduced in low- and middle-income countries as an alternative to iron and folic acid supplementation. Programs have raised questions about MMS use among pregnant women with selected health conditions and potential interactions with commonly used medications. This narrative review was based on literature searches and consensus among the MMS Technical Advisory Group and condition-specific experts. The review assessed MMS (UNIMMAP formulation) benefits, safety, and medication co-administration considerations for pregnant women with anemia, hemoglobinopathies (sickle cell disease [SCD] and thalassemia), infectious diseases (Human Immunodeficiency Virus [HIV], malaria, tuberculosis, syphilis and helminth infections), and cardiometabolic conditions. MMS should generally be continued during treatment of diagnosed or presumed iron-deficiency anemia, while additional iron interventions are initiated. In pregnant women with SCD, MMS are likely safe and beneficial unless there is evidence of iron overload or a history of repeated blood transfusions. MMS use by pregnant women with thalassemia depends on clinical severity and risk of iron overload; it is likely beneficial in thalassemia minor but is not recommended as routine supplementation in transfusion-dependent thalassemia. In malaria-endemic areas, MMS should be provided with effective malaria control measures; temporary withholding of iron-containing supplements might be considered during malaria treatment. MMS are likely beneficial and should not be withheld from pregnant women living with HIV or tuberculosis, but mineral-containing MMS should be separated from dolutegravir or bictegravir when taken fasting, and from oral quinolones. Additional pyridoxine is needed with isoniazid-containing tuberculosis treatment. No clinically significant interactions were identified with treatments for syphilis or helminth infections. Pregnant women with hypertension, diabetes, or obesity should not be excluded from MMS programs. In the absence of extensive direct evidence, this expert-informed review provides practical guidance for safe MMS use among pregnant women with selected health conditions.",
+      "doi": "10.1093/nutrit/nuag176",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198604/",
+      "relevance": 7,
+      "matched": [
+        "nutrient",
+        "supplement",
+        "mineral"
+      ]
+    }
+  ]
+}
