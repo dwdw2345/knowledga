@@ -1,0 +1,347 @@
+{
+  "updated": "2026-12-19",
+  "articles": [
+    {
+      "pmid": "43209364",
+      "title": "Fascia Across Scales: A Multidisciplinary Perspective From the Fascia Research Society.",
+      "journal": "Clinical anatomy (New York, N.Y.)",
+      "journal_issn": "0897-3806",
+      "discipline": "anatomy",
+      "date": "2026-Dec-18",
+      "authors": "Tina Wang, Kyra De Coninck, Gabriel Venne et al.",
+      "abstract": "The definition and classification of fascia remain complicated by differences in the levels of organization and disciplinary frameworks through which connective tissues are studied. In this commentary, the Fascia Nomenclature Committee of the Fascia Research Society examines the anatomical, histological, and functional perspectives relevant to fascia terminology. We distinguish three related but non-equivalent concepts: anatomical identity, connective tissue continuity, and functional integration. Continuity between tissues does not, by itself, establish anatomical identity, just as evidence of force transmission or coordinated function does not necessarily establish a single anatomical system. Conversely, restrictive regional terminology may incompletely represent connective tissue relationships demonstrated across histological, biomechanical, developmental, and clinical levels of analysis. We propose that greater conceptual clarity requires authors to specify the level of organization and disciplinary framework in which fascia-related terminology is being used. This approach preserves established anatomical distinctions while allowing structural continuity and functional integration to be investigated without assuming that these observations are anatomically synonymous.",
+      "doi": "10.1002/ca.70267",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43209364/",
+      "relevance": 6,
+      "matched": [
+        "fascia",
+        "hip",
+        "biomechanic",
+        "anatomical"
+      ]
+    },
+    {
+      "pmid": "43204945",
+      "title": "Gastrocnemius medialis muscle-tendon function during functional power exercises in typically developing children.",
+      "journal": "Journal of biomechanics",
+      "journal_issn": "0021-9290",
+      "discipline": "anatomy",
+      "date": "2026-Dec-12",
+      "authors": "Babette Mooijekind, Suvi van Hunen, Liesbeth van Vulpen et al.",
+      "abstract": "Gait exercises, such as those prescribed to children with spastic cerebral palsy, aim to improve locomotion partially by targeting gastrocnemius medialis (GM) function. The specific mechanical stimuli experienced by the GM during these exercises remain unclear. Assessing these stimuli may provide insight into potential muscle-tendon adaptations elicited by gait exercises. This study aims to explore GM muscle-tendon function during gait exercises in typically developing (TD) children. 3D gait analysis combined with ultrasound imaging and electromyography was performed in ten TD children during a reference walking trial (WALK) and three gait exercises: walking while pulling load (PUL), uphill walking (UPH), and running (RUN). Hip, knee, and ankle angles; GM muscle-tendon unit (MTU), tendon, belly, and fascicle lengths and velocities, and GM activity were assessed. Time-normalized curves were compared between trials using statistical parametric mapping (SPM) one-way repeated-measures ANOVA, with paired SPM t-tests as post-hoc analysis. During stance in PUL, UPH, and RUN, MTU and tendon lengths were longer compared to WALK. However, fascicle length and velocity in stance remained similar to those observed during WALK, showing mainly quasi-isometric or concentric contractions in stance. GM activity was increased in PUL, UPH, and RUN compared to WALK over most of the stance phase. These findings show that gait exercise demands are accommodated by increased muscle activity and longer tendon operating lengths. Over time, these exercises are likely to enhance force-generating capacity. As no differences in fascicle length and velocity were seen, increases in fascicle length are unlikely.",
+      "doi": "10.1016/j.jbiomech.2026.113737",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43204945/",
+      "relevance": 13,
+      "matched": [
+        "muscle",
+        "tendon",
+        "exercise",
+        "hip",
+        "knee",
+        "gait"
+      ]
+    },
+    {
+      "pmid": "43204944",
+      "title": "Exploratory biomechanical subgrouping in amateur runners using hierarchical cluster analysis.",
+      "journal": "Journal of biomechanics",
+      "journal_issn": "0021-9290",
+      "discipline": "anatomy",
+      "date": "2026-Dec-16",
+      "authors": "Xinke Li, Chen Yang, Ru Feng et al.",
+      "abstract": "This study aimed to identify lower-limb biomechanical subgroups among amateur runners and examine whether subgroup was associated with running-related injury (RRI) prevalence, participant characteristics, or training characteristics. A total of 108 amateur runners, including 59 with RRI and 49 healthy runners, participated. Three-dimensional hip, knee, and ankle angles, joint moments, and ground reaction forces were recorded during the running stance phase. Principal component analysis was applied to joint-angle data, followed by hierarchical clustering. Cluster stability was assessed using the Jaccard similarity coefficient across 1,000 participant-level subsamples drawn without replacement. Statistical parametric mapping was used to compare joint angles, joint moments, and ground reaction forces between subgroups. The 116 samples were classified into two subgroups, stability analysis showed that Subgroup 1 (S1) was relatively stable, whereas Subgroup 2 (S2) showed lower membership stability. Compared with S2, S1 exhibited greater hip flexion and adduction, knee flexion, ankle eversion, and ankle external rotation angles (P ≤ 0.045), as well as greater hip internal rotation, knee adduction, and knee external rotation angles (P < 0.001). S1 also demonstrated greater hip external rotation, knee abduction, knee internal rotation, and ankle eversion moments (P ≤ 0.016) during the running stance phase. No significant between-subgroup differences were observed in ground reaction forces, RRI prevalence, demographic characteristics, or training characteristics (P ≥ 0.211). These findings suggest that the \"high-mobility, high-load\" pattern associated with S1 appears relatively stable, whereas the \"stiffer, more neutral\" pattern associated with S2 should be interpreted as a tentative trend. No significant associations were observed between subgroup and demographic characteristics, training characteristics, or RRI prevalence.",
+      "doi": "10.1016/j.jbiomech.2026.113745",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43204944/",
+      "relevance": 9,
+      "matched": [
+        "biomechanic",
+        "joint",
+        "hip",
+        "knee",
+        "ankle",
+        "injury"
+      ]
+    },
+    {
+      "pmid": "43204943",
+      "title": "Hemodynamic and thrombotic effects of distal re-entry tear number and location after TEVAR in type B aortic dissection.",
+      "journal": "Journal of biomechanics",
+      "journal_issn": "0021-9290",
+      "discipline": "anatomy",
+      "date": "2026-Dec-13",
+      "authors": "Shuhao Dai, Mingyue Lu, Xiaoyan Deng et al.",
+      "abstract": "Residual distal re-entry tears after thoracic endovascular aortic repair (TEVAR) play an important role in false lumen (FL) remodeling in type B aortic dissection (TBAD), yet their hemodynamic and thrombotic effects remain unclear. In this study, a patient-specific aortic dissection model was reconstructed from computed tomography angiography data, and seven post-TEVAR models with different distal re-entry tear configurations were established. Hemodynamic parameters, including flow velocity, wall shear stress (WSS), oscillatory shear index (OSI), and relative residence time (RRT), were analyzed, and platelet activation was assessed using activated platelet (AP) mass fraction obtained from a species transport model. The results showed that tear location strongly influenced local FL flow in single-tear models: the proximal tear produced the largest flow region, the middle tear induced the most disturbed local flow, and the distal tear created a low-shear, high-retention environment potentially favorable for thrombosis. In multi-tear models, FL perfusion became more extensive, peak velocity increased, and the shear environment became more complex, especially when tears were widely separated or all three tears were present. Multiple-tear models generally exhibited lower mean AP mass fractions than single-tear models, with the three-tear configuration showing the lowest mean AP value. Overall, the number and location of distal re-entry tears jointly influence post-TEVAR FL hemodynamics and platelet activation-related thrombogenic potential, providing biomechanical insight for distal tear management and individualized treatment planning in TBAD.",
+      "doi": "10.1016/j.jbiomech.2026.113738",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43204943/",
+      "relevance": 3,
+      "matched": [
+        "joint",
+        "biomechanic",
+        "thoracic"
+      ]
+    },
+    {
+      "pmid": "43205001",
+      "title": "Falls in older adults and the role of cerebral small vessel disease: Mechanisms, clinical implications, and future perspectives - A narrative review.",
+      "journal": "Gait & posture",
+      "journal_issn": "0966-6362",
+      "discipline": "anatomy",
+      "date": "2026-Dec-16",
+      "authors": "Malwina Kępa, Piotr Olejnik, Gabriela Drzewiec et al.",
+      "abstract": "BACKGROUND: Falls are common among older adults, particularly hospitalized patients with neurological conditions, and may lead to injury, prolonged hospitalization, and functional decline. Cerebral small vessel disease (CSVD) is increasingly associated with gait impairment, balance dysfunction, cognitive slowing, and an increased risk of falls. METHODS: This narrative review summarizes current evidence on the mechanisms, neuroimaging correlates, clinical assessment, rehabilitation, and prevention strategies relevant to the associations of CSVD and gait instability and falls. Studies directly examining associations between CSVD imaging markers and gait-, balance-, or fall-related outcomes formed the core evidence base, with relevant reviews and clinical guidelines. RESULTS: CSVD is characterized by white matter hyperintensities, lacunes, cerebral microbleeds, enlarged perivascular spaces, brain atrophy, and other imaging features recognized in STRIVE-2. These abnormalities may disrupt structural and functional connectivity across motor and cognitive networks and may thereby contribute to impaired sensorimotor integration, executive function, attention, and dual-task performance, all of which are critical components of safe ambulation. Greater CSVD burden, particularly periventricular and frontal white matter damage, is associated with slower gait, poorer balance, and increased fall risk. Hospitalized neurological patients have disproportionately high fall rates associated with acute illness, polypharmacy, delirium, and impaired mobility, while direct evidence regarding the contribution of pre-existing CSVD remains limited. Early recognition of extensive small-vessel pathology may help identify patients who could benefit from more intensive monitoring or modified rehabilitation strategies. CONCLUSIONS: CSVD may contribute to gait instability and fall risk in older adults and patients with neurological disorders. Advancing this field will require harmonized CSVD scoring, quantitative gait metrics from wearable sensors, and improved risk prediction using artificial intelligence to support personalized prevention and rehabilitation strategies.",
+      "doi": "10.1016/j.gaitpost.2026.110735",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205001/",
+      "relevance": 4,
+      "matched": [
+        "gait",
+        "rehabilitation",
+        "injury",
+        "performance"
+      ]
+    },
+    {
+      "pmid": "43209030",
+      "title": "Localising the respiratory deficit in 5XFAD mice.",
+      "journal": "The Journal of physiology",
+      "journal_issn": "0022-3751",
+      "discipline": "physiology",
+      "date": "2026-Dec-18",
+      "authors": "Ashutosh Ojha",
+      "abstract": "",
+      "doi": "10.1113/JP292866",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43209030/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43207329",
+      "title": "Change the channel: HCN channels as dynamic regulators of motoneuron excitability.",
+      "journal": "The Journal of physiology",
+      "journal_issn": "0022-3751",
+      "discipline": "physiology",
+      "date": "2026-Dec-17",
+      "authors": "Simon A Sharples, Gareth Brian Miles",
+      "abstract": "Motoneurons form the final common pathway for the generation of movement. Their intrinsic membrane properties determine how synaptic drive is translated into motor unit recruitment, repetitive firing and, ultimately, muscle force. Motoneurons innervating fast- and slow-twitch muscle fibres differ in several intrinsic properties, including recruitment threshold, firing gain and the propensity for self-sustained firing. These differences have traditionally been explained by several distinct mechanisms: cell size and passive membrane properties influence recruitment; small-conductance calcium-activated potassium (SK) channels regulate the medium after-hyperpolarization and firing gain; and persistent sodium and L-type calcium currents contribute to self-sustained firing. Here, we review a series of studies in developing mouse lumbar motoneurons that began with the observation that fast α-motoneurons acquire a hyperpolarization-activated inward current (Ih) that is active near the resting membrane potential during the third postnatal week. We subsequently demonstrated that pharmacological blockade of HCN channels reduces recruitment current and firing gain while revealing self-sustained firing in fast, but not slow, α-motoneurons. These findings suggest that the functional contribution of Ih depends not simply on current magnitude but, critically, on its availability within the voltage range over which motoneurons normally operate. We propose that developmental and neuromodulatory regulation of HCN channel gating might provide a common mechanism for adjusting recruitment, firing gain and the expression of self-sustained firing through interactions with other intrinsic membrane conductances.",
+      "doi": "10.1113/JP292691",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207329/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43207320",
+      "title": "Placental and fetal brain interfaces: How effective are they in protecting against drugs and toxins?",
+      "journal": "The Journal of physiology",
+      "journal_issn": "0022-3751",
+      "discipline": "physiology",
+      "date": "2026-Dec-17",
+      "authors": "Helen B Stolp, Amanda N Sferruzzi-Perri",
+      "abstract": "",
+      "doi": "10.1113/JP292895",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207320/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43207210",
+      "title": "There is more to the baroreflex than the carotid sinuses: Listen to the vagus nerves in heart failure.",
+      "journal": "The Journal of physiology",
+      "journal_issn": "0022-3751",
+      "discipline": "physiology",
+      "date": "2026-Dec-17",
+      "authors": "John M Karemaker",
+      "abstract": "",
+      "doi": "10.1113/JP293073",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207210/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43211137",
+      "title": "Pancreatic β-cell-specific knockout of Synaptotagmin-7 impairs insulin secretion and glucose homeostasis.",
+      "journal": "American journal of physiology. Endocrinology and metabolism",
+      "journal_issn": "0193-1849",
+      "discipline": "physiology",
+      "date": "2026-Dec-18",
+      "authors": "Breanna L Coffman, Maroof Alam, Xiaohuan Chen et al.",
+      "abstract": "Glucose-stimulated insulin release depends on elevated cytosolic Ca2+ that activates secretory granule Ca2+ sensors. Synaptotagmin-7 (SYT7) is a highly expressed secretory granule Ca2+ sensor implicated in the regulation of insulin release. However, our understanding of β-cell-specific functions of SYT7, both in vitro and in vivo, remains limited. Here, we generated the first β-cell-specific Syt7 gene deletion (β-Syt7⁻/⁻ or β-Syt7 KO) in mice and exploited co-expression of hPro-CpepSfGFP - a fluorescent proinsulin reporter processed within granules to yield human insulin and SfGFP-tagged C-peptide - to enable visualization of insulin granule exocytosis. Immunofluorescence of primary β-cells revealed that greater than half of the insulin granules co-labeled with SYT7. When imaged by real-time TIRF microscopy, β-cells lacking SYT7 exhibited subtle secretory defects upon a strong KCl-mediated depolarization, but exhibited obviously impaired secretory responses to mild depolarization, or at later times after glucose challenge - conditions when cytosolic Ca2+ elevation is only modest. Although β-Syt7 KO mice fed a normal chow diet retained normal glucose tolerance, those fed a high-fat diet developed glucose intolerance with evidence of defective 2nd-phase insulin secretion both in vitro and in vivo. These findings have important pathophysiologic implications, as impaired 2nd-phase insulin release is a phenotype associated with Type-2 diabetes.",
+      "doi": "10.1152/ajpendo.90131.2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211137/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43210406",
+      "title": "Muscle oxygen uptake kinetics are governed by a time-varying rate constant during recovery from moderate exercise.",
+      "journal": "Experimental physiology",
+      "journal_issn": "0958-0670",
+      "discipline": "physiology",
+      "date": "2026-Dec-18",
+      "authors": "Richie P Goulding, Ellen A Breedveld, Tze-Huan Lei et al.",
+      "abstract": "Skeletal muscle oxidative capacity in vivo is often assessed via muscle oxygen consumption ( m V ̇ O 2 ) off-kinetics assuming a first-order relationship. This assumption was tested by analysing the relationship between the instantaneous rate of change of m V ̇ O 2 ( dm V ̇ O 2 / d t ) against its distance from steady-state ( m V ̇ O 2 ( t ) - m V ̇ O 2 ( SS ) ). m V ̇ O 2 recovery kinetics were determined in the vastus lateralis muscle following moderate-intensity cycle ergometer exercise using the repeated occlusions method with near-infrared spectroscopy (NIRS) in 11 young endurance-trained participants under three conditions of varied oxygen availability. dm V ̇ O 2 / d t vs. m V ̇ O 2 ( t ) - m V ̇ O 2 ( SS ) relationships were analysed using single- and double-linear models, and an effective rate constant (kEFF) was calculated as the negative of the slope from the origin to each instantaneous dm V ̇ O 2 / d t value. Skeletal muscle oxidative capacity was determined ex vivo from a vastus lateralis muscle biopsy using high-resolution respirometry. To confirm generality, the analysis was repeated across human Fick data and in silico simulations. The dm V ̇ O 2 / d t - m V ̇ O 2 ( t ) - m V ̇ O 2 ( SS ) relationships in the NIRS data were better fit by a double-linear than a single-linear function in all analysable datasets across the three conditions (condition-mean ΔAkaike's information criterion (corrected): 63-109, favouring the double-linear model). kEFF declined progressively with time across all conditions. These results were consistent across digitized direct human Fick data and in silico simulations. Maximal ex vivo oxidative phosphorylation (OXPHOS) capacity was not correlated with the exponential recovery rate constant k (r = -0.047, P = 0.90), nor with any parameter related to the double-linear fitting or kEFF. In conclusion, the m V ̇ O 2 off-kinetics in human skeletal muscle are not described by a single, time-invariant rate constant, complicating their association with OXPHOS capacity.",
+      "doi": "10.1113/EP094365",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210406/",
+      "relevance": 13,
+      "matched": [
+        "exercise",
+        "recovery",
+        "oxygen",
+        "endurance"
+      ]
+    },
+    {
+      "pmid": "43209097",
+      "title": "Predictors of Therapy Intensity in Skilled Nursing Facilities After Medicare Payment Reform and During The COVID-19 Pandemic: A Machine Learning Analysis.",
+      "journal": "Physical therapy",
+      "journal_issn": "0031-9023",
+      "discipline": "fascia",
+      "date": "2026-Dec-17",
+      "authors": "Rachel Prusynski, Harsha Amaravadi, Tracy M Mroz et al.",
+      "abstract": "IMPORTANCE: To encourage patient-centered care over reimbursement-driven rehabilitation provision, Medicare's Patient-Driven Payment Model (PDPM) eliminated direct links between therapy minutes and skilled nursing facility (SNF) reimbursement. However, it is unclear whether, consistent with the policy's goal, patient characteristics were the primary determinant of therapy provision after PDPM implementation. OBJECTIVE: The objective was to quantify the contribution of facility versus patient characteristics to therapy provision among Medicare fee-for-service beneficiaries in SNFs after PDPM and during COVID-19, and to identify and rank individual predictors. DESIGN: This study was a cross-sectional secondary analysis using random forest regression with permutation importance and Shapley Additive Explanation (SHAP) values. SETTING: Data were included from 14,817 SNFs. PARTICIPANTS: Participants included 1,661,789 post-acute SNF stays (October 2019-September 2021). EXPOSURE: Predictor variables included patient clinical and demographic characteristics, facility characteristics, and pandemic-related factors. OUTCOMES: The outcome was therapy intensity, defined as total physical, occupational, and speech therapy minutes per day of the SNF stay. RESULTS: Mean therapy intensity was 57.6 (SD = 30.0) minutes per day. Adding facility and geographic characteristics to patient characteristics raised variance explained from 20.7% to 26.2%, but by only 1.6 percentage points in facilities the model had not seen. Between-facility differences accounted for 22% of total variance. The pandemic period predicted lower therapy intensity. Facility payer mix was the facility characteristic most strongly associated with therapy intensity: higher Medicare share was associated with more therapy, higher Medicaid share with less. The relationship between functional status and therapy intensity was nonlinear, peaking for moderate impairment. Long-term nursing home residence and dual eligibility were associated with lower predicted therapy intensity. CONCLUSIONS: During the first 2 years of PDPM, which overlapped with the COVID-19 pandemic, facility characteristics and pandemic-related factors predicted therapy intensity beyond patient clinical characteristics. RELEVANCE: Under PDPM and during the pandemic, factors other than patient need continued to predict therapy provision. Addressing disparities in therapy provision will require attention to facility factors.",
+      "doi": "10.1093/ptj/pzag139",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43209097/",
+      "relevance": 1,
+      "matched": [
+        "rehabilitation"
+      ]
+    },
+    {
+      "pmid": "43205071",
+      "title": "Beyond lipids: unraveling the gut-heart connection in walnut consumption.",
+      "journal": "The American journal of clinical nutrition",
+      "journal_issn": "0002-9165",
+      "discipline": "nutrition",
+      "date": "2026-Dec-11",
+      "authors": "Stephanie M Lopez-Neyman",
+      "abstract": "",
+      "doi": "10.1016/j.ajcnut.2026.101639",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205071/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43205872",
+      "title": "Unique Considerations Regarding Systematic Reviews in the Field of Nutrition.",
+      "journal": "The Journal of nutrition",
+      "journal_issn": "0022-3166",
+      "discipline": "nutrition",
+      "date": "2026-Dec-17",
+      "authors": "Alice H Lichtenstein, Ethan M Balk",
+      "abstract": "",
+      "doi": "10.1016/j.tjnut.2026.101987",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205872/",
+      "relevance": 2,
+      "matched": [
+        "nutrition"
+      ]
+    },
+    {
+      "pmid": "43210702",
+      "title": "Water intake, nutritional intake, and body composition in Portuguese athletes.",
+      "journal": "Journal of the International Society of Sports Nutrition",
+      "journal_issn": "1550-2783",
+      "discipline": "nutrition",
+      "date": "2026-Dec-30",
+      "authors": "Joana Cruchinho, João Sebastião, Catarina L Nunes et al.",
+      "abstract": "BACKGROUND: Evidence suggests a positive relationship between water intake and healthier dietary patterns, including macro- and micronutrient intake, in the general population. Additionally, water intake seems to play a key role in body weight regulation. However, research on this matter in athletic populations remains scarce. This study aims to compare daily energy, macro- and micronutrients intake, and body composition among Portuguese athletes with different water intake levels and to explore whether nutritional intake is associated with water intake. Additionally, it investigates whether athletes from different sports categories have different hydration habits. METHODS: This sub-analysis (n = 107) of a longitudinal observational study involving 276 athletes stratified participants into two groups based on daily water intake: low drinkers (≤35 mL/kg/day; n = 63) and high drinkers (≥40 mL/kg/day; n = 44). Athletes under 18 years were excluded. Body composition was assessed using dual-energy X-ray absorptiometry. A 7-day food record was used to evaluate nutritional intake. Statistical analyses included t-tests and Kruskal‒Wallis tests, Pearson correlations, and principal component analysis. RESULTS: High drinkers reported higher energy (p = 0.006), carbohydrate (p < 0.001), and sugar (p = 0.001) intake than Low Drinkers, while Low Drinkers showed higher lipid intake (p = 0.017). Water intake was positively associated with energy (r = 0.210, p = 0.030), carbohydrate (r = 0.298, p = 0.002), sugar (r = 0.249, p = 0.010), and vitamin C (r = 0.230, p = 0.017) intake. After adjusting for sex and fat-free mass percentage, an inverse association emerged between water and lipid intake (r = -0.259, p = 0.007), while the other relationships did not remain significant. No differences in body composition were observed between high- and low-drinkers. Similarly, no differences in water intake between athletes from distinct sports categories were found. Principal component analysis revealed two distinct profiles, contrasting energy, carbohydrate, and sugar intake with lipid intake. CONCLUSIONS: This study underscores correlates of adequate hydration in athletes, emphasizing its association with potential dietary patterns more aligned with sports nutrition recommendations. Future studies are required to address our limitations and corroborate our findings.",
+      "doi": "10.1080/15502783.2026.2714116",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210702/",
+      "relevance": 18,
+      "matched": [
+        "nutrition",
+        "body composition",
+        "athlete",
+        "nutrient",
+        "carbohydrate",
+        "fat"
+      ]
+    },
+    {
+      "pmid": "43209256",
+      "title": "Effects of higher-carbohydrate feeding on high-speed running and sprint output during a pre-season training microcycle in professional male footballers: a single-blind, placebo-controlled, randomized crossover trial.",
+      "journal": "Journal of the International Society of Sports Nutrition",
+      "journal_issn": "1550-2783",
+      "discipline": "nutrition",
+      "date": "2026-Dec-30",
+      "authors": "Philip Ljung, Dan Fransson, Stefan Pettersson",
+      "abstract": "BACKGROUND: Carbohydrate availability is considered important for high-intensity football performance, yet professional players often report intakes below current sport nutrition recommendations. We examined whether adding carbohydrate energy on training days altered external training output, neuromuscular function and perceptual responses. METHODS: Seventeen professional male outfield players (age 25.3 ± 3.2 years, height 186.1 ± 7.6 cm, body mass 83.7 ± 7.9 kg) were enrolled in a single-blind, placebo-controlled, randomized crossover trial across two consecutive pre-season training periods (9 and 7 days) without washout; 15 completed both periods. Both conditions prescribed a food-based diet targeting 4 g carbohydrate·kg-1·day-1; on training days, study beverages added 3 g carbohydrate·kg-1 in the high-carbohydrate condition (H-CHO; prescribed 7 g·kg-1) or a matched placebo in the moderate-carbohydrate condition (M-CHO; 4 g·kg-1·day-1). External training output (GPS, every session), countermovement jump (CMJ; six assessments), session rating of perceived exertion (sRPE), perceived recovery status (PRS), and a daily readiness index were recorded throughout. Data were analyzed using linear mixed models, with high-speed running (HSR) distance, sprint distance and number of sprints as registered primary outcomes; HSR distance was designated post hoc as the principal outcome. RESULTS: Verified supplementary carbohydrate intake in H-CHO averaged 2.6 g·kg-1 per training day (1.6 g·kg-1·day-1 over the whole period). Estimates for all three high-speed running outcomes favored H-CHO: HSR distance (>19.8 km·h-1) was 35 m higher per session (95% CI: -7 to 78 m; p = 0.101), sprint distance (>25.2 km·h-1) 12.0 m higher (95% CI: 2.2 to 21.8 m; p = 0.017), and number of sprints 0.99 higher per session (95% CI: 0.26 to 1.72; p = 0.009), with the direction of all three estimates unchanged across sensitivity analyses. In exploratory analyses, total distance, high metabolic load distance, player load and deceleration distance were also higher in H-CHO, whereas acceleration variables, number of decelerations, CMJ performance, sRPE, PRS, and readiness showed no clear differences between conditions. CONCLUSIONS: Adding carbohydrate energy on training days (prescribed 7 vs. 4 g carbohydrate·kg-1) was associated with estimates favoring H-CHO for high-speed running outcomes, most clearly for sprint distance and number of sprints (mainly in period 2; the 95% CI for HSR distance included zero), during a pre-season training microcycle, without clear differences in neuromuscular function or perceptual responses. These findings suggest that additional carbohydrate on training days may help players sustain high-speed output during training; because both carbohydrate and energy intake increased, isocaloric trials are needed to isolate the role of carbohydrate and to test transfer to match performance.",
+      "doi": "10.1080/15502783.2026.2780794",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43209256/",
+      "relevance": 12,
+      "matched": [
+        "carbohydrate",
+        "training",
+        "nutrition",
+        "diet",
+        "energy intake",
+        "supplement"
+      ]
+    },
+    {
+      "pmid": "43207381",
+      "title": "Predictors of mother-child malnutrition profiles in the Brazilian Amazon during the first 2 years of life.",
+      "journal": "The British journal of nutrition",
+      "journal_issn": "0007-1145",
+      "discipline": "nutrition",
+      "date": "2026-Dec-18",
+      "authors": "Caroline Z Rodrigues, Hugo Cogo-Moreira, Ana Alice A Damasceno et al.",
+      "abstract": "Anthropometric and biochemical profiling of the double burden of malnutrition remains scarce in low-resource settings, particularly using longitudinal data. We used latent profile analysis to identify distinct mother-child malnutrition profiles in a population-based birth cohort in the Brazilian Amazon (n=854 dyads). Profiles were derived from maternal body mass index (BMI) and child height-for-age (HAZ), BMI-for-age (BAZ), hemoglobin, ferritin, and vitamin A concentrations, all measured at the 24-month follow-up and treated as continuous indicators. Predictors of profile membership were examined using multinomial regression with the three-step approach. Three profiles were identified: (1) lower child ferritin and hemoglobin, with elevated maternal BMI (n=40; 5%; child hemoglobin: 10.97 g/dL, 95%CI: 10.27, 11.67; ferritin: 7.71 μg/L, 95%CI: 5.66, 10.49; maternal BMI: 26.56 kg/m2, 95%CI: 24.28, 28.84); (2) reference dyads (n=728; 85%, characterized by comparatively favorable nutritional indicators); and (3) high maternal BMI and child BAZ (n=86; 10%; maternal BMI: 28.38 kg/m2, 95%CI: 26.37, 30.39; child BAZ: 1.98, 95%CI: 1.49, 2.47). Higher maternal schooling was associated with lower odds of profile 1 membership (OR=0.88; 95%CI: 0.80, 0.96) and higher odds for profile 3 (OR=1.14; 95%CI: 1.01, 1.29). Adequate pre-pregnancy BMI was associated with lower odds of profile 3 membership (OR=0.27; 95%CI: 0.14, 0.54), whereas higher birth weight (OR=1.86; 95%CI: 1.17, 2.97) and bottle-feeding at 12 months (OR=3.70; 95%CI: 1.46, 9.40) were associated with higher odds. Distinct mother-child malnutrition profiles reflected the coexistence of elevated BMI and child micronutrient deficiencies, associated with maternal, perinatal, and infant feeding characteristics. These findings may inform targeted interventions addressing malnutrition.",
+      "doi": "10.1017/S0007114526110083",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207381/",
+      "relevance": 5,
+      "matched": [
+        "nutrition",
+        "nutrient",
+        "vitamin"
+      ]
+    },
+    {
+      "pmid": "43207353",
+      "title": "Studying multiple health behaviours in older adults using a measurement burst design: protocol, feasibility, compliance, behavioural patterns and lessons learned - ADDENDUM.",
+      "journal": "The British journal of nutrition",
+      "journal_issn": "0007-1145",
+      "discipline": "nutrition",
+      "date": "2026-Dec-18",
+      "authors": "Kim Cnudde, Laura Maenhout, Femke De Backere et al.",
+      "abstract": "",
+      "doi": "10.1017/S0007114526109738",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207353/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43207350",
+      "title": "Effects of dietary nitrate and vitamin C co-supplementation on blood pressure and endothelial function in individuals with overweight and obesity: a randomised crossover double-blind study.",
+      "journal": "The British journal of nutrition",
+      "journal_issn": "0007-1145",
+      "discipline": "nutrition",
+      "date": "2026-Dec-18",
+      "authors": "Eazaz Lbban, Aline Nixon, Mia Keeton et al.",
+      "abstract": "Elevated blood pressure remains a significant cardiovascular risk factor. Inorganic nitrate (NO₃⁻) and vitamin C supplementation have independently shown promise in improving cardiovascular outcomes. This study aimed to investigate whether co-supplementation of inorganic NO₃⁻ and vitamin C improves blood pressure and endothelial function in individuals with overweight and obesity. Fifteen participants (13 women, 2 men; age 54·6 ± 6·2 years; BMI 33·9 ± 4·9 kg/m2) completed three 3-d interventions in a randomised, double-blind, placebo-controlled crossover design: (1) NO₃⁻-rich beetroot juice (800 mg/d) plus vitamin C (1000 mg/d) (N + VC); (2) NO₃⁻-rich beetroot juice plus placebo (N); and (3) NO₃⁻-depleted beetroot juice plus placebo (CON; control). Resting blood pressure (laboratory- and home-based) showed no significant changes across interventions. Flow-mediated vasodilation improved in N + VC, but not N, when compared with CON (mean difference (95 % CI): 5·01 (1·41-8·61) %, P = 0·001). Heart rate increased in N compared with N + VC (mean difference (95 % CI): 6·3 (1·6-10·9) bpm, P = 0·011), but not in CON. Both N and N + VC significantly increased salivary nitrite (NO₂⁻) and NO₃⁻ and urinary NO₃⁻ compared with CON. Urinary vitamin C increased only in N + VC (P = 0·011). Three-day co-supplementation of dietary NO₃⁻ and vitamin C significantly improved endothelial function but not resting blood pressure in middle-aged and older individuals with overweight and obesity. As this study did not include a vitamin C-only condition, whether this effect is synergistic or driven by vitamin C alone remains unclear. Further studies are needed to confirm the mechanism and therapeutic potential.",
+      "doi": "10.1017/S0007114526109763",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207350/",
+      "relevance": 12,
+      "matched": [
+        "diet",
+        "dietary",
+        "supplement",
+        "vitamin"
+      ]
+    },
+    {
+      "pmid": "43205445",
+      "title": "Response to the Letter to the Editor: A Reference-Negative Nutrition Screen Does Not Establish an Unnecessary Referral.",
+      "journal": "Nutrition reviews",
+      "journal_issn": "0029-6643",
+      "discipline": "nutrition",
+      "date": "2026-Dec-17",
+      "authors": "Melda Kangalgil Tekin, Buket Meral, Ebru Küçük Erdöl",
+      "abstract": "",
+      "doi": "10.1093/nutrit/nuag196",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205445/",
+      "relevance": 2,
+      "matched": [
+        "nutrition"
+      ]
+    }
+  ]
+}
