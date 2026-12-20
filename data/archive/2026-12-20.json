@@ -1,0 +1,180 @@
+{
+  "updated": "2026-12-20",
+  "articles": [
+    {
+      "pmid": "43211510",
+      "title": "Evaluation of joint space distance distributions in thumb carpometacarpal osteoarthritis using CT-based three-dimensional models.",
+      "journal": "Journal of biomechanics",
+      "journal_issn": "0021-9290",
+      "discipline": "anatomy",
+      "date": "2026-Dec-17",
+      "authors": "Kazuma Tatsumi, Masahiro Higuchi, Kaoru Tada et al.",
+      "abstract": "Quantitative assessment of joint space distance may help characterize structural differences in thumb carpometacarpal (CMC) osteoarthritis (OA). However, differences in joint space distance distributions across Eaton stages and posture-dependent changes in proximity patterns remain incompletely understood. This study evaluated joint space distance distributions in the CMC joint using CT-based three-dimensional bone models. Patients with Eaton stage I-IV OA were scanned in a resting thumb position to assess stage-related differences. Healthy participants and patients with late-stage OA were also scanned in eight static thumb positions to compare posture-dependent proximity patterns. Three-dimensional models of the first metacarpal and trapezium were reconstructed from CT images. The nearest-neighbor distance between triangular element centroids on the opposing articular surfaces was calculated as the joint space distance. Distances from 0 to 3 mm were divided into 0.5-mm bins, and the surface area within each bin was calculated. Proximity area was defined as the region with a joint space distance < 1 mm, and its spatial distribution was evaluated using a nine-region articular surface scheme. At higher Eaton stages, normalized distributions tended to peak at shorter distances, and the 0.5-1.0 mm area was larger. Across eight thumb positions, late-stage OA showed larger proximity areas than healthy joints. In healthy joints, proximity regions shifted with thumb posture, whereas in OA they were concentrated on the volar first metacarpal and central trapezium. These findings suggest that joint space distance distributions and spatial proximity patterns may provide quantitative metrics for characterizing structural differences in thumb CMC OA.",
+      "doi": "10.1016/j.jbiomech.2026.113746",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211510/",
+      "relevance": 5,
+      "matched": [
+        "joint",
+        "bone",
+        "posture"
+      ]
+    },
+    {
+      "pmid": "43211509",
+      "title": "Statistical Parametric Mapping analysis of knee torque and rectus femoris electromyography during repeated isokinetic contractions in healthy women: A cross-sectional observational pilot study.",
+      "journal": "Journal of biomechanics",
+      "journal_issn": "0021-9290",
+      "discipline": "anatomy",
+      "date": "2026-Dec-16",
+      "authors": "Luiz Henrique Cabral Duarte, Larissa Sinhorim, Graziela Morgana Silva Tavares et al.",
+      "abstract": "Isokinetic dynamometry and surface electromyography are commonly used to quantify neuromuscular performance, yet analyses are typically restricted to discrete variables such as peak torque and root mean square (RMS) amplitude, potentially overlooking important waveform-dependent adaptations. This study investigated whether full-waveform analysis using one-dimensional Statistical Parametric Mapping (SPM1d) could identify torque and electromyographic variations across limbs, velocities and repeated contractions that are not captured by conventional discrete metrics. Eleven healthy women (18-44 years) were evaluated using the isokinetic dynamometer Biodex System 4 Pro and the TeleMyo Direct Transmission System electromyograph simultaneously during concentric knee extension and flexion tests at 60° and 180° per second. Raw data from both devices were synchronized and processed using Python routines. Statistical analyses were performed in Jamovi 2.3.28 and via a Python-based SPM1d implementation. No significant differences were found when comparing torque and rectus femoris electrical activity signals between lower limbs. When comparing the velocities of 60°/s and 180°/s, significant differences in knee extension and flexion torques were observed, especially around peak torque regions. When comparing the five repetitions of the movement, significant differences were also observed in peak extension and flexion torques in both limbs, but mainly in the left lower limb. Healthy women exhibited symmetrical torque production between limbs. However, different velocities and the five repetitions of the movement showed significant variations. Lower velocities favored higher torque peaks, while repeated efforts reduced this capacity. This variability was not associated with rectus femoris activity, which remained without significant changes. Furthermore, the concentration of significant differences around peak torque regions suggests that analyses based exclusively on discrete variables may overlook relevant waveform characteristics, supporting the added value of SPM1d for evaluating neuromuscular performance in healthy women.",
+      "doi": "10.1016/j.jbiomech.2026.113743",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211509/",
+      "relevance": 8,
+      "matched": [
+        "knee",
+        "kinetic",
+        "muscular",
+        "performance"
+      ]
+    },
+    {
+      "pmid": "43212803",
+      "title": "Sex Differences in the Role of Telomere Length and Vascular Aging.",
+      "journal": "Journal of applied physiology (Bethesda, Md. : 1985)",
+      "journal_issn": "8750-7587",
+      "discipline": "physiology",
+      "date": "2026-Dec-18",
+      "authors": "Mackenzie N Kehmeier, Lyndsey DuBose, Matthew Babcock et al.",
+      "abstract": "Vascular aging, characterized by endothelial dysfunction and increased carotid artery intima-media thickness (IMT), is associated with an increased cardiovascular disease (CVD) risk. Telomeres, protective DNA caps at the ends of chromosomes, play a critical role in cellular aging and vascular health. Shortened leukocyte telomere length (LTL) is associated with vascular aging and increased CVD risk. Because women have longer LTL than men, a difference partly attributed to sex hormones, we investigated sex differences in the relation between LTL and vascular aging, while accounting for menopausal status in women. Endothelial function (brachial artery flow-mediated dilation [FMD]), carotid IMT (ultrasound), and LTL (quantitative real-time PCR) were measured in healthy young men (n=20, 30±4y) and women (premenopausal; n=19, 30±6y), and middle-age/older men (n=36, 61±7y) and women (n=47, 55±5y) (n= 24 perimenopausal; and n= 23 postmenopausal). In the pooled cohort, women had higher FMD (p<0.001), lower IMT (p=0.01), and tended to have longer LTL than men (p=0.06). When examining sex differences by age group, women still had higher FMD than men in both age groups; sex differences in IMT and LTL were present only in middle-age/older (p<0.0001). Excluding perimenopausal women abolished sex differences in FMD and IMT in middle-age/older. LTL was weakly correlated with FMD (r=0.18, p=0.05) and IMT (r=-0.28, p=0.002), driven by associations in women (r=0.22, p=0.07; r=-0.36, p=0.004, respectively) and not men (r=0.05, p=0.73; r=-0.18, p=0.18, respectively). Telomeres may play a greater role in women's vascular aging than in men. This highlights that mechanisms linking cellular aging and vascular health may operate differently between sexes and with aging.",
+      "doi": "10.1152/japplphysiol.90246.2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212803/",
+      "relevance": 1,
+      "matched": [
+        "hormone"
+      ]
+    },
+    {
+      "pmid": "43212386",
+      "title": "Injury Epidemiology Across the Irish Rugby Football Union: A Six-Season Multi-site Cohort Study in Men's Professional Rugby.",
+      "journal": "Sports medicine (Auckland, N.Z.)",
+      "journal_issn": "0112-1642",
+      "discipline": "physiology",
+      "date": "2026-Dec-18",
+      "authors": "Joseph W Shaw, Mairead Liston, Nicol van Dyk et al.",
+      "abstract": "BACKGROUND: Comprehensive multi-team epidemiological research is needed to better understand injury patterns in rugby union. To date, research has predominantly focused on match-play, with comparatively limited data describing training-related injuries across both club and international settings. OBJECTIVE: We aimed to investigate the epidemiology of injuries across the Irish Rugby Football Union. METHODS: In a six-season multi-site cohort study, medical staff from the Irish men's national team and the four Irish professional men's club teams recorded all injuries occurring during training and match-play, including details around the diagnosis, nature and time loss. RESULTS: In total, 6526 injuries (2815 time-loss injuries) were recorded. Time-loss incidence rates for match-play and training, respectively, were 88.5 (95% confidence interval [CI] 79.3-92.2) and 6.6 (95% CI 5.8-6.9) injuries per 1000 h for provincial teams, and 134.0 (95% CI 107.6-151.4) and 6.8 (95% CI 4.9-7.9) injuries per 1000 h for the national team. The mean severity for match-play and training injuries, respectively, was 24.7 (95% CI 22.8-26.9) and 22.4 (95% CI 20.3-24.5) days for provincial team injuries, and 18.9 (95% CI 15.6-25.2) and 20.8 (95% CI 16.4-27.0) days for national team injuries. The greatest injury burden resulted from hamstring strains (44.0 [95% CI 34.2-55.8] days lost per 1000 h), followed by concussions (33.6 [95% CI 26.4-42.0] days lost per 1000 h) and acute anterior cruciate ligament injuries (33.3 [95% CI 17.6-53.0] days lost per 1000 h). The tackle event accounted for 23.4% of time-loss injuries (tackling, 12.1%; tackled, 11.3%), whilst 25.1% were running related. CONCLUSIONS: Whilst match-play injury incidence was consistent with previous research, training incidence was notably higher. International match-play demonstrated a ~ 1.5 times greater injury incidence than professional club match-play; however, similar injury burdens were observed. The inclusion of robust training data highlights the considerable injury burden resulting from lower limb muscle injuries, which are less prominent in match-play alone, and, along with knee ligament and concussion injuries, are key targets for injury prevention interventions.",
+      "doi": "10.1007/s40279-026-02609-y",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212386/",
+      "relevance": 5,
+      "matched": [
+        "injury",
+        "training"
+      ]
+    },
+    {
+      "pmid": "43211735",
+      "title": "Colon-targeted vitamin B2 as a functional modulator of the human gut microbiome: a 12-week, double-blind, randomized, placebo-controlled trial involving 348 participants.",
+      "journal": "The American journal of clinical nutrition",
+      "journal_issn": "0002-9165",
+      "discipline": "nutrition",
+      "date": "2026-Dec-18",
+      "authors": "Robert E Steinert, Wilbert Sybesma, Ali May et al.",
+      "abstract": "BACKGROUND: Vitamin B2 (riboflavin) is a key metabolic cofactors that may modulate gut microbial ecology, but conventional supplements are absorbed primarily in the proximal gastrointestinal (GI) tract, limiting colonic exposure. OBJECTIVE: We assessed whether colon-targeted vitamin B2 modulates gut microbial composition and function and affects host health in healthy older adults. METHODS: In this randomized, double-blind, placebo-controlled trial (N=348; 50-70 y), participants received colon-targeted vitamin B2 (1.4, 10, 75 mg/day) or placebo for 12 weeks. The primary endpoint was change in relative taxa abundance at 4 and 12 weeks. Secondary endpoints included microbial diversity, fecal SCFAs and pH, biomarkers of inflammation, oxidative stress and microbial translocation as well as GI symptoms, quality-of-life, and plasma riboflavin. Exploratory analyses assessed microbiome function and ecological organization. RESULTS: Compared with placebo, colon-targeted vitamin B2 altered the relative abundance of several microbial taxa, with significant effects observed predominantly at 10 and 75 mg at 4 and 12 weeks (padjusted ≤0.05). Members of the Allochristensenella lineage showed the most pronounced and consistent increases (padjusted ≤0.001) alongside additional taxonomic shifts compared to baseline including enrichment of Lachnospiraceae-associated taxa (padjusted ≤0.05). The 75 mg dose increased fecal butyrate at week 4 compared with placebo (padjusted≤0.05) whereas microbial diversity was unchanged. Exploratory analyses identified additional within group, dose- and time-specific, changes in microbial functions and ecological features (KEGG pathways, network resilience, keystone taxa, padjusted ≤0.05). The intervention was safe and well tolerated, with no between-group differences for clinical, inflammatory, oxidative stress, or GI outcomes. CONCLUSION: Colon-targeted vitamin B2 modulates gut microbial composition, particularly at the higher doses, with transiently increased fecal butyrate. Exploratory analyses suggest additional beneficial effects on microbial function and ecological organization. Further studies should define dose- and time-specific responses, steady-state dynamics, and host health benefits to establish colon-targeted micronutrients as an innovative strategy for gut microbiome modulation. The full protocol can be accessed at https://clinicaltrials.gov/search?term=NCT05803811&viewType=Card (ID:NCT05803811, registration date 2023-02-16).",
+      "doi": "10.1016/j.ajcnut.2026.101685",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211735/",
+      "relevance": 5,
+      "matched": [
+        "vitamin",
+        "nutrient",
+        "supplement"
+      ]
+    },
+    {
+      "pmid": "43211734",
+      "title": "Serum Folate Concentrations in Females and Males, Prolonged Time to Pregnancy and Risk of Miscarriage: A Prospective Cohort Study.",
+      "journal": "The American journal of clinical nutrition",
+      "journal_issn": "0002-9165",
+      "discipline": "nutrition",
+      "date": "2026-Dec-18",
+      "authors": "Charlotte P van Brienen, Aline J Boxem, Morena Martinez Mayans et al.",
+      "abstract": "BACKGROUND: Optimal folate concentrations are critical for early fetal development and may affect fertility and miscarriage risk. OBJECTIVE: To assess the associations of preconception and early-pregnancy serum folate concentrations in both females and males with infertility and miscarriage risk. METHODS: Population-based prospective cohort study among 3,604 females and their partners from the preconception and early pregnancy period onwards in the Netherlands. Serum folate concentrations were measured in the preconception period or early pregnancy among females and males and were analysed continuously and in study population percentile categories: low (<25th percentile), normal (25th-75th percentile), and high (>75th percentile). Outcomes were fecundability, defined as the probability of conceiving within 1 month; infertility, defined as time to pregnancy or duration of actively pursuing pregnancy more than 12 months or use of assisted reproductive technology; and miscarriage, defined as pregnancy loss before 22 weeks of gestation. Associations were assessed using Cox proportional hazards and logistic regression models. RESULTS: In total, 17.6% of the population was infertile and 11.3% of all recognized pregnancies led to a miscarriage. A 1-standard-deviation increase in serum folate concentration tended to be associated with increased fecundability for females (Adjusted Fecundability Ratio [aFR] 1.09; 95% CI: 1.00, 1.19). As compared to early-pregnancy normal folate concentrations, low folate concentrations among females, but not among males, were associated with higher odds of miscarriage ((adjusted odds ratio) aOR, 1.59, 95% CI, 1.13, 2.24). CONCLUSIONS: The lack of folic acid supplementation and low serum folate concentrations among females during the preconception and early-pregnancy periods are associated with an increased risk of infertility and miscarriage. Optimizing folate concentrations in both females and males from the preconception period onward may be an important strategy to improve fertility outcomes.",
+      "doi": "10.1016/j.ajcnut.2026.101678",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211734/",
+      "relevance": 1,
+      "matched": [
+        "supplement"
+      ]
+    },
+    {
+      "pmid": "43211733",
+      "title": "UPFinder-beta, a large language model to automatically classify food processing levels and identify ultra-processed foods in NHANES according to the Nova framework: a cross-sectional validation study.",
+      "journal": "The American journal of clinical nutrition",
+      "journal_issn": "0002-9165",
+      "discipline": "nutrition",
+      "date": "2026-Dec-18",
+      "authors": "Guanghao Qi, Casey M Rebholz, Hyunju Kim",
+      "abstract": "BACKGROUND: The Nova framework is widely used to assign foods by processing levels. However, classification of foods is labor-intensive and time-consuming. Large language models (LLMs) might help expedite classification. OBJECTIVES: In a cross-sectional validation study, we developed and evaluated UPFinder-beta ('UPFinder'), a LLM-based program that automatically determines processing levels, and 18 subgroups within ultra-processed foods (UPF) in 24-hour dietary recalls in the National Health and Nutrition Examination Survey (NHANES). METHODS: All foods reported in two NHANES cycles(2013-2014; 2021-2023) were manually classified according to Nova. Llama-3.2-1B model was used as the base model and fine-tuned using these two cycles individually and combined. We calculated in-cycle (e.g., 80%/20% of training and test data sets in 2013-2014 cycle) and cross-cycle (e.g., trained in 2013-2014, and tested in 2021-2023) prediction accuracies. We used UPFinder to automatically assign Nova categories in the two cycles in between (2015-2016, 2017-2020). We evaluated the associations between per 10% higher energy from UPF and five prevalent cardiometabolic conditions using logistic regression in the four pooled cycles (2013 to 2023) and in the two manually-labeled cycles (2013-2014; 2021-2023). RESULTS: Relative to manual classification, UPFinder's overall accuracy in assigning Nova categories ranged from 94.4 to 97.9% across in-cycle and cross-cycle prediction. In-cycle and cross-cycle accuracy for UPF was excellent (range: 91.5 to 96.2%). Each 10% higher energy from UPF was associated with greater odds of obesity, metabolic syndrome, hypertension, diabetes, but not chronic kidney disease in the four pooled cycles and in the two manually-labeled cycles at the false discovery rate <0.05. We identified 13 UPF subgroup- disease associations in the four pooled cycles, of which six were associated with obesity. Only one UPF subgroup-disease association was identified in the two manually-labeled cycles. CONCLUSIONS: UPFinder is a powerful approach that determines processing levels in 24-hour dietary recalls. UPFinder may accelerate numerous research efforts involving UPF.",
+      "doi": "10.1016/j.ajcnut.2026.101679",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211733/",
+      "relevance": 7,
+      "matched": [
+        "food",
+        "nutrition",
+        "diet",
+        "dietary",
+        "training"
+      ]
+    },
+    {
+      "pmid": "43211732",
+      "title": "Optimal pregnancy weight gain ranges in pregnancies with underweight, normal weight and overweight: a population-based Swedish cohort study.",
+      "journal": "The American journal of clinical nutrition",
+      "journal_issn": "0002-9165",
+      "discipline": "nutrition",
+      "date": "2026-Dec-18",
+      "authors": "Lisa M Bodnar, Jennifer A Hutcheon, Olof Stephansson et al.",
+      "abstract": "BACKGROUND: The 2009 Institute of Medicine (IOM) pregnancy weight gain guidelines were developed without data on important health outcomes that recently have been linked with high pregnancy weight gain. OBJECTIVE: The aim of this study was to determine the range of pregnancy weight gain that minimizes risks of a weighted composite of ten maternal and child health outcomes among women with underweight, normal weight, and overweight. METHODS: We derived the Stockholm-Gotland Perinatal Cohort by identifying individuals with early-pregnancy underweight, normal weight, or overweight who delivered in 2008-2015 from linked electronic medical record data (n=164,772). We linked their pregnancy records with Swedish national health care registers up to 2019. We used Poisson regression to associate pregnancy weight gain z-score with a composite outcome of stillbirth, infant death, large- and small-for-gestational-age birth, preterm birth, unplanned Cesarean delivery, gestational diabetes, pre-eclampsia, excess postpartum weight retention, and maternal cardiometabolic disease, weighted to account for event severity. We calculated rate ratios for the composite adverse outcome along the weight gain z-score continuum, compared with the weight gain z-score with the lowest risk. RESULTS: The lowest risks for women with underweight, normal weight, and overweight were at pregnancy weight gain z-scores of 0.5 (equivalent to 15.8kg at 40 weeks), -0.4 (12.4kg), and -0.9 (9.0kg), respectively. The weight gain ranges associated with ≤10% increased risk compared with the nadir were 14.0-18.3kg for underweight, 9.0-16.6kg for normal weight, and 4.8-12kg for overweight. For all BMI groups, the upper bounds were similar to IOM recommendations. The lower bounds were meaningfully lower for women with normal weight and overweight, although slightly higher for underweight. CONCLUSIONS: Current weight gain guidelines may be too restrictive for women with normal weight and overweight, while a small increase in recommended ranges for underweight women may be appropriate. Current IOM pregnancy weight gain guidelines for individuals in these BMI groups warrant reevaluation.",
+      "doi": "10.1016/j.ajcnut.2026.101682",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211732/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43211197",
+      "title": "Medium-Chain Fatty Acids in Metabolic Dysfunction-Associated Steatotic Liver Disease: From Metabolic Fate to Bidirectional Immune-Metabolic Regulation: Implications for Precision Nutrition.",
+      "journal": "Nutrition reviews",
+      "journal_issn": "0029-6643",
+      "discipline": "nutrition",
+      "date": "2026-Dec-18",
+      "authors": "Jiabao Tang, Jiangtao Yu",
+      "abstract": "Metabolic dysfunction-associated steatotic liver disease (MASLD) (previously termed non-alcoholic fatty liver disease) is characterized by dysregulated lipid metabolism, insulin resistance, and chronic inflammation. Medium-chain fatty acids (MCFAs) and medium-chain triglycerides (MCTs), especially formulations dominant in octanoic acid (C8) and decanoic acid (C10), have attracted interest owing to their rapid absorption, preferential hepatic delivery, and efficient metabolic utilization. Their effects, however, are not uniformly beneficial and vary with fatty acid chain length, dose, dietary context, and host metabolic capacity. C8/C10-dominant MCTs may lower hepatic triglyceride, ceramide, and diacylglycerol levels and improve metabolic function by modulating lipid synthesis, lipotoxic signaling, and inflammatory pathways. Conversely, lauric acid-enriched lipids, excessive MCT intake, fructose co-administration, essential fatty acid imbalance, or impaired fatty acid oxidation may exacerbate hepatic lipid accumulation and inflammation. Medium-chain fatty acid-responsive immune signaling, particularly through G protein-coupled receptor 84, is also context dependent: studies have reported both protective and proinflammatory effects according to immune-cell type and disease stage. This review synthesizes evidence on the metabolic fate of MCFAs and their effects on hepatic lipid homeostasis, insulin resistance, oxidative stress, immunoregulation, the gut-liver axis, and fibrosis. Particular emphasis is placed on how chain length, dose, dietary context, host metabolic capacity, and cellular context shape the bidirectional effects of MCFAs in MASLD.",
+      "doi": "10.1093/nutrit/nuag188",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211197/",
+      "relevance": 8,
+      "matched": [
+        "nutrition",
+        "fat",
+        "protein",
+        "diet",
+        "dietary"
+      ]
+    },
+    {
+      "pmid": "43211196",
+      "title": "Effects of Probiotic or Synbiotic Supplementation on Health Outcomes and Inflammatory and Oxidative Stress Factors in Patients With Multiple Sclerosis: A Systematic Review and Dose-Response Meta-analysis of Randomized Clinical Trials.",
+      "journal": "Nutrition reviews",
+      "journal_issn": "0029-6643",
+      "discipline": "nutrition",
+      "date": "2026-Dec-18",
+      "authors": "Fatemeh Torkizadeh, Hossein Imani, Pariya Mostafazadeh et al.",
+      "abstract": "BACKGROUND: Evidence suggests that gut microbiota may be involved in multiple sclerosis (MS), and probiotics or synbiotics may have a promising role in this chronic autoimmune disease. OBJECTIVE: This systematic review and dose-response meta-analysis investigated the effect of probiotic or synbiotic supplementation on health outcomes and inflammatory/oxidative stress factors in patients with multiple sclerosis, and aimed to identify the most effective dosage and duration through dose-response analysis. DATA SOURCES: We performed a systematic literature search using PubMed, Scopus, and Web of Science through February 2025, supplemented by hand searching and reference backtracking. Only randomized controlled trials (RCTs) were included. DATA EXTRACTION: Data on disability (Expanded Disability Status Scale [EDSS]), mental health (General Health Questionnaire [GHQ]; Beck Depression Inventory), inflammatory (high-sensitivity C-reactive protein), and oxidative stress markers (malondialdehyde; total antioxidant capacity) were extracted. DATA ANALYSIS: A fixed-effects model was used, and dose-response analysis was performed using fractional polynomial modeling. Subgroup analyses were performed based on intervention type, duration, and study quality. Sensitivity analysis and publication bias assessment (using funnel plots, Begg's and Egger's tests) were also performed. CONCLUSION: The results indicated a significant reduction in EDSS (weighted mean difference [WMD]: -1.853; 95% CI: -1.939, -1.767; P < .001) following probiotic and synbiotic supplementation. However, the GHQ (WMD: 0.027; 95% CI: -0.811, 0.865; P = .95) was not statistically significant. Dose-response analysis showed a linear but nonsignificant relationship. These supplements may serve as an adjunctive therapy, although further RCTs with varied dosages and age groups are needed. SYSTEMATIC REVIEW REGISTRATION: PROSPERO registration no. CRD420251025305.",
+      "doi": "10.1093/nutrit/nuag138",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211196/",
+      "relevance": 4,
+      "matched": [
+        "supplement",
+        "protein"
+      ]
+    }
+  ]
+}
