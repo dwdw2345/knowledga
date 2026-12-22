@@ -1,7 +1,21 @@
 {
-  "updated": "2026-12-21",
-  "updated_at": "2026-12-21 08:52",
+  "updated": "2026-12-22",
+  "updated_at": "2026-12-22 10:58",
   "articles": [
+    {
+      "pmid": "43222667",
+      "title": "Reply to Neder.",
+      "journal": "Journal of applied physiology (Bethesda, Md. : 1985)",
+      "journal_issn": "8750-7587",
+      "discipline": "physiology",
+      "date": "2027-Jan",
+      "authors": "Philippe Haouzi, Adriano R Tonelli",
+      "abstract": "",
+      "doi": "10.1152/japplphysiol.90331.2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222667/",
+      "relevance": 0,
+      "matched": []
+    },
     {
       "pmid": "42981778",
       "title": "Concurrent electrical and mechanical adaptations of forearm muscles across graded handgrip intensities: Evidence from EMG and myotonometry.",
@@ -4909,25 +4923,6 @@
         "hip",
         "anatomical",
         "morphology"
-      ]
-    },
-    {
-      "pmid": "43079914",
-      "title": "Association between adherence to EAT-Lancet reference diet and incidence of overweight and obesity in a prospective cohort study of Chinese adults.",
-      "journal": "The British journal of nutrition",
-      "journal_issn": "0007-1145",
-      "discipline": "nutrition",
-      "date": "2026-Nov-25",
-      "authors": "Hui Shi, Jun Liu, Ming Long et al.",
-      "abstract": "The EAT-Lancet reference diet (ELD) was proposed by the EAT-Lancet Commission to promote human well-being. However, the association between adherence to ELD and obesity incidence in Chinese adults remains unclear. This study utilised data from the China Health and Nutrition Survey (1997-2015) and included 10 557 adults to examine the risk of overweight and 14 764 adults to examine the risk of obesity in association with adherence to ELD. ELD adherence was assessed via Planetary Health Diet (PHD) score. Cox regression models were used to analyse the correlation between adherence to ELD and incidence of overweight (24 ≤ BMI < 28 kg/m2) and obesity (BMI ≥ 28 kg/m2). After median follow-ups of 8.8 and 9.9 years, 3478 and 1757 participants, respectively, experienced incident overweight and obesity. Compared with the lowest quartile (Q1) of PHD score, participants in the highest quartile (Q4) were associated with lower incidence of overweight (hazard ratio (HR) = 0.41; 95 % CI: 0.37, 0.46; P-trend < 0.001) and obesity (HR = 0.39; 95 % CI: 0.34, 0.45; P-trend < 0.001). Dose-response analysis revealed a significant inverse association between the Planetary Health Diet (PHD) score and the incidence of overweight and obesity. Subgroup analyses demonstrated this inverse association was more pronounced among rural residents and individuals with low physical activity. Higher adherence to ELD was significantly associated with lower incidence of overweight and obesity in Chinese adults, especially among rural residents and those with low physical activity levels. Promoting this sustainable dietary pattern could be a relevant strategy to address obesity-related public health challenges in China.",
-      "doi": "10.1017/S0007114526109465",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43079914/",
-      "relevance": 6,
-      "matched": [
-        "diet",
-        "nutrition",
-        "dietary",
-        "physical activity"
       ]
     }
   ]
