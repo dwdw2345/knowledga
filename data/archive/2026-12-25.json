@@ -1,0 +1,177 @@
+{
+  "updated": "2026-12-25",
+  "articles": [
+    {
+      "pmid": "43237328",
+      "title": "From Pooling Papers to Pooling Bodies: Artificial Intelligence and the Future of Evidence-Based Meta-Analysis in the Anatomical Discipline.",
+      "journal": "Clinical anatomy (New York, N.Y.)",
+      "journal_issn": "0897-3806",
+      "discipline": "anatomy",
+      "date": "2026-Dec-24",
+      "authors": "Marios Loukas, Joe Iwanaga, Jerzy A Walocha et al.",
+      "abstract": "Evidence-based anatomy (EBA) established systematic review and meta-analysis as legitimate anatomical methods, supported by discipline-specific instruments including the AQUA tool and checklist and the CATAM appraisal rubric. Discussion of artificial intelligence within EBA has largely focused on automating the synthesis pipeline. We argue that this is the second-order effect; the first-order effect will be a change in the nature of the primary anatomical evidence being synthesized. Automated whole-body segmentation applied to population imaging cohorts relaxes the small-sample constraint that made aggregate-data pooling the default response to anatomical data scarcity. For selected macro-anatomical questions, that can be resolved on routine imaging, chiefly morphometric ones, the field will increasingly shift from pooling published summary statistics toward participant-level and federated analysis of morphometric phenotypes. Conventional meta-analysis will remain necessary for structures below imaging resolution and where large cohorts introduce selection, protocol, or representativeness limitations. We identify a methodological hazard, algorithmic monoculture: nominally independent studies that use the same segmentation model may share a systematic measurement bias that conventional random-effects models do not capture. We propose an illustrative measurement framework and candidate reporting domains for future extensions of AQUA-AI and CATAM-AI. Ultimately, evidence-based clinical anatomy should produce estimates whose precision, stratification, and framing are appropriate to the clinical decisions they inform, rather than statistical precision alone.",
+      "doi": "10.1002/ca.70268",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43237328/",
+      "relevance": 3,
+      "matched": [
+        "anatomical"
+      ]
+    },
+    {
+      "pmid": "43233821",
+      "title": "Tribute to the life and academic career of Professor John H.J. Allum (1943-2026).",
+      "journal": "Gait & posture",
+      "journal_issn": "0966-6362",
+      "discipline": "anatomy",
+      "date": "2026-Dec-17",
+      "authors": "Mark G Carpenter, Bastiaan R Bloem",
+      "abstract": "",
+      "doi": "10.1016/j.gaitpost.2026.110738",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43233821/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43235823",
+      "title": "Hemoglobin Cooperativity May Resolve the Anaerobic Threshold Controversy: A Call to Revisit the Critical Capillary PO2.",
+      "journal": "Journal of applied physiology (Bethesda, Md. : 1985)",
+      "journal_issn": "8750-7587",
+      "discipline": "physiology",
+      "date": "2026-Dec-23",
+      "authors": "Holger H Burchert, William Stringer, Ranjan Dash",
+      "abstract": "The anaerobic threshold (gas exchange threshold = GET) and its mechanistic basis, introduced by Wasserman and McIlroy in 1964, remain controversial. Wittenberg and Wittenberg proposed that a critical capillary oxygen partial pressure (PO2) of ≈20 mmHg limits oxygen (O2) diffusion from blood to tissue. Stringer and Wasserman observed that the GET and onset of lactate accumulation coincided with a femoral venous PO2 of ≈21 mmHg. Importantly, this critical capillary PO2 corresponds to the inflection point of the O2 dissociation curve (ODC), at 21 to 23 mmHg and 36% to 38% hemoglobin O2 saturation. This inflection reflects hemoglobin cooperativity: as deoxygenation progresses, hemoglobin shifts toward singly O2-liganded and unliganded states, progressively reducing and eventually eliminating cooperative unloading. Below the inflection, equal amounts of O2 extraction require progressively larger reductions in capillary PO2, simultaneously weakening the pressure gradient driving tissue O2 diffusion. Here, we demonstrate two consequences. First, reproducing Wasserman's 1994 capillary PO2 model and extending its curve beyond the critical capillary PO2 reveals ODC-driven S-shaped behavior with an inflection at ≈21 mmHg, reinforcing that the critical capillary PO2 corresponds to the ODC inflection. Second, from the Fick principle, the S-shaped ODC, and Fick's law of diffusion, this inflection marks an intrinsic O2-transport constraint: below the inflection point, continued extraction imposes an increasing cost on diffusion pressure, making compensation unavoidable. This framework may help reconcile the GET with the absence of generalized dysoxia and predicts that manipulating the ODC inflection should shift the critical capillary PO2, the GET, and lactate rise.",
+      "doi": "10.1152/japplphysiol.90382.2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235823/",
+      "relevance": 8,
+      "matched": [
+        "aerobic",
+        "anaerobic",
+        "lactate",
+        "oxygen"
+      ]
+    },
+    {
+      "pmid": "43239856",
+      "title": "Brain Network Plasticity Underlying Tai Chi-Enhanced Dynamic Postural Control in Older Adults with Mild Cognitive Impairment: A Randomized Trial.",
+      "journal": "Medicine and science in sports and exercise",
+      "journal_issn": "0195-9131",
+      "discipline": "physiology",
+      "date": "2026-Dec-24",
+      "authors": "Hongen Liu, Qing Miao, Weihua He et al.",
+      "abstract": "PURPOSE: To determine whether a 12-week Tai Chi intervention improves dynamic postural control in older adults with mild cognitive impairment (MCI) and to examine associated cortical network changes using functional near-infrared spectroscopy (fNIRS) and graph-theoretical analysis. METHODS: Fifty-nine participants with complete pre- and post-intervention data were analyzed (Tai Chi, n = 30; control, n = 29). The Tai Chi group completed four supervised 60-min sessions per week, whereas the control group maintained its usual lifestyle. During walking, postural control was assessed using motion-capture and force-platform data, and cortical hemodynamic signals were recorded using fNIRS. Postural control outcomes were analyzed using mixed-design ANOVA, while correlations between changes in nodal efficiency (Ne) and postural control measures were assessed using Pearson correlation with BH-FDR correction. RESULTS: Significant group × time interactions were observed for anterior-posterior (AP) margin of stability (MOS; p = 0.006) and AP center-of-mass-center-of-pressure inclination angle (p = 0.039). Simple-effects analyses showed that, after the intervention, AP MOS increased (p < 0.001), and AP inclination angle decreased (p = 0.003) in the Tai Chi group. Tai Chi increased Ne in prefrontal and motor cortical regions, with left inferior frontal gyrus (L-IFG) and right primary motor cortex (R-M1) Ne changes positively associated with improvements in AP-Angle (r = 0.458, p < 0.001) and AP MOS (r = 0.448, p < 0.001), respectively. Global network metrics remained unchanged. CONCLUSIONS: A 12-week Tai Chi intervention improved dynamic postural control in older adults with MCI, accompanied by increased nodal efficiency in task-relevant prefrontal and motor cortical regions. Changes in L-IFG and R-M1 nodal efficiency were positively associated with improvements in AP Angle and AP MOS, respectively.",
+      "doi": "10.1249/MSS.0000000000004245",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43239856/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43235818",
+      "title": "Combining postbiotics improves metabolic dysfunction-associated steatotic liver disease in obese mice.",
+      "journal": "American journal of physiology. Endocrinology and metabolism",
+      "journal_issn": "0193-1849",
+      "discipline": "physiology",
+      "date": "2026-Dec-23",
+      "authors": "Meghan O Conn, Bogdana V Borysova, Rodrigo R E-Lacerda et al.",
+      "abstract": "Metabolic dysfunction-associated steatotic liver disease (MASLD) is associated with changes in the gut microbiota. The gut microbiota influences host immunity and metabolism, but the functional units of the microbiota that alter steatosis, inflammation and fibrosis during MASLD are ill-defined. Postbiotics are microbial components or metabolites that can improve or worsen aspects of host metabolism depending on the type of postbiotic. Muramyl dipeptide (MDP), the minimal bioactive muropeptide, activates nucleotide-binding oligomerization domain-containing protein 2 (NOD2) to improve glycemic control in obese mice. Underacylated Rhodobacter sphaeroides-derived lipopolysaccharide (RS-LPS) antagonizes Toll-like receptor 4 (TLR4) to improve glycemic control in obese mice. We hypothesized that these postbiotics would engage parallel pathways to improve specific aspects of MASLD. The key finding was that injection of the combination of MDP plus RS-LPS was required to lower MASLD activity score in obese mice. Acute injection of the combination of MDP plus RS-LPS lowered hepatic inflammation without causing overt systemic inflammation in obese mice. In a long-term mouse model of diet-induced obesity, biweekly injection of MDP plus RS-LPS lowered the MASLD activity score, reduced liver steatosis and fibrosis, and shifted hepatic macrophage characteristics toward an anti-inflammatory phenotype without altering body weight, adiposity, or caloric intake, and without significant restructuring of the composition of the gut microbiota. We found that RS-LPS lowered markers of liver steatosis, whereas MDP lowered markers of liver fibrosis, and the combination of these two postbiotics lowered liver inflammation. Therefore, postbiotics that engage parallel immune pathways cooperate to improve MASLD in male mice with obesity.",
+      "doi": "10.1152/ajpendo.90225.2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235818/",
+      "relevance": 4,
+      "matched": [
+        "metabolic",
+        "metabolism"
+      ]
+    },
+    {
+      "pmid": "43237337",
+      "title": "Effects of Range of Motion During Long Muscle-Length Eccentric Exercise Training of the Elbow Flexors on Muscle Strength and Thickness.",
+      "journal": "Journal of strength and conditioning research",
+      "journal_issn": "1064-8011",
+      "discipline": "physiology",
+      "date": "2026-Dec-22",
+      "authors": "Shigeru Sato, Riku Yoshida, Yuta Murakami et al.",
+      "abstract": "Sato, S, Yoshida, R, Murakami, Y, Kasahara, K, Nosaka, K, and Nakamura, M. Effects of range of motion during long muscle length eccentric exercise training of the elbow flexors on muscle strength and thickness. J Strength Cond Res XX(X): 000-000, 2026-We examined the hypothesis that a small range of motion (ROM) in eccentric contractions at long muscle lengths would be sufficient to increase muscle strength and thickness. Untrained young adults were randomly assigned to the ET25 group (n = 12; 5 men and 7 women; age: 21.0 ± 1.5 years) or ET50 group (n = 12; 6 men and 6 women; 20.8 ± 0.9 years). They performed eccentric-only resistance exercise of the elbow flexors on a preacher curl bench using a dumbbell through either 25°-0° (ET25) or 50°-0° (ET50) of elbow flexion ROM (0° = full extension) twice weekly for 5 weeks. Each session consisted of 3 sets of 10 eccentric contractions with 2-second and 180-second rest intervals between contractions and sets, respectively. The dumbbell weight was progressively increased over 10 sessions from 30 to 100% of baseline maximal voluntary isometric contraction (MVC-ISO) torque. Maximal voluntary isometric contraction, maximal voluntary concentric contraction (MVC-CON), and maximal voluntary eccentric contraction (MVC-ECC) torques and muscle thickness (MT) of the elbow flexors were measured before and after training. Both groups demonstrated significant increases in MVC-ISO, MVC-CON, MVC-ECC, and MT (p < 0.05). However, the increases were greater (p < 0.05) for ET50 than ET25 for MVC-ISO (12.8 ± 6.6% vs. 5.4 ± 3.3%), MVC-CON (19.0 ± 8.9% vs. 6.8 ± 4.7%), MVC-ECC (16.9 ± 10.6% vs. 6.3 ± 5.5%), and MT (10.8 ± 5.0% vs. 5.3 ± 3.2%). These results did not support the hypothesis and demonstrated that a larger ROM was more effective for increasing muscle strength and thickness. Therefore, a larger ROM appears more effective for inducing neuromuscular adaptations when eccentric exercise is performed at long muscle lengths.",
+      "doi": "10.1519/JSC.0000000000005783",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43237337/",
+      "relevance": 18,
+      "matched": [
+        "exercise",
+        "training",
+        "strength",
+        "resistance",
+        "adaptation",
+        "neuromuscular"
+      ]
+    },
+    {
+      "pmid": "42899805",
+      "title": "Vertical Jump Performance as a Functional Indicator of Bone Health in Older Adults.",
+      "journal": "Journal of strength and conditioning research",
+      "journal_issn": "1064-8011",
+      "discipline": "physiology",
+      "date": "2026-Dec-24",
+      "authors": "Haizhen Huang, Zitian Liu, Bin Leng et al.",
+      "abstract": "Huang, H, Liu, Z, Leng, B, Ge, X, Tang, C, He, Y, Sun, J, and Zhang, C. Vertical jump performance as a functional indicator of bone health in older adults. J Strength Cond Res XX(X): 000-000, 2026-Mechanical loading generated during dynamic lower-limb tasks is believed to be critical for skeletal maintenance, but the relative importance of different vertical jump performance metrics for bone health has not been established. The purpose of this study was to systematically evaluate the relationship between vertical jump performance and bone health in community-dwelling older adults. Sixty healthy older adults (17 men) completed countermovement jump (CMJ) and squat jump (SJ) assessments, from which phase-specific power and net impulse metrics normalized to body weight, and stretch-shortening cycle utilization were calculated. Bone outcomes including intertrochanteric (IT) geometry, strength indices, and hip and spine bone mineral density (BMD) were assessed using dual-energy X-ray absorptiometry. Associations were examined using covariate-adjusted linear regression models. Higher CMJ propulsive impulse was positively associated with IT cross-sectional area (standardized β = 0.219, p = 0.033) and cross-sectional moment of inertia (standardized β = 0.194, p = 0.022). Countermovement jump and SJ propulsive impulse, SJ and CMJ peak propulsive power all showed positive associations with IT section modulus (standardized β range 0.195-0.240, all p < 0.05). No jump performance metrics were associated with buckling ratio or hip or spine BMD (all p > 0.05). Stretch-shortening cycle utilization was not associated with any bone outcomes (all p > 0.05). In conclusion, in older adults, vertical jump performance metrics, particularly CMJ propulsive impulse, are associated with hip bone geometry and strength. These findings suggest CMJ assessment may serve as a practical functional indicator reflecting mechanical loading relevant to hip bone strength.",
+      "doi": "10.1519/JSC.0000000000005650",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42899805/",
+      "relevance": 8,
+      "matched": [
+        "performance",
+        "strength",
+        "power"
+      ]
+    },
+    {
+      "pmid": "43234721",
+      "title": "Replacing animal- with plant-based food: what to replace and where to begin?",
+      "journal": "The American journal of clinical nutrition",
+      "journal_issn": "0002-9165",
+      "discipline": "nutrition",
+      "date": "2026-Dec-17",
+      "authors": "Yiming Ma, Adrián Carballo-Casla",
+      "abstract": "",
+      "doi": "10.1016/j.ajcnut.2026.101654",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234721/",
+      "relevance": 2,
+      "matched": [
+        "food"
+      ]
+    },
+    {
+      "pmid": "43234234",
+      "title": "Hemoglobin trajectories in maternal overweight and obesity: higher early-pregnancy hemoglobin, greater decline, and increased anemia risk.",
+      "journal": "The Journal of nutrition",
+      "journal_issn": "0022-3166",
+      "discipline": "nutrition",
+      "date": "2026-Dec-23",
+      "authors": "Sabrina P Demirdjian, Maria S Mulhern, Maeve A Kerr et al.",
+      "abstract": "INTRODUCTION: Maternal obesity and anemia are prevalent pregnancy complications that are independently associated with adverse obstetric outcomes; however, their interrelationship has not been fully elucidated. OBJECTIVES: We examined the association of maternal BMI with hemoglobin, anemia, and oral iron prescription/supplementation; and evaluated the relationship between hemoglobin concentrations at 12 and 28 gestational weeks (GW) with subsequent anemia-related outcomes across BMI categories. MATERIALS AND METHODS: This retrospective cohort study included singleton and multiple pregnancies in Northern Ireland between 2016-2022. BMI and hemoglobin were assessed at 12 GW; hemoglobin was reassessed at 28 GW and, when clinically indicated, in early postpartum. RESULTS: Among 136,185 pregnant women, 60,046 (44.0%) had normal weight, 42,353 (31.3%) overweight, and 33,786 (24.8%) obesity. Compared with normal weight, obesity was associated with higher risk of anemia at 28 GW (RR 1.074, p=0.002). Overweight and obesity were positively associated with postpartum anemia (RR 1.155; RR 1.283, both p<0.001, respectively) and increased requirement for postpartum iron prescription (RR 1.081; and RR 1.121, both p<0.001, respectively). Differences in anemia prevalence at 28 GW and postpartum across BMI categories were no longer observed when hemoglobin at 12 GW was ≥130 g/L. CONCLUSIONS: Overweight and obesity in early pregnancy were associated with a higher risk of anemia in late pregnancy and postpartum. Maternal overweight and obesity were associated with steeper declines in hemoglobin concentration throughout pregnancy. Although higher first-trimester hemoglobin concentrations were associated with a lower prevalence of subsequent anemia, they did not provide the same degree of prognostic reassurance across BMI groups.",
+      "doi": "10.1016/j.tjnut.2026.101995",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234234/",
+      "relevance": 1,
+      "matched": [
+        "supplement"
+      ]
+    },
+    {
+      "pmid": "43237544",
+      "title": "Prevalence and use of sports supplements among highly trained Spanish weightlifters.",
+      "journal": "Journal of the International Society of Sports Nutrition",
+      "journal_issn": "1550-2783",
+      "discipline": "nutrition",
+      "date": "2026-Dec-30",
+      "authors": "Arturo Franco-Andrés, Alejandro Muñoz, Juan Lama-Arenales et al.",
+      "abstract": "BACKGROUND: Olympic weightlifting requires high levels of strength and power relative to body mass, making sports nutrition and supplementation important for performance and recovery. However, evidence regarding sports supplement (SS) use in weightlifters remains limited. The aim of this study was to determine the prevalence and patterns of SS use among highly trained Spanish weightlifters according to sex and competitive level, including supplement types, reasons for use, sources of advice, and purchasing channels. METHODS: A cross-sectional, descriptive study was conducted involving 416 licensed Spanish weightlifters (217 males and 199 females) competing at either the national (n = 361) or international level (n = 55). Each participant completed a validated questionnaire on SS consumption during the 2024-2025 competitive season, with supplements classified according to the Australian Institute of Sport (AIS) ABCD system. Data were analysed using chi-square and Mann-Whitney U tests to examine differences by sex and competitive level. RESULTS: Overall, 64.7% of participants reported the use of at least one SS during the season. Creatine monohydrate (79.9%), whey protein (43.9%), caffeine (42.0%), and magnesium (24.5%) were the SS most consumed. Internet was identified as the most common purchasing channel (67.3%), whereas dietitians (53.9%) and coaches (45.4%) were the primary sources of supplement advice. Enhancing sports performance (87.7%) and healthcare (34.9%) were the principal reasons for consuming SS. Differences in the prevalence of use were observed between males and females (73.3% vs. 55.3%, respectively; p < 0.001) and between national and international athletes (62.6% vs. 78.2%, respectively; p = 0.024). Males consumed more creatine (p = 0.032) than females, whereas females showed higher intake of energy bars (p < 0.001). CONCLUSION: Nearly two-thirds of Spanish weightlifters reported using SS, mainly to enhance performance, indicating that supplementation is a common practice in this sport. Despite a predominance of evidence-based supplements, the widespread reliance on internet purchasing underscores the importance of professional guidance to ensure safe and informed supplementation practices, highlighting the influence of sex on supplementation patterns.",
+      "doi": "10.1080/15502783.2026.2781992",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43237544/",
+      "relevance": 13,
+      "matched": [
+        "supplement",
+        "sports",
+        "nutrition",
+        "protein",
+        "diet",
+        "creatine"
+      ]
+    }
+  ]
+}
