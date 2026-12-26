@@ -1,0 +1,316 @@
+{
+  "updated": "2026-12-26",
+  "articles": [
+    {
+      "pmid": "43240247",
+      "title": "Biomechanical differences between initial and subsequent steps in stair ascent and descent.",
+      "journal": "Journal of biomechanics",
+      "journal_issn": "0021-9290",
+      "discipline": "anatomy",
+      "date": "2026-Dec-18",
+      "authors": "Eléna Payen Schalkens, Léa Tessiot, Maxime Acien et al.",
+      "abstract": "Stairs are routinely encountered in daily life and impose greater biomechanical demands than level walking, with distinct loading patterns established across the stair cycle. Stair protocols in research typically pool consecutive steps of the same limb, implicitly assuming equivalent biomechanical behaviour, yet this assumption has only been examined for discrete knee variables. This study aimed to determine whether the initial and subsequent stair steps of the same limb differ in plantar pressure, lower-limb angles and moments, analyzed separately for stair ascent and descent, in asymptomatic adults. Thirty-four asymptomatic adults (40.1 ± 14.7 years, range: 24-63 years) ascended and descended a three-step instrumented staircase while plantar pressure, lower-limb angles and moments were recorded. Data from the initial and subsequent steps were compared using one-dimensional statistical parametric mapping (SPM1D). Between steps, mean plantar pressure differed across all regions in both directions: the heel and midfoot were more loaded during the initial step, whereas the forefoot was more loaded during the subsequent step. Lower-limb angles and moments differences extended beyond the ankle-foot complex to the knee and hip, following a distal-to-proximal timing during ascent and a proximal-to-distal timing during descent, with several of the largest differences occurring in early stance. These findings indicate that the first stair contact differs consistently from the subsequent contact of the same limb and suggest that pooling the initial and subsequent steps in stair biomechanics research may distort estimates of plantar loading, and joint angles and moments, particularly within the clinically relevant early stance phase.",
+      "doi": "10.1016/j.jbiomech.2026.113758",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240247/",
+      "relevance": 8,
+      "matched": [
+        "biomechanic",
+        "joint",
+        "hip",
+        "knee",
+        "ankle",
+        "foot"
+      ]
+    },
+    {
+      "pmid": "43240246",
+      "title": "Temporal normalization influences statistical inference and temporal localization in statistical parametric mapping of baseball pitching.",
+      "journal": "Journal of biomechanics",
+      "journal_issn": "0021-9290",
+      "discipline": "anatomy",
+      "date": "2026-Dec-19",
+      "authors": "Zhiguo Zhang, Darrin Sime Nkemeni, Xiaofeng Hu et al.",
+      "abstract": "Temporal normalization defines the temporal domain over which continuous biomechanical trajectories are compared and may therefore influence statistical parametric mapping (SPM) outcomes. This study examined whether different temporal normalization approaches alter SPM-based associations between pitching kinematics and biomechanical efficiency. Motion capture data from 74 collegiate baseball pitchers were analyzed. Eight kinematic variables were analyzed under three temporal representations: Global MKH-to-BR, MKH-to-SFC, and SFC-to-BR, yielding 24 predefined one-dimensional SPM regression models. Random field theory (RFT) controlled inference across each continuous trajectory, and Holm correction was applied across the 24 model-level hypotheses. Under Global normalization, SFC occurred at 79.78 ± 2.75% of the MKH to BR trajectory (range, 73.64-85.08%). Seven models contained RFT-significant clusters, whereas three retained statistical evidence after Holm correction: elbow flexion under SFC-to-BR normalization, shoulder abduction under MKH-to-SFC normalization, and torso rotation under Global normalization. Back-mapping showed that phase-specific torso rotation clusters corresponded to broadly overlapping regions of the Global trajectory despite differences in cluster boundaries and model-level inference. Overall, temporal normalization influenced which kinematic-efficiency associations were statistically supported and their precise temporal localization. These findings highlight the importance of selecting and reporting temporal representations according to the biomechanical question when applying SPM to continuous pitching kinematics.",
+      "doi": "10.1016/j.jbiomech.2026.113740",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240246/",
+      "relevance": 4,
+      "matched": [
+        "shoulder",
+        "biomechanic",
+        "kinematic",
+        "elbow"
+      ]
+    },
+    {
+      "pmid": "43241293",
+      "title": "Medical gases as modulators of the homocysteine-NO-endothelin-1 axis: Implications for endothelial dysfunction.",
+      "journal": "The Journal of physiology",
+      "journal_issn": "0022-3751",
+      "discipline": "physiology",
+      "date": "2026-Dec-24",
+      "authors": "M S Mohamed",
+      "abstract": "",
+      "doi": "10.1113/JP292956",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241293/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43240556",
+      "title": "Effects of Integrative Neuromuscular Training on Inhibitory Control and Agility Performance in Adolescent Soccer Players.",
+      "journal": "Journal of strength and conditioning research",
+      "journal_issn": "1064-8011",
+      "discipline": "physiology",
+      "date": "2026-Dec-24",
+      "authors": "Glauber B Menezes, Thiago C S Azevedo, Elias S Batista et al.",
+      "abstract": "Menezes, GB, Azevedo, TCS, Batista, ES, Faigenbaum, AD, and Mortatti, AL. Effects of integrative neuromuscular training on inhibitory control and agility performance in adolescent soccer players. J Strength Cond Res 41(2): 217-227, 2027-This study investigated the effects of a 12-week integrative neuromuscular training (INT) program on inhibitory control and agility performance in adolescent soccer players. Sixteen subjects were randomly assigned to the experimental group (INT; n = 8, age: 13.89 ± 0.88 years; body mass: 54.71 ± 11.91 kg; height: 163.50 ± 4.22 cm) or a control group (CON; n = 8, age: 14.02 ± 0.84 years; body mass: 53.74 ± 11.87 kg; height: 162.13 ± 7.58 cm). The 12-week INT program was performed twice weekly during the first 15 minutes of each specific soccer training session and included exercises involving sprinting, jumping, balance, agility, and dual-task activities, whereas the CON group performed a traditional soccer warm-up. Inhibitory control was assessed using a computerized Stroop test, and agility performance was evaluated through a sport-specific reactive agility test at baseline, week 6, and week 12. A mixed-model repeated-measures analysis of variance was used to examine time and group effects. A significant interaction effect was observed for reaction time during the incongruent stage of the Stroop test (p < 0.01), indicating greater improvements in the INT group from preintervention to week 12 compared with the CON group. By contrast, no interaction effect was found for agility performance (p > 0.05), despite a significant time effect. No correlations were observed between maturity status and either inhibitory control or agility performance. These results suggest that incorporating an INT program into regular soccer training is an effective and time-efficient strategy to enhance inhibitory control, a key cognitive skill for performance in dynamic and unpredictable sports such as soccer.",
+      "doi": "10.1519/JSC.0000000000005589",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240556/",
+      "relevance": 20,
+      "matched": [
+        "training",
+        "performance",
+        "neuromuscular",
+        "exercise",
+        "strength",
+        "sprint"
+      ]
+    },
+    {
+      "pmid": "43240554",
+      "title": "Lower-Limb Power and Leg-Tuck Performance Are Associated With Grenade-Throwing Qualification in Male Cadets: An Explainable Artificial Intelligence Screening Study.",
+      "journal": "Journal of strength and conditioning research",
+      "journal_issn": "1064-8011",
+      "discipline": "physiology",
+      "date": "2026-Dec-24",
+      "authors": "Hsueh-Ping Han, Tian-Hsiang Huang, Chao-Zheng Zheng et al.",
+      "abstract": "Han, H-P, Huang, T-H, Zheng, C-Z, Lin, H-Y, Ho, W-H, and Chang, N-J. Lower-limb power and leg-tuck performance are associated with grenade-throwing qualification in male cadets: An explainable artificial intelligence screening study. J Strength Cond Res XX(X): 000-000, 2026-Grenade throwing is a critical combat skill in basic military training, yet its key physical correlates remain poorly characterized. This study identified physical-fitness characteristics associated with grenade-throwing qualification in male cadets using interpretable machine learning. Two hundred forty male military academy cadets completed 7 physical-fitness assessments: pull-ups, push-ups, leg tucks, 3-km run time, flywheel-derived squat concentric and eccentric peak power, and flywheel-derived peak squat force. Throwing performance was dichotomized as qualified (≥30 m) or unqualified (<30 m). A 3-stage framework was applied: nonparametric statistical analyses; 5 ensemble classifiers evaluated using outer fivefold cross-validation; and Shapley additive explanations to quantify feature contributions to model predictions. All 7 variables differed significantly between qualified (n = 125) and unqualified (n = 115) cadets (all p < 0.001). In the continuous-outcome analysis, flywheel-derived squat concentric peak power, leg tucks, and 3-km run time were independently associated with throwing distance. Light gradient boosting machine and categorical boosting achieved the highest area under the receiver operating characteristic curve values (both 0.94 ± 0.01), compared with 0.89 ± 0.03 for full logistic regression. Shapley additive explanation analyses consistently ranked flywheel-derived squat concentric peak power first, followed by leg tucks, 3-km run time, and flywheel-derived squat eccentric peak power across all 5 ensemble models. In conclusion, lower-limb explosive power and leg-tuck performance were associated with grenade-throwing qualification, whereas flywheel-derived peak squat force was not independently associated with qualification after adjustment for the other physical-fitness variables. These findings may inform hypotheses for future training studies targeting lower-limb explosive power and leg-tuck performance, while the interpretable models may help identify cadets with a higher predicted probability of nonqualification.",
+      "doi": "10.1519/JSC.0000000000005791",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240554/",
+      "relevance": 12,
+      "matched": [
+        "power",
+        "performance",
+        "training",
+        "strength"
+      ]
+    },
+    {
+      "pmid": "43240553",
+      "title": "Match-to-Match Variability in Global Positioning Systems-Derived Locomotor Profiles in Elite Hurling.",
+      "journal": "Journal of strength and conditioning research",
+      "journal_issn": "1064-8011",
+      "discipline": "physiology",
+      "date": "2026-Dec-24",
+      "authors": "Tom Hargroves, Damien Young, Shane Malone et al.",
+      "abstract": "Hargroves, T, Young, D, Malone, S, Di Michele, R, and Drust, B. Match-to-match variability in global positioning systems-derived locomotor profiles in elite hurling. J Strength Cond Res XX(X): 000-000, 2026-This study determined the within- and between-player variability in match running output of elite hurling across season, position, and competition. Using a longitudinal observational design, global positioning system (10 Hz) data were collected from 37 players in a single elite county squad, of whom 30 contributed eligible full-match observations, spanning Provincial, All-Ireland Championship, and National League fixtures over 3 seasons (2020-2022). Analyses were restricted to full-match observations (n = 207). Variables were grouped into locomotor volume, high-speed locomotion, and mechanical locomotion. Linear mixed models with a random intercept for player estimated within- and between-player coefficients of variation (CV%), overall and stratified by position, season, and competition. Volume metrics showed minimal variability, with total low-speed running (8.1%) and total distance (8.5%) the most consistent. High-intensity variables were considerably more variable: sprint distance (44.9%), very high-speed running (26.3%), and high-speed running (22.2%). Positional differences were largest for sprinting, with half-backs most variable (67.7%) and half-forwards least (20.1%). Total distance variability was similar across seasons (6.7-7.8%), while sprint distance remained high (37.6-49.1%). Within-player variability was lower in Championship than National League fixtures, although these competitions differ in several potentially confounding respects. Volume-based metrics such as total distance showed low match-to-match variability and represent relatively stable monitoring measures, whereas high-speed and mechanical metrics showed substantial variability and require position- and context-specific reference values to interpret meaningful change. Practitioners should establish and report context-specific CV reference values rather than relying on single-match observations when interpreting individual changes in hurling match running output.",
+      "doi": "10.1519/JSC.0000000000005766",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240553/",
+      "relevance": 2,
+      "matched": [
+        "strength",
+        "sprint"
+      ]
+    },
+    {
+      "pmid": "43240551",
+      "title": "Decision-Making Under Uncertainty in Sport and Exercise Science: A Critical Review of Null Hypothesis Significance Testing, Magnitude-Based Inference, and Bayesian Pre-post Models.",
+      "journal": "Journal of strength and conditioning research",
+      "journal_issn": "1064-8011",
+      "discipline": "physiology",
+      "date": "2026-Dec-24",
+      "authors": "Iker J Bautista",
+      "abstract": "Bautista, IJ. Decision-making under uncertainty in sport and exercise science: A critical review of null hypothesis significance testing, magnitude-based inference, and Bayesian pre-post models. J Strength Cond Res XX(X): 000-000, 2026-Strength and conditioning practitioners must decide, from small samples and noisy tests, whether an athlete has meaningfully changed or a training block worked. These are decisions under uncertainty, yet they are usually supported by tools built to answer a narrower question: does an effect differ from zero? This review reframes the choice of statistical approach as a decision problem: the goal is not to detect an effect but to choose, and defend, an action. Using 2 reproducible worked examples-a single-group pre-post countermovement jump test and a controlled design with repeated occasions-we compare null hypothesis significance testing (NHST), magnitude-based inference (MBI), and Bayesian hierarchical models, reading every conclusion against a smallest worthwhile change (SWC). Null hypothesis significance testing as routinely applied tests against zero on the group mean; modern frequentist estimation addresses much of this but still returns dichotomous verdicts; MBI asks the right question but rests on an unsound basis; Bayesian estimation answers it coherently and, through hierarchical models, at the individual level. In the controlled example, a training-arm change that appears convincing when analyzed alone (91% probability of exceeding the SWC) corresponds to only a 50% probability that the between-arm difference itself exceeds the SWC, and half the athletes change verdict. A transparent, cost-weighted decision aid then turns the probability into an action, and the model extends to several outcomes at once. The practical message: anchor every decision on an explicit worthwhile-change threshold, a design that can attribute change, and a stated tolerance for being wrong.",
+      "doi": "10.1519/JSC.0000000000005746",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240551/",
+      "relevance": 10,
+      "matched": [
+        "exercise",
+        "training",
+        "strength",
+        "athlete"
+      ]
+    },
+    {
+      "pmid": "43240544",
+      "title": "Influence of Fat-Free Mass and Lower-Body Power on Army Combat Fitness Test and Army Fitness Test Performance in Reserve Officers' Training Corps Cadets.",
+      "journal": "Journal of strength and conditioning research",
+      "journal_issn": "1064-8011",
+      "discipline": "physiology",
+      "date": "2026-Dec-24",
+      "authors": "Jackson Mandart, Brandon M Roberts, Yosef Shaul et al.",
+      "abstract": "Mandart, J, Roberts, BM, Shaul, Y, and Martin, J. Influence of fat-free mass and lower-body power on army combat fitness test and army fitness test performance in reserve officers' training corps cadets. J Strength Cond Res XX(X): 000-000, 2026-The transition from the Army Combat Fitness Test (ACFT) to the Army Fitness Test (AFT) may alter the contribution of physiological characteristics to performance. Fat-free mass (FFM) and power output are physiological characteristics associated with military performance and known sex differences. The purpose of this study was to examine the relationships between FFM and countermovement jump-derived peak power (PP) with ACFT and AFT performance in Reserve Officers' Training Corps (ROTC) cadets and to determine whether these relationships differed by sex. One hundred forty-five ROTC cadets (106 male, 39 female; age = 21.3 ± 3.7 years, mass = 74.9 ± 12.7 kg, BF% = 20.3 ± 7.0%) completed body composition assessment via bioelectrical impedance. Countermovement jump peak power was assessed using force plates. Army Fitness Test scores were derived from ACFT performance. Bivariate and multivariable models examined associations between variables. Peak power demonstrated the strongest association with ACFT (r = 0.45, p < 0.001) and AFT total scores (r = 0.29, p < 0.001) and was the most consistent independent predictor in multivariable models. Fat-free mass was associated with raw strength-based and power-based events but was not an independent predictor of total scores. Men demonstrated greater FFM, PP, and raw event performance (p < 0.05). However, total scores did not differ by sex. Countermovement jump-derived PP was the strongest predictor of ACFT and AFT performance among the variables measured and appeared more influential than FFM in explaining total test outcomes. These findings suggest that neuromuscular power may be an important physiological characteristic underlying contemporary Army Fitness Test performance, whereas the contribution of FFM may be more closely related to its role in supporting force and power production.",
+      "doi": "10.1519/JSC.0000000000005763",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240544/",
+      "relevance": 17,
+      "matched": [
+        "training",
+        "power",
+        "performance",
+        "strength",
+        "neuromuscular"
+      ]
+    },
+    {
+      "pmid": "43240216",
+      "title": "Musculoskeletal Injuries Prediction and Load Management in Military Training Programs Using Continuous Data Collection Smartwatches.",
+      "journal": "Journal of strength and conditioning research",
+      "journal_issn": "1064-8011",
+      "discipline": "physiology",
+      "date": "2026-Dec-24",
+      "authors": "Shany Funk, Maya Reiner, Itay Ketko et al.",
+      "abstract": "Funk, S, Reiner, M, Ketko, I, Kuflik, T, Hoffman, JR, Rabotin, A, and Kodesh, E. Musculoskeletal injuries prediction and load management in military training programs using continuous data collection smartwatches. J Strength Cond Res XX(X): 000-000, 2026-Wearable sensor technology enables continuous monitoring of internal and external training loads and may support early identification of musculoskeletal injury (MSKI) risk in physically demanding environments. This study aimed to use long-term wearable data to quantify real-world training loads, evaluate physiological responses to training demands, and identify soldiers at increased risk of MSKI. Thirty soldiers from a special operations unit were continuously monitored over a 22-week training program using smartwatches that recorded heart rate, sleep metrics, daily distance, and stress levels. A machine-learning model was developed to detect elevated injury risk. Actual weekly distances exceeded planned targets in 95.5% of the training weeks. During the training program, soldiers demonstrated significant improvements in body composition, including a 4.6% reduction in body fat (p < 0.001) and a 2.2-kg increase in body mass (p = 0.002). Overall, 70% of the soldiers sustained an MSKI. Compared with noninjured soldiers, the injured group showed lower standardized daily distance (-0.21 vs. 0.00), more time spent at rest or minimal activity (zone 0: 0.24 vs. -0.07), less high-intensity activity (zone 2+: -0.18 vs. 0.20), fewer steps (-0.23 vs. 0.08), shorter sleep duration (-0.12 vs. 0.02), more wake time (0.02 vs. -0.11), reduced rapid eye movement sleep (-0.05 vs. 0.11), and higher stress levels (0.05 vs. -0.11), with all differences reaching statistical significance (p < 0.05). The predictive model achieved 83% accuracy in identifying injury risk 1 week before occurrence (precision = 0.82, recall = 0.79, F1 = 0.81). These findings demonstrate that continuous wearable monitoring provides an objective measure of real-world training exposure, enabling comparison between actual and planned training loads and supporting the development of an early-warning model for MSKI risk in military training environments.",
+      "doi": "10.1519/JSC.0000000000005752",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240216/",
+      "relevance": 9,
+      "matched": [
+        "training",
+        "strength",
+        "heart rate",
+        "injury"
+      ]
+    },
+    {
+      "pmid": "43240099",
+      "title": "Percentage-Based Change of Direction Deficit More Directly Measures Change of Direction Ability at the NFL Combine Than Absolute Measures.",
+      "journal": "Journal of strength and conditioning research",
+      "journal_issn": "1064-8011",
+      "discipline": "physiology",
+      "date": "2026-Dec-24",
+      "authors": "J Bryan Mann, Benjamin P Doyle, Jonathon Weakley et al.",
+      "abstract": "Mann, JB, Doyle, BP, Weakley, J, Yentes, JM, Chengavarayan, KP, and Riechman, SE. Percentage-based change of direction deficit more directly measures change of direction ability at the NFL combine than absolute measures. J Strength Cond Res XX(X): 000-000, 2026-Change of direction deficit (CODD) was developed to isolate change of direction (COD) performance from linear sprint ability, though literature supporting its construct validity in American football players remains scarce. This study aimed to (a) characterize interposition group differences in absolute (aCODD) and relative, percentage-based (rCODD) CODD, and (b) determine which calculation method is less mathematically confounded by linear sprinting performance in the context of American football. Both CODD scores were calculated from 40Y and ProA times at the National Football League Combine from 2000 to 2025 (n = 4,949). Absolute CODD refers to the absolute time difference between ProA and 40Y, whereas rCODD was defined as aCODD/40Y × 100%. Omnibus and post hoc tests compared CODD scores between position groups. Semi-partial R2 values from rank-based regression models (CODD ∼40Y, body mass) quantified the variance in each CODD measure explained by non-COD factors. Significance was set at α = 0.05. Both CODD scores differed significantly between all position groups (p < 0.05) except rCODD between linemen and quarterbacks. Relative relationships were consistent regardless of calculation method. Semi-partial R2 values for mean 40Y velocity were smaller for rCODD than for aCODD (all positions, p < 0.001), indicating that rCODD is less influenced by sprinting ability than aCODD. This is the first study to derive CODD from non-equidistant sprint and COD tests, and our findings support previous work proposing that percentage-based CODD is the optimal approach for isolating COD ability from linear sprinting. Relative, percentage-based CODD may help coaches identify athletes with COD deficiencies relative to their sprinting ability, helping to guide targeted interventions for underlying issues.",
+      "doi": "10.1519/JSC.0000000000005784",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240099/",
+      "relevance": 5,
+      "matched": [
+        "strength",
+        "sprint",
+        "performance",
+        "athlete"
+      ]
+    },
+    {
+      "pmid": "43240097",
+      "title": "The Raw Turn: Displacement, Demography, and Return in USA Powerlifting, 2000-2019.",
+      "journal": "Journal of strength and conditioning research",
+      "journal_issn": "1064-8011",
+      "discipline": "physiology",
+      "date": "2026-Dec-24",
+      "authors": "Arthur Lynch, Conor Heffernan",
+      "abstract": "",
+      "doi": "10.1519/JSC.0000000000005787",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240097/",
+      "relevance": 2,
+      "matched": [
+        "power"
+      ]
+    },
+    {
+      "pmid": "43240555",
+      "title": "Internal and External Loads Experienced During Training Drills and Official Games: An Exploratory Study in U16 Male Basketball Players.",
+      "journal": "International journal of sports physiology and performance",
+      "journal_issn": "1555-0265",
+      "discipline": "physiology",
+      "date": "2026-Dec-24",
+      "authors": "Isadora Silva, Gonçalo Gonçalves, Paulo Neta et al.",
+      "abstract": "PURPOSE: This exploratory study quantified the internal and external loads accumulated by youth basketball players during training drills and identified those that elicited loads most similar to or divergent from official competition. METHODS: A convenience sample of 13 U16 male basketball players (age = 15.30 [0.88] y) competing in the Portuguese National Championship was monitored during 32 training sessions and 10 official games over 10 consecutive regular season weeks. Drills were classified by confrontation format and court size, and clustered into technical, tactical, or game-based drills. Internal load was assessed using peak heart rate (HR), mean HR, relative HR, and the summated-HR-zones model. External load was measured through Player Load, dynamic stress load, impacts, steps, and jumps. All variables were normalized per minute. Comparisons were conducted using the paired samples t test, with Hedges' g used for effect size. RESULTS: Mean outcomes suggested that players experienced greater internal and external loads during game-based drills. The 5v5 scrimmage and 3v2 X-court drills appeared to elicit HR values comparable to competition (P > .05; small-to-large g), whereas the 3v3 X-court elicited higher Player Load and dynamic stress load than competition (P < .05; large g). Technical drills tended to generate more impacts and jumps (P < .05; small-to-large g). CONCLUSIONS: If confirmed by appropriately powered studies, the findings suggest that coaches could prioritize game-based and tactical drills when the goal is to replicate physical game demands during practice.",
+      "doi": "10.1123/ijspp.2026-0156",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240555/",
+      "relevance": 8,
+      "matched": [
+        "training",
+        "power",
+        "heart rate"
+      ]
+    },
+    {
+      "pmid": "43241592",
+      "title": "From Education to Practice: A Mixed Methods Study of Experiential Learning and Aerobic Exercise Prescription in Physical Therapy.",
+      "journal": "Physical therapy",
+      "journal_issn": "0031-9023",
+      "discipline": "fascia",
+      "date": "2026-Dec-25",
+      "authors": "Wendy Romney, Leigh Ronald, Suzanne Trojanowski et al.",
+      "abstract": "IMPORTANCE: Moderate- to high-intensity aerobic exercise is inconsistently prescribed and frequently underdosed in physical therapy practice. OBJECTIVE: The objective was to examine whether experiential learning participation focused on aerobic exercise intensity was associated with differences in knowledge, attitudes, confidence, organizational/environmental influences and aerobic exercise prescription by graduating physical therapy students and early career physical therapists, to explore factors influencing implementation, and integrate the findings. DESIGN: We used a concurrent mixed methods design. SETTING: The study was conducted in multiple clinical settings. PARTICIPANTS: Ninety-seven students and physical therapists completed the survey and 32 participated in focus groups. INTERVENTIONS(S) OR EXPOSURE(S): We compared experiential learning to a traditional curriculum. MAIN OUTCOME(S) AND MEASURE(S): A survey assessed knowledge, attitudes, confidence, organizational/environmental influences and aerobic exercise prescription. Independent t-tests compared experiential learning to traditional curriculum groups and graduating students to early career clinicians. Focus groups were analyzed using a rapid matrix-based framework analysis, with deductive coding guided by the Consolidated Framework for Implementation Research (CFIR), followed synthesis of findings across CFIR constructs. Mixed methods integration used a side-by-side comparison. RESULTS: No significant quantitative differences were found between experiential learning and traditional curriculum groups or between graduates and early career clinicians across domains. Qualitative findings identified 4 categories: work culture, individual characteristics, patient factors, and available resources. Participants reported high knowledge, confidence, and positive attitudes; however, implementation was constrained by clinical culture, time pressures, and resource limitations, and clinical instructor influence. Mixed methods integration demonstrated overall convergence; however, partial divergence emerged within culture and resources. CONCLUSION: Experiential learning was not associated with differences in aerobic exercise prescription. Clinical and organizational factors appear to limit translation of knowledge into practice. RELEVANCE: Educational strategies alone may be insufficient to change clinical behavior, suggesting implementation strategies targeting workplace culture, time constraints, and resources may be necessary to improve evidence-based aerobic exercise prescription in physical therapy.",
+      "doi": "10.1093/ptj/pzag147",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241592/",
+      "relevance": 3,
+      "matched": [
+        "exercise"
+      ]
+    },
+    {
+      "pmid": "43240902",
+      "title": "Associations of Maternal Milk Lactotypes with Growth and Brain Structure in Very Preterm Infants.",
+      "journal": "The Journal of nutrition",
+      "journal_issn": "0022-3166",
+      "discipline": "nutrition",
+      "date": "2026-Dec-24",
+      "authors": "Paige K Berger, Ruixuan Li, Manasa Kuncham et al.",
+      "abstract": "BACKGROUND: Human milk microbiota can be classified into distinct lactotypes, or clusters of microbial community structures, that may influence early growth and brain structure via colonization of the infant gut microbiome. OBJECTIVE: We aimed to identify these lactotypes during neonatal hospitalization and determine their associations with growth and brain structure among very preterm infants. METHODS: In 134 infants born <32 weeks' gestation, maternal milk samples were collected at 2 weeks' chronological age (CA) and 36 weeks' postmenstrual age (PMA). Relative abundances of microbiota were measured using 16S rRNA sequencing and grouped into lactotypes via K-means clustering. Anthropometry, body composition, and neuroimaging-derived brain volumes were measured at term-corrected age. Adjusted mixed linear regression was used to estimate differences in neonatal outcomes across lactotypes. RESULTS: Six distinct lactotypes were identified. There were no associations of lactotypes at 2 weeks' CA with neonatal outcomes. At 36 weeks' PMA, compared to the Pseudomonas-Staphylococcus lactotype, the Staphylococcus-Streptococcus lactotype was associated with greater fat mass (β=0.71, 95% CI: 0.14, 1.29) and body fat percent z-scores (β=0.75, 95% CI: 0.14, 1.35), whereas the Staphylococcus-mixed lactotype was associated with greater head circumference z-score (β= 0.40, 95% CI: 0.01, 0.80). The Staphylococcus-mixed lactotype demonstrated an association with larger total and cortical gray matter volumes, although findings were not statistically significant (Ps≤0.09). CONCLUSIONS: Our findings suggest that distinct lactotypes are linked to adiposity and head size in very preterm infants that may shape developmental trajectories.",
+      "doi": "10.1016/j.tjnut.2026.101997",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240902/",
+      "relevance": 3,
+      "matched": [
+        "fat",
+        "body composition",
+        "fat mass"
+      ]
+    },
+    {
+      "pmid": "43240901",
+      "title": "Intakes of Different Protein Sources and Macronutrient Substitution Were Associated with Colorectal Cancer Odds: A Multicenter Case-Control Study in Iran.",
+      "journal": "The Journal of nutrition",
+      "journal_issn": "0022-3166",
+      "discipline": "nutrition",
+      "date": "2026-Dec-24",
+      "authors": "Monireh Sadat Seyyedsalehi, Fatemeh Toorang, Bahareh Sasanfar et al.",
+      "abstract": "BACKGROUND: Colorectal cancer (CRC) is a common nutrition-related cancer, but associations with protein intake may vary by protein source because different sources provide distinct nutrients and bioactive compounds. This study investigated the associations of total protein intake, protein types, and macronutrient substitution with CRC odds in a large multicenter case-control study in Iran. METHODS: Data were collected from 833 CRC cases and 3,158 cancer-free controls enrolled between 2017 and 2020 in the multicenter IROPICAN case-control study in Iran, using validated questionnaires assessing diet and lifestyle. Protein intake was categorized into quintiles. Multivariable logistic regression was used to estimate odds ratios (ORs) and 95% confidence intervals (CIs), adjusting for energy intake and potential confounders. Substitution models evaluated the associations of replacing one macronutrient or protein type with another. RESULTS: Higher total protein intake was associated with higher CRC odds (per 1% energy increase OR = 1.10, 95% CI: 1.06-1.15), as was animal protein intake (OR = 1.11, 95% CI: 1.07-1.16). Plant protein intake showed a borderline inverse association with CRC odds (OR = 0.93, 95% CI: 0.85-1.00), with an inverse association for colon cancer (OR = 0.82, 95% CI: 0.74-0.92), but not rectal cancer (OR = 1.03, 95% CI: 0.93-1.15). Substitution analyses showed that replacing 5% of energy from total protein with carbohydrates or fats was associated with lower CRC odds (OR = 0.73, 95% CI: 0.61-0.88, and OR = 0.83, 95% CI: 0.69-0.99, respectively). Replacing plant protein with animal protein was associated with higher CRC odds (OR = 2.15, 95% CI: 1.46-3.18), whereas substitution with carbohydrates was not significant (OR = 1.31, 95% CI: 0.92-1.85). CONCLUSIONS: Higher total and animal-based protein intake were associated with higher CRC odds, whereas higher plant-based protein intake was associated with a modestly lower odds, particularly for colon cancer. These findings suggest that the type of protein may be relevant to CRC odds. Further studies are needed to confirm these associations and clarify the potential role of protein types in CRC prevention.",
+      "doi": "10.1016/j.tjnut.2026.101996",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240901/",
+      "relevance": 11,
+      "matched": [
+        "nutrient",
+        "protein",
+        "nutrition",
+        "carbohydrate",
+        "fat",
+        "diet"
+      ]
+    },
+    {
+      "pmid": "43241472",
+      "title": "Acute beta-caryophyllene supplementation improves static apnea duration in elite divers: a double-blind crossover trial.",
+      "journal": "Journal of the International Society of Sports Nutrition",
+      "journal_issn": "1550-2783",
+      "discipline": "nutrition",
+      "date": "2026-Dec-30",
+      "authors": "Chien-Chang Ho, Yi-Jie Shiu, Yi-Chun Tsou et al.",
+      "abstract": "BACKGROUND: The purpose of this study was to investigate the effect of supplementation with β-caryophyllene (BCP), which activates cannabinoid receptor 2 (CB2), on the duration of maximal static apnea. METHODS: Fourteen elite freedivers (age: 32 ± 6 years; height: 174 ± 6 cm; mass: 74 ± 11 kg) participated in both the BCP trial (BCP) and the placebo trial (PLA) in a randomized, double-blind, crossover study. Following the resting metabolic rate (RMR) test, participants ingested the 200 mg BCP capsule (BCP trial) or placebo capsule (PLA trial) and rested for 30 min. The RMR, cerebral and thigh tissue saturation index (TSI) were then reassessed before a single maximal static apnea test. During the maximal static apnea test, heart rate and cerebral and thigh TSI were recorded. Immediately after the test, participants reported their blood oxygen saturation and ratings of perceived exertion (RPE). RESULTS: The apneic time from maximal apnea was significantly greater in the BCP trial than in the PLA trial (+11.72%, P = 0.007). RMR before the maximal static apnea test was significantly lower in the BCP trial (-8.8%, P = 0.046). The RPE scores (-44.6%, P = 0.001) and cerebral TSI levels (-13.1%, P = 0.043) were significantly lower in the BCP trial than in the PLA trial at the end of the test. However, there were no significant differences between the two trials in either cerebral and leg TSI levels or blood oxygen saturation during the static apnea test. CONCLUSIONS: This study suggested that beta-caryophyllene supplementation improved maximum voluntary static apnea duration, whereas the underlying mechanisms remain unresolved and require direct experimental verification.",
+      "doi": "10.1080/15502783.2026.2779919",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241472/",
+      "relevance": 3,
+      "matched": [
+        "supplement"
+      ]
+    },
+    {
+      "pmid": "43241276",
+      "title": "Ashwagandha supplementation and exercise performance: a three-level meta-analysis.",
+      "journal": "Journal of the International Society of Sports Nutrition",
+      "journal_issn": "1550-2783",
+      "discipline": "nutrition",
+      "date": "2026-Dec-30",
+      "authors": "Zhu Huang, Hengzhi Deng, Dongsheng Liu et al.",
+      "abstract": "BACKGROUND: The effects of Withania somnifera (ashwagandha) supplementation on exercise performance remain uncertain because of heterogeneity across trials and differences in performance outcomes. This systematic review and three-level meta-analysis evaluated its ergogenic effects and explored potential moderators. METHODS: Six electronic databases were searched from inception to October 1, 2026, for randomized controlled trials investigating ashwagandha supplementation and exercise performance in healthy adults. Seventeen studies involving 860 participants contributed 99 effect sizes. A three-level random-effects model with restricted maximum likelihood estimation was used to calculate pooled Hedges' g and 95% confidence intervals (CIs). Subgroup analyzes and linear and cubic polynomial meta-regressions were conducted to explore potential moderators. Evidence certainty was assessed using GRADE. RESULTS: Ashwagandha supplementation significantly improved overall exercise performance (Hedges' g = 0.58, 95% CI [0.37, 0.79], p < 0.001). However, substantial heterogeneity was observed, and the 95% prediction interval (-0.37 to 1.53) crossed zero. Significant improvements were observed in aerobic endurance (g = 0.65, 95% CI [0.37, 0.92]) and strength (g = 0.67, 95% CI [0.23, 1.11]), whereas effects on muscular endurance and power were not statistically significant. Neither supplementation dosage nor intervention duration was a significant moderator. The overall certainty of evidence was rated as low. CONCLUSIONS: Ashwagandha supplementation may improve exercise performance, particularly aerobic endurance and strength. However, heterogeneity, uncertainty across study settings, and low-certainty evidence limit confidence in the consistency of these benefits. Further high-quality randomized trials are warranted to establish optimal supplementation strategies and identify populations most likely to benefit.",
+      "doi": "10.1080/15502783.2026.2756711",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241276/",
+      "relevance": 9,
+      "matched": [
+        "supplement",
+        "exercise",
+        "performance"
+      ]
+    }
+  ]
+}
