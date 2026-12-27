@@ -1,0 +1,89 @@
+{
+  "updated": "2026-12-27",
+  "articles": [
+    {
+      "pmid": "43241919",
+      "title": "Vitamin D deficiency disrupts morphofunctional adaptations in brown adipose tissue of lactating rats.",
+      "journal": "The Journal of physiology",
+      "journal_issn": "0022-3751",
+      "discipline": "physiology",
+      "date": "2026-Dec-25",
+      "authors": "Matheus L Moro, João B Camargo Neto, Leticia C Ruiz et al.",
+      "abstract": "Lactation imposes high energetic demands and requires metabolic adaptations in the maternal organism, including the inactivation of brown adipose tissue (BAT) through mechanisms that remain poorly understood. Because circulating calcitriol (1,25-dihydroxyvitamin D3) levels increase during this physiological state to support calcium mobilization, we hypothesized that calcitriol contributes to the suppression of BAT thermogenic activity during lactation. We monitored interscapular BAT (iBAT) and body temperature throughout lactation and the post-weaning period and analysed tissue morphology, protein content and molecular signalling pathways. Lactation was accompanied by marked iBAT suppression, characterized by tissue atrophy and loss of UCP1 and OXPHOS proteins, preceding the rise in maternal body temperature. Elevated circulating calcitriol was closely associated with these changes, because dietary vitamin D deficiency (VDD) attenuated the reduction in iBAT temperature, preserved OXPHOS (oxidative phosphorylation) protein levels and limited tissue atrophy, without affecting UCP1 or maternal body temperature. VDD also did not alter plasma prolactin levels but reduced milk calcium content and impaired offspring body composition. At the molecular level, iBAT atrophy in control lactating rats was associated with downregulation of AKT/mTOR/S6rp signalling. In contrast, the post-weaning period showed a reversal of this profile, with increased AKT and mTOR phosphorylation and elevated noradrenaline levels, indicating activation of protein synthesis to restore thermogenic machinery. In rats with VDD, the prevention of iBAT atrophy during lactation occurred alongside AKT/mTOR inactivation, suggesting that calcitriol contributes to the suppression of iBAT thermogenesis during lactation by modulating tissue trophicity and OXPHOS through a pathway independent of UCP1 and AKT signalling. KEY POINTS: The active form of vitamin D (calcitriol) and core body temperature increase during lactation, while brown adipose tissue thermogenesis is suppressed as an adaptive response. Calcitriol has been shown to inhibit the differentiation and function of brown adipocytes in vitro, although its physiological role in the context of metabolism and thermoregulation during lactation remains unknown. Here, we monitored body temperature and brown adipose tissue temperature longitudinally in vitamin D-deficient rats during lactation and post-weaning to test the hypothesis that the increase in calcitriol during lactation would be important to the physiological inhibition of brown adipose tissue thermogenesis. Vitamin D deficiency in lactating rats mitigates the increase in serum calcitriol, completely blunting brown adipose tissue atrophy and the loss of thermogenic function induced by lactation. Our finding revels that calcitriol has a non-canonical physiological role, inhibiting brown adipose tissue thermogenesis during lactation.",
+      "doi": "10.1113/JP291693",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241919/",
+      "relevance": 6,
+      "matched": [
+        "adaptation",
+        "metabolic",
+        "metabolism",
+        "thermoregulation"
+      ]
+    },
+    {
+      "pmid": "43241768",
+      "title": "Go with the flow: Contrast-enhanced ultrasound for the assessment of diaphragm perfusion in humans.",
+      "journal": "The Journal of physiology",
+      "journal_issn": "0022-3751",
+      "discipline": "physiology",
+      "date": "2026-Dec-25",
+      "authors": "Ken D O'Halloran",
+      "abstract": "",
+      "doi": "10.1113/JP292984",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241768/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43241765",
+      "title": "Tactile stimulation transiently disrupts encoding of whisker position by cerebellar molecular layer interneuron ensembles.",
+      "journal": "The Journal of physiology",
+      "journal_issn": "0022-3751",
+      "discipline": "physiology",
+      "date": "2026-Dec-25",
+      "authors": "Elisabeth M M Meyer, Paul Chadderton",
+      "abstract": "Molecular layer interneurons (MLIs) within the cerebellar cortex mediate feed-forward inhibition onto Purkinje cells, positioning them as pivotal modulators of cerebellar output. We asked how motor patterns and salient sensory input influence MLI population activity during active whisking and tactile interactions. Utilizing two-photon calcium imaging combined with high-speed videography, we examined MLI population dynamics in awake, behaving mice engaged in voluntary whisker movements. Our results demonstrate that during free whisking, MLI population activity reliably tracks whisker position, yielding uniform graded responses that provide stable and precise representations over time. Tactile contact with external stimuli evokes additional MLI activation that varies in strength between cells. Sensory input transiently disrupts the linear relationship between MLI activity and whisker position and may account for rapid synchronous inhibition of Purkinje cell spiking activity following tactile stimulation. These findings indicate that MLI populations in Crus 1 carry a stable, linearly decodable representation of whisker position that is transiently perturbed when the whiskers encounter an object. This disruption could signal unexpected sensory input to downstream Purkinje cells. Such signals can alert the brain to novel happenings and be used to update motor commands, thereby contributing to cerebellar function in response to environmental changes. KEY POINTS: The cerebellum helps coordinate behaviour by combining movement signals with sensory feedback. Cerebellar output neurons, Purkinje cells, are controlled by inhibitory neurons called molecular layer interneurons. How these interneurons respond during movement and touch is unclear. We imaged the activity of molecular layer interneurons in awake mice as they moved their whiskers. Their combined activity closely tracked whisker position, so that position could be predicted from activity alone. When the whiskers touched an object, the interneurons showed an additional, faster burst of activity. This additional activity briefly disrupted the link between interneuron activity and whisker position. It could signal unexpected contact to Purkinje cells, helping the cerebellum adjust movement when it meets an unexpected obstacle.",
+      "doi": "10.1113/JP289939",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241765/",
+      "relevance": 1,
+      "matched": [
+        "strength"
+      ]
+    },
+    {
+      "pmid": "43242275",
+      "title": "Impact of Western Diet Consumption on Renal Injury in a Rat Model of Polyendocrine Metabolic Ovarian Syndrome (PMOS).",
+      "journal": "American journal of physiology. Endocrinology and metabolism",
+      "journal_issn": "0193-1849",
+      "discipline": "physiology",
+      "date": "2026-Dec-25",
+      "authors": "John Agbo, Ngoc Hoang, Alex Willis et al.",
+      "abstract": "Polyendocrine metabolic ovarian syndrome (PMOS) is a new name for the formerly called polycystic ovary syndrome (PCOS), the most common endocrinopathy in reproductive-age women. The new name reflects the heterogeneity and multiorgan effects of the syndrome. PMOS is associated with increased risk of hypertension and renal injury. Despite the overall beneficial effects of hypocaloric diets in PMOS, there is a lack of understanding of the impact of the western diet (WD, rich in fat and sucrose) on renal health in PMOS. Using a well-characterized rat model of PMOS, the hyperandrogenemic females (HAF), we tested the hypothesis that WD consumption induces renal mitochondrial dysfunction and exaggerates renal injury in HAF. Our results show that WD accelerates obesity, increases relative fat mass, and decreases relative lean mass in HAF rats. At 22 weeks of age, regardless of diet, HAF rats have increased proteinuria, albuminuria, and their ratios to urinary creatinine. Yet, urinary kidney injury molecule-1 (proximal tubular injury marker), and renal mitochondrial long-chain fatty acid oxidation and complex IV respiration are only increased in HAF on WD (HAF-WD). Renal cortical mitochondrial superoxide dismutase (SOD)2 and serum creatinine are increased by androgens (variable effect), and renal cortical cytosolic SOD1 is decreased in both HAF-WD and HAF on control diet (HAF-CD). Interestingly, diet and androgens interact significantly to alter mitochondrial aconitase activity (a marker of mitochondrial oxidative damage), suggesting greater mitochondrial oxidative damage in HAF-CD. On the other hand, renal cortical cytosolic catalase activity was significantly increased only in HAF-WD, suggesting mitochondria-independent renal oxidative stress. In conclusion, PMOS-associated renal injury has distinct underlying mechanisms that are diet-dependent. These findings advance our understanding of how diet influences the interaction between PMOS and renal health.",
+      "doi": "10.1152/ajpendo.90174.2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242275/",
+      "relevance": 7,
+      "matched": [
+        "metabolic",
+        "injury",
+        "mitochondrial"
+      ]
+    },
+    {
+      "pmid": "43242271",
+      "title": "Changes to the circulatory and skeletal muscle proteomic landscape during significant weight loss and regain.",
+      "journal": "American journal of physiology. Endocrinology and metabolism",
+      "journal_issn": "0193-1849",
+      "discipline": "physiology",
+      "date": "2026-Dec-25",
+      "authors": "Megan E Rosa-Caldwell, Konstantinos Stefanakis, Pieter J Koopmans et al.",
+      "abstract": "Severe caloric restriction (CR) produces substantial loss of skeletal muscle mass and function, yet the molecular adaptations within skeletal muscle and the extent to which they reverse following weight regain remain poorly characterized. Purpose: Evaluate skeletal muscle and circulating proteomic responses to severe CR and subsequent weight regain. Methods: Female Sprague Dawley rats (8 weeks of age) underwent severe CR for 30 days via ∼50% food restriction. Following CR procedures, a sub-set of rats were provided food ad libitum to facilitate weight gain for 30 days (CR-WG). CR (n=8) and CR-WG (n=8) rats were compared to ad libitum control rats (CON, n=8). Following interventions, gastrocnemius and serum samples were collected and analyzed with high-depth aptamer-based proteomics (SomaScan). Results: Severe CR markedly reduced body weight, adiposity, muscle size, and muscle function and was accompanied by extensive remodeling of the skeletal muscle and serum proteomes. Weight gain restored body weight and several measures of tissue size, whereas gastrocnemius mass and grip strength remained lower than CON. There were few FDR differences between CR-WG and CON in either muscle or serum. The magnitude and direction of responses differed between skeletal muscle and serum, with limited concordance between tissues. Conclusion: Severe CR produces extensive, tissue-specific proteomic remodeling that is broadly reversed during subsequent weight regain, although proteomic and phenotypic responses do not necessarily mirror each other. These paired skeletal muscle and serum proteomic datasets provide a resource for identifying candidate biological pathways and circulating markers associated with severe energy deficit and subsequent weight regain.",
+      "doi": "10.1152/ajpendo.90021.2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242271/",
+      "relevance": 2,
+      "matched": [
+        "strength",
+        "adaptation"
+      ]
+    }
+  ]
+}
