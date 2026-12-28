@@ -13,7 +13,7 @@
       "latest_articles": 236,
       "raw_articles": 300,
       "fascia_lines": 6,
-      "agent_drafts": 58
+      "agent_drafts": 64
     }
   },
   "disciplines": [
@@ -6843,8 +6843,92 @@
     ]
   },
   "agent_drafts": {
-    "updated": "2026-12-21 09:43",
+    "updated": "2026-12-28 10:32",
     "items": [
+      {
+        "pmid": "43112801",
+        "title": "Acute exercise couples circulating and cerebral lactate responses but dissociates cerebral lactate accumulation from relative FDG uptake.",
+        "discipline": "physiology",
+        "principle": "急性运动后，全血乳酸升高与后扣带回皮层及辅助运动区的脑乳酸升高呈正相关，但脑乳酸变化与区域相对FDG摄取变化不相关。",
+        "mechanism": "运动增加全身乳酸可用性，乳酸可跨血脑屏障进入脑组织并反映在局部MRS乳酸信号中；而18F-FDG摄取反映葡萄糖类似物摄取，受多种代谢因素调节，因此与局部乳酸池变化解耦。",
+        "evidence_level": "B",
+        "evidence_note": "单项人体研究，28名健康体力活动成人，配对区域分析27对MRS及27套PET数据；为观察性运动模型，样本量有限，不能确立因果。",
+        "application": "可能用于解释运动后脑乳酸与脑葡萄糖代谢指标并非可互换；在运动生理监测中倾向分别评估全身乳酸、局部代谢物与FDG摄取。",
+        "counterexample": "在运动强度、持续时间或受试者健康状态不同，或使用不同MRS/PET定量方法时，脑乳酸与FDG摄取的关系可能不同；摘要未提供其他人群数据。",
+        "confidence": 0.8,
+        "status": "draft",
+        "generated_at": "2026-12-28 10:32"
+      },
+      {
+        "pmid": "43110701",
+        "title": "Influence of EMG-derived muscle activation patterns on estimated knee contact force during walking in patients with knee osteoarthritis.",
+        "discipline": "anatomy",
+        "principle": "在膝骨关节炎患者步行中，将EMG衍生的肌肉激活模式纳入肌骨模型会提高估计的第一峰值总膝接触力，并改变内外侧接触力分布。",
+        "mechanism": "股外侧肌与股二头肌、股外侧肌与腓肠肌外侧头的共收缩增加，使模型估计的内侧和外侧膝接触力均升高，且外侧升高更多，从而降低内侧占总接触力比例。",
+        "evidence_level": "B",
+        "evidence_note": "单项横断面研究，65名膝骨关节炎患者，采集步态运动学、动力学和表面EMG；模型估计结果依赖模型假设，不能直接等同于体内真实接触力。",
+        "application": "可能用于康复步态分析中更个体化地估计膝负荷；倾向关注股外侧肌-股二头肌及股外侧肌-腓肠肌外侧头共收缩对膝负荷分布的影响。",
+        "counterexample": "在非膝骨关节炎人群、不同步行速度或不同肌肉激活模式下，EMG信息对膝接触力估计的影响可能不同；摘要未验证模型估计与体内测量的直接一致性。",
+        "confidence": 0.75,
+        "status": "draft",
+        "generated_at": "2026-12-28 10:32"
+      },
+      {
+        "pmid": "43106617",
+        "title": "Motor control exercises versus general strength training for non-specific chronic low back pain: a systematic review and meta‑analysis of lumbopelvic neuromuscular properties.",
+        "discipline": "fascia",
+        "principle": "在非特异性慢性下背痛成人中，运动控制训练与一般力量训练相比，对腹横肌激活能力和躯干屈肌耐力的合并效应可能倾向运动控制训练，但采用Hartung-Knapp-Sidik-Jonkman置信区间后不显著。",
+        "mechanism": "运动控制训练可能更针对腹横肌激活与躯干屈肌耐力等腰盆神经肌肉控制属性；但纳入研究异质性及统计方法影响合并效应稳定性。",
+        "evidence_level": "A",
+        "evidence_note": "系统综述与随机效应荟萃分析，纳入10项随机对照试验的18篇报告；39项结局中仅8项可合并，主要效应在Hartung-Knapp-Sidik-Jonkman置信区间下不显著，证据确定性受异质性和结局限制。",
+        "application": "可能用于下背痛康复中在一般力量训练之外考虑运动控制训练以改善腹横肌激活和躯干屈肌耐力；但不应据此断言其优于一般力量训练。",
+        "counterexample": "当采用更保守的置信区间、不同训练时长或不同下背痛亚组时，组间差异可能不成立；摘要显示其他合并结局无显著组间差异。",
+        "confidence": 0.7,
+        "status": "draft",
+        "generated_at": "2026-12-28 10:32"
+      },
+      {
+        "pmid": "43103469",
+        "title": "Prenatal Paternal Dietary Patterns are Associated with Childhood Adiposity and Obesity in the Prospective Canadian CHILD Cohort Study.",
+        "discipline": "nutrition",
+        "principle": "父亲孕前“谨慎型”饮食模式评分每增加1个标准差，与8岁子女较低的BMI z评分、体脂百分比、腰高比z评分及较低肥胖和临床前肥胖 odds 相关。",
+        "mechanism": "父亲孕前饮食模式可能通过家庭饮食环境、遗传或表观遗传等途径影响子代脂肪积累；摘要仅支持关联，未确定具体机制。",
+        "evidence_level": "B",
+        "evidence_note": "前瞻性队列研究，1693对父子/父女；多变量模型调整父亲孕前特征和母亲饮食，并做敏感性分析；为观察性关联，不能证明因果，摘要末尾部分结果被截断。",
+        "application": "可能用于孕前家庭营养干预中关注父亲饮食质量；倾向将父亲“谨慎型”饮食作为子代肥胖风险的相关因素之一。",
+        "counterexample": "在母亲孕前体重正常、不同家庭社会经济背景或不同饮食测量方式下，关联强度可能不同；摘要显示在母亲超重或肥胖时关联更明显，且不能排除残余混杂。",
+        "confidence": 0.7,
+        "status": "draft",
+        "generated_at": "2026-12-28 10:32"
+      },
+      {
+        "pmid": "43102483",
+        "title": "Myoglobin-dependent regulation of mitochondrial bioenergetics and glucose metabolism in murine C2C12 skeletal muscle myotubes.",
+        "discipline": "physiology",
+        "principle": "在C2C12小鼠骨骼肌肌管中，肌红蛋白敲除降低总ATP产生并改变糖酵解与氧化代谢贡献，且这些肌红蛋白相关效应在所用乳酸处理条件下不依赖乳酸。",
+        "mechanism": "肌红蛋白可能参与骨骼肌葡萄糖摄取、糖酵解与氧化磷酸化之间的燃料分配及线粒体功能调节；肌红蛋白缺失时糖酵解来源ATP降低，总ATP产生下降。",
+        "evidence_level": "B",
+        "evidence_note": "体外细胞机制研究，使用C2C12小鼠骨骼肌肌管三种肌红蛋白基因型，乳酸处理1.8-8.0 mM、3-24 h；为细胞模型，不能直接外推人体。",
+        "application": "可能用于理解肌红蛋白在骨骼肌燃料运输和线粒体功能中的作用；在运动生理研究中倾向将肌红蛋白视为代谢调节因子而非仅氧储存蛋白。",
+        "counterexample": "在人体骨骼肌、不同乳酸浓度或不同细胞模型中，肌红蛋白对葡萄糖代谢和ATP产生的作用可能不同；摘要仅支持C2C12细胞模型中的乳酸非依赖效应。",
+        "confidence": 0.75,
+        "status": "draft",
+        "generated_at": "2026-12-28 10:32"
+      },
+      {
+        "pmid": "43083641",
+        "title": "Reliability and Minimal Detectable Change of Training Efficiency Index During Preseason and In-Season Training in Professional Rugby League Athletes.",
+        "discipline": "physiology",
+        "principle": "职业橄榄球联赛运动员的训练效率指数按周汇总比按日估计更可靠，且季前训练期比赛季中训练期更可靠。",
+        "mechanism": "训练效率指数整合5项外部负荷变量与Edwards TRIMP；周汇总可平均单次训练波动，季前训练结构相对稳定，因此减少运动员内变异并提高可靠性。",
+        "evidence_level": "B",
+        "evidence_note": "单项可靠性研究，39名职业橄榄球联赛运动员，2025赛季两个4周区块（季前14次、赛季中11次训练）；使用方差成分线性混合模型估计ICC、CV和最小可检测变化，摘要部分结果被截断。",
+        "application": "可能用于训练负荷监测中优先采用周汇总训练效率指数，并在季前建立个体基线；倾向结合最小可检测变化解释变化是否超出测量误差。",
+        "counterexample": "在训练结构高度不稳定的赛季阶段、不同运动项目或不同外部负荷变量组合下，周汇总的可靠性可能下降；摘要未提供所有ICC和MDC完整数值。",
+        "confidence": 0.7,
+        "status": "draft",
+        "generated_at": "2026-12-28 10:32"
+      },
       {
         "pmid": "42965622",
         "title": "Visual external focus of attention modulates corticospinal excitation-inhibition balance after acute exercise.",
@@ -7661,5 +7745,5 @@
       }
     ]
   },
-  "built_at": "2026-12-28 01:53"
+  "built_at": "2026-12-28 02:32"
 }
