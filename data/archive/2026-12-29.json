@@ -1,0 +1,356 @@
+{
+  "updated": "2026-12-29",
+  "articles": [
+    {
+      "pmid": "43244275",
+      "title": "Using diceCT to estimate error in 3D jaw muscle modeling approaches, and its significance for soft tissue reconstruction in paleobiology.",
+      "journal": "Journal of anatomy",
+      "journal_issn": "0021-8782",
+      "discipline": "anatomy",
+      "date": "2026-Dec-27",
+      "authors": "Evan L Alger-Meyer, Corrine R Cranor, Alec T Wilken et al.",
+      "abstract": "Digital muscle reconstruction is a valuable tool for visualizing and modeling soft tissues when only skeletal material is available. Simulated muscles provide information about a muscle's shape, size, and orientation, informing musculoskeletal performance and evolution. The Blender add-on Myogenerator and other 3D sculpting toolkits are increasingly used to digitally reconstruct soft tissues such as jaw muscles of extinct and extant animals alike. However, one of the crucial limitations to the application of these tools in extinct animals is the inability to validate these models with the actual soft tissues, as those do not preserve in fossils. Here we test the accuracy of 3D digital muscle models by comparing them to jaw muscles segmented from diceCT data of eight amniote taxa (Alligator, Anas, Coccyzus, Gekko, Nerodia, Anolis, Varanus, and Didelphis). With the diceCT segmentations used as a reference for the muscle form and volumes, we found that the accuracy of the models varied considerably by taxon and by muscle group. In general, muscles that were well-bounded by bone and had large surface areas tended to be modeled more accurately, while muscles near the back of the head that had fewer osteological indicators of their size and spread were more likely to be underestimated. The Gekko and Didelphis muscle models were the most accurate overall, while the adult Alligator model was the least accurate. Adductor mandibulae posterior (mAMP) was the most consistently accurate muscle, and the adductor mandibulae externus (mAME) muscles showed improved accuracy when aggregated together. The pterygoideus muscles (mPT) of the Alligator and lizards, and depressor mandibulae (mDM) of the lizards were frequently underestimated, some by over 65% of the segmented volume. Collectively, the comparative muscle volumes provide a range of error values for soft tissue models, with the majority of the 3D sculpted models producing volumes within ±30% of the segmented volumes. Our modeled volumes correspond well to previously dissected jaw muscles of alligators. We elaborate on how soft tissue volumetrics must account for neighboring structures such as temporal muscles and eyeballs. Finally, we show how we can use muscle models to estimate confidence in muscle volume in other taxa using phylogenetic comparative methods.",
+      "doi": "10.1111/joa.70295",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43244275/",
+      "relevance": 6,
+      "matched": [
+        "muscle",
+        "bone",
+        "skeletal",
+        "performance"
+      ]
+    },
+    {
+      "pmid": "43243683",
+      "title": "What does myotonometry measure? Independent contributions of subcutaneous adipose tissue and muscle thickness to muscle mechanical properties.",
+      "journal": "Journal of biomechanics",
+      "journal_issn": "0021-9290",
+      "discipline": "anatomy",
+      "date": "2026-Dec-23",
+      "authors": "Szymon Kopiec, Martyna Sochor, Sandra Kopiec et al.",
+      "abstract": "Myotonometry is increasingly used to assess skeletal muscle mechanical properties, although its outcomes may also depend on the morphology of the underlying muscle and overlying tissues. This study quantified the relative statistical contributions of subcutaneous adipose tissue thickness (SAT) and muscle thickness (MT) to myotonometric parameters across five lower-limb muscles. In 130 healthy young adults (82 males, 48 females), myotonometry (MyotonPRO) and ultrasonography were performed bilaterally over the rectus femoris, vastus medialis, biceps femoris, and medial and lateral heads of gastrocnemius. Oscillation frequency, dynamic stiffness, logarithmic decrement, relaxation time and creep were analysed. Multiple regression models using participant-level bilateral means partitioned explained variance into unique SAT, unique MT and shared components. Observed associations varied across muscles and parameters. SAT had a greater estimated unique contribution than MT for all five parameters in biceps femoris and vastus medialis; these SAT associations persisted after sex adjustment. Together, the two predictors explained 20.7-59.5% and 17.4-50.6% of variance at these sites, respectively. Models explained the lowest proportion of variance at gastrocnemius sites (2.8-13.9%), which had thinner overlying adipose tissue; MT had a greater estimated unique contribution than SAT for all five myotonometric parameters measured over the medial gastrocnemius, although most of these differences had confidence intervals including zero. Formal tests did not support sex differences in these associations. These findings support considering anatomical site and local tissue thickness, particularly SAT, when interpreting myotonometric measurements. Between-person differences should not automatically be attributed to intrinsic muscle properties alone.",
+      "doi": "10.1016/j.jbiomech.2026.113760",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243683/",
+      "relevance": 6,
+      "matched": [
+        "muscle",
+        "skeletal",
+        "anatomical",
+        "morphology"
+      ]
+    },
+    {
+      "pmid": "43243670",
+      "title": "Use and responsiveness of gait parameters as outcome measures in spinal cord injury: A scoping review of clinical trials.",
+      "journal": "Gait & posture",
+      "journal_issn": "0966-6362",
+      "discipline": "anatomy",
+      "date": "2026-Dec-22",
+      "authors": "Cristina Gómez-Pérez, Filippo Maceratesi, Míriam Febrer-Nafría et al.",
+      "abstract": "AIM: To identify the gait parameters used as outcome measures of gait pattern and/or walking in people with spinal cord injury and evaluate their responsiveness to treatments. METHOD: A systematic search within PubMed and Web of Science (until 2025) for clinical trials of people with spinal cord injury who were assessed by instrumented gait analysis to study the effect of a clinical intervention on gait pattern and/or walking was done. Data related to participants and study characteristics, and outcome measures were collected and synthesized. RESULTS: Twenty-seven articles met the inclusion criteria: 16 studied gait training, seven combined and/or compared gait training and physical therapy, and four studied drugs. The majority of studies used spatiotemporal (85.2% of studies) and kinematic (55.6%) parameters, some articles used muscle activity parameters (40.7%), and few used kinetic parameters (11.1%). One hundred and eighteen gait parameters were identified, including 60 muscle activity, 23 spatiotemporal, 22 kinematic and 13 kinetic. Fifty-five gait parameters showed responsiveness to treatments, including 23 muscle activity, 17 kinematic, 14 spatiotemporal and one kinetic. CONCLUSION: Instrumented gait analysis yields responsive outcome measures for the gait assessment of people with spinal cord injury. Stride length, gait speed, cadence and step length were the gait parameters most frequently used and more times responsive to treatments. Further research is needed to determine the role of kinetic parameters in the gait analysis, to establish the responsive gait parameters for each intervention, and to define a set of clinically relevant gait parameters in people with spinal cord injury.",
+      "doi": "10.1016/j.gaitpost.2026.110741",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243670/",
+      "relevance": 13,
+      "matched": [
+        "spinal",
+        "gait",
+        "injury",
+        "muscle",
+        "kinematic",
+        "kinetic"
+      ]
+    },
+    {
+      "pmid": "43244439",
+      "title": "Peripheral vascular dysfunction in the 5x-FAD mouse model of Alzheimer's disease.",
+      "journal": "The Journal of physiology",
+      "journal_issn": "0022-3751",
+      "discipline": "physiology",
+      "date": "2026-Dec-28",
+      "authors": "Josiane F Silva, Marlie Nochomovitz, Melissa R Dennis et al.",
+      "abstract": "Alzheimer's disease (AD) is associated with increased circulating pro-inflammatory cytokines, which can have systemic effects. Inflammation is linked to microvascular dysfunction, characterized by increased contractility and lower endothelium-dependent dilatory responses. However, whether the low-grade systemic inflammation observed in AD causes peripheral vascular dysfunction is unknown. The goal of this study was to investigate whether the systemic inflammation observed in AD leads to peripheral vascular dysfunction. Mesenteric resistance arteries (MRA) were isolated from 8-month-old male and female 5x-FAD and wild-type (WT) mice and mounted on a wire myograph. We observed lower contractile responses to high extracellular K+, phenylephrine and a thromboxane A2 analogue. Vasodilatory responses to acetylcholine and sodium nitroprusside (SNP) were blunted in MRA from 5x-FAD mice. Changes in MRA reactivity were observed in males and females, although females showed more profound impairments in endothelium-dependent dilatation. These alterations were associated with increased circulating levels of interleukin (IL)-1β, lower expression of total and phosphorylated endothelial nitric oxide synthase (eNOS), lower nitric oxide (NO) production and upregulation of inducible NOS (iNOS) in MRA from 5x-FAD mice. Acute pharmacological inhibition of iNOS did not improve MRA reactivity in 5x-FAD mice. However, iNOS knockdown in 5x-FAD mice (5x-FAD:Nos2+/-) partially restored MRA smooth muscle function without improving endothelium-dependent dilatation. Female 5x-FAD mice displayed MRA hypertrophic remodelling and increased stiffness; no structural or biomechanical alterations were observed in males. Our findings show that the low-grade systemic inflammatory status in 5x-FAD induces MRA dysfunction by reducing eNOS activity and fostering iNOS-dependent impairment in smooth muscle function. KEY POINTS: Peripheral resistance arteries from the 5x-FAD mouse model of Alzheimer's disease (AD) show lower contractility and impaired endothelium-dependent dilatation. Mesenteric resistance artery (MRA) dysfunction is linked to a low-grade pro-inflammatory status in 5x-FAD mice. MRAs from female, but not male, 5x-FAD mice undergo extensive structural and biomechanical remodelling. The effects of this inflammatory status in MRA are 2-fold: (1) reduced endothelium-dependent dilatation due to lower endothelial nitric oxide synthase (eNOS) expression and activity and (2) blunted smooth muscle function caused by long-term inducible NOS (iNOS) expression.",
+      "doi": "10.1113/JP289515",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43244439/",
+      "relevance": 1,
+      "matched": [
+        "resistance"
+      ]
+    },
+    {
+      "pmid": "43245275",
+      "title": "Assessing Jump Strategy Changes During a Collegiate Women's Soccer Season.",
+      "journal": "Journal of strength and conditioning research",
+      "journal_issn": "1064-8011",
+      "discipline": "physiology",
+      "date": "2026-Dec-28",
+      "authors": "Madeline R Klubertanz, Minali G Patton, Zackery J Mercer et al.",
+      "abstract": "Klubertanz, MR, Patton, MG, Mercer, ZJ, Young, TL, Haynes, HK, Stavres, JR, Thorsen, TA, and Donahue, PT. Assessing jump strategy changes during a collegiate women's soccer season. J Strength Cond Res XX(X): 000-000, 2026-The countermovement jump (CMJ) has been used to monitor athletes across a competitive season. This study assessed jump strategy changes during a collegiate women's soccer season using underlying metrics and a single-subject analysis. Eighteen women soccer players were assessed using a CMJ at 5 different time points throughout their season. The coefficient of variation was calculated to determine the window of variation for each subject. A one-way repeated-measures analysis of variance was conducted to compare the average performance at each time point to the preseason baseline. The level of significance was set at an a priori alpha level of p ≤ 0.05. Significant differences were observed in braking force (p = 0.02), force at zero velocity (p = 0.001), time-to-takeoff (p = 0.046), and reactive strength index modified (p = 0.01). While the group-level results indicated no significant change in jump height, the single-subject analysis revealed changes in all the measured variables across the season. This study highlights that while jump height can be maintained across a women's collegiate soccer season, underlying mechanical changes suggest that fatigue accumulates, emphasizing the importance of individualized monitoring.",
+      "doi": "10.1519/JSC.0000000000005646",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43245275/",
+      "relevance": 5,
+      "matched": [
+        "strength",
+        "fatigue",
+        "performance",
+        "athlete"
+      ]
+    },
+    {
+      "pmid": "43245223",
+      "title": "Contemporary Training Practices of British Powerlifters.",
+      "journal": "Journal of strength and conditioning research",
+      "journal_issn": "1064-8011",
+      "discipline": "physiology",
+      "date": "2026-Dec-28",
+      "authors": "Dylan Brunton, Matthew Weston",
+      "abstract": "Brunton, D and Weston, M. Contemporary training practices of British powerlifters. J Strength Cond Res XX(X): 000-000, 2026-The aim of this research was to investigate the contemporary training practices that British powerlifters use in the 3-month period leading to competition. One hundred and twenty-one mixed-level British powerlifters (n = 69 men, n = 52 women) completed an online survey consisting of 33-36 items. The survey was checked for validity by experienced field experts and consisted of 6 sections: demographic data, performance metrics, training frequency and content, training intensity and methods, training session characteristics, and training program design and monitoring. Descriptive statistics were used to report percentages, means, SDs, and frequencies of powerlifters' training practices. Results indicated training session frequency to be 4.0 ± 0.6 sessions per week. Weekly training frequency for competition lifts were 1.6 ± 0.7 (squat), 2.3 ± 1.2 (bench press), and 1.4 ± 0.7 (deadlift). Average sets and repetitions for competition lifts were 7.0 ± 3.6 and 4.2 ± 1.0, 9.9 ± 5.2 and 4.4 ± 1.1, and 6.2 ± 3.8 and 4.2 ± 1.1 for squat, bench press, and deadlift, respectively. Training intensity was predominately within the 71-90% of 1 repetition maximum, with most (88.4%) using periodization, particularly block periodization (47.9%) and 98.3% of powerlifters implementing tapering strategies. British powerlifters' competition preparation appears to incorporate practices aligned with the demands of competition and systematic approaches to training. These findings may be used to inform coaches and athletes involved in powerlifting and maximal strength sports, broadening the limited existing research in powerlifting practices, and further direct future studies in this field.",
+      "doi": "10.1519/JSC.0000000000005779",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43245223/",
+      "relevance": 14,
+      "matched": [
+        "training",
+        "power",
+        "strength",
+        "performance",
+        "sports",
+        "athlete"
+      ]
+    },
+    {
+      "pmid": "43245222",
+      "title": "Pacing Profiles of Elite Hurling Substitutes: Effects of Time of Entry and Match Status on Running Performance.",
+      "journal": "Journal of strength and conditioning research",
+      "journal_issn": "1064-8011",
+      "discipline": "physiology",
+      "date": "2026-Dec-28",
+      "authors": "John J O'Brien, Giuseppe Coratella, Damien Young",
+      "abstract": "O'Brien, JJ, Coratella, G, and Young, D. Pacing profiles of elite hurling substitutes: Effects of time of entry and match status on running performance. J Strength Cond Res XX(X): 000-000, 2026-This study investigated substitute pacing profiles postentry, determined the influence of match status (winning, losing, drawing), and compared substitutes with full-game players across equivalent second-half periods. Global positioning systems were used to collect data from 66 elite hurling players across 2 teams and 3 seasons (2022-24). Players were categorized as full-game or substitutes, with substitutes further grouped by match status at entry (winning, losing, drawing). A total of 2,411 player × 5-minute observations were collected across 40 National Hurling League and Championship games. Total distance, high-speed running (HSR; 17-21.9 km·h-1), sprint distance (≥22.0 km·h-1), high-metabolic-load distance (HMLD; >25 W·kg-1), and number of sprints (n) were analyzed using mixed models. Substitutes displayed significant decreases (p < 0.05) in all metrics during subsequent postentry epochs relative to the initial 0-5-minute epoch (effect size [ES]: -0.36 to -0.99). Regarding match status, no significant between-status differences were observed within individual epochs (p > 0.05). Within-status analyses identified reductions from initial 0-5 minutes of epoch across all running metrics when entering while losing and across total distance, HSR and HMLD, and number of sprints when winning (ES: -0.41 to -1.30). Compared with full-game players, substitutes covered greater (p < 0.05) total distance, HSR, and HMLD across all equivalent second-half periods (ES: 0.36 to 1.03) and showed higher sprint distance and number of sprints in selected periods (ES: 0.34 to 0.59). These findings may inform substitution timing and hurling specific preentry preparation for the high running demands observed immediately following entry.",
+      "doi": "10.1519/JSC.0000000000005760",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43245222/",
+      "relevance": 9,
+      "matched": [
+        "performance",
+        "strength",
+        "metabolic",
+        "sprint"
+      ]
+    },
+    {
+      "pmid": "43245123",
+      "title": "How \"Iso\" Are \"Isokinetic\" Dynamometers? An Experimental Examination of a Biomechanical Concept.",
+      "journal": "Journal of strength and conditioning research",
+      "journal_issn": "1064-8011",
+      "discipline": "physiology",
+      "date": "2026-Dec-28",
+      "authors": "Dustin J Oranchuk, Gustavo R Mota, Giuseppe Rosaci et al.",
+      "abstract": "Oranchuk, DJ, Mota, GR, Rosaci, G, Kozinc, Ž, and Ide, BN. How \"iso\" are \"isokinetic\" dynamometers? An experimental examination of a biomechanical concept. J Strength Cond Res XX(X): 000-000, 2026-Electromechanical dynamometers assess neuromuscular function at controlled angular velocities. However, acceleration and deceleration affect the proportion of movement at preset velocities. We quantified angular velocity with minimum and maximum cushion settings across 5 preset velocities (30, 60, 120, 180, and 240°·s-1) using the Biodex System 4-Pro and Humac Norm dynamometers. Primary outcomes included mean and peak angular velocities, peak-to-mean velocity discrepancy, root mean square, root mean square error (RMSE), and the percentage of movement performed within ±10% of the preset velocity. The proportion of movement performed within ±10% of preset velocity decreased progressively as commanded velocity increased. At 30°·s-1, ∼94% of movement was within the preset range with minimum cushioning on both dynamometers, compared with ∼38-55% at 240°·s-1 across devices and movement directions. Mean velocity increasingly underestimated the preset velocity at higher speeds, whereas peak and achieved-plateau velocities remained relatively close to the presets. Accordingly, peak-to-mean discrepancies and RMSE increased progressively with velocity. Minimum cushioning generally improved velocity fidelity, with advantages over maximum cushioning of up to 24.5% on the Biodex, whereas differences on the Humac were comparatively small (-0.2 to 3.4%). Sensitivity analyses using alternative tolerance thresholds and filtering approaches did not alter these patterns. Thus, electromechanical dynamometers generally attain the set angular velocity, but maintain it for a progressively smaller proportion of the movement as the preset velocity increases. Researchers should therefore report achieved kinematic characteristics, including velocity fidelity and cushion settings, rather than assuming that the preset velocity is maintained throughout the range of movement.",
+      "doi": "10.1519/JSC.0000000000005768",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43245123/",
+      "relevance": 2,
+      "matched": [
+        "strength",
+        "neuromuscular"
+      ]
+    },
+    {
+      "pmid": "43245112",
+      "title": "The Effect of a Single Bout of Moderate-Intensity Resistance Exercise on Sleep Parameters in Parkinson's Disease.",
+      "journal": "Journal of strength and conditioning research",
+      "journal_issn": "1064-8011",
+      "discipline": "physiology",
+      "date": "2026-Dec-28",
+      "authors": "Ansley C Patton, Hope E Gamwell-Muscarello, Scott R Collier et al.",
+      "abstract": "Patton., AC, Gamwell-Muscarello, HE, Collier, SR, Triplett, NT, and Skinner, JW. The effect of a single bout of moderate-intensity resistance exercise on sleep parameters in Parkinson's disease. J Strength Cond Res XX(X): 000-000, 2026-Sleep disturbances are a prevalent, debilitating nonmotor symptom (NMS) of Parkinson's disease, affecting up to 90% of individuals with the condition. Exercise is a well-documented adjunctive treatment for Parkinson's disease. Recently, chronic exercise using resistance training has demonstrated benefits for motor and NMSs, notably sleep disturbances. The acute effects of resistance exercise on subsequent nocturnal sleep remain unclear. This sleep study aimed to examine the impact of moderate-intensity resistance exercise on subsequent sleep architecture and quality in persons with Parkinson's disease (PwPD). Twenty subjects, 10 PwPD and 10 older adults, completed a 2-session resistance exercise protocol consisting of 6 exercises performed at 65% of their 10-repetition maximum. Portable electroencephalography monitoring was used to assess sleep over 3 consecutive nights: (a) 1 day pre-exercise, (b) same day as exercise, and (c) 1-day postexercise. No significant main effects of time or group × time interactions were observed across the 3 nights. However, several group main effects were found indicating PwPD exhibited significantly worse sleep efficiency (p < 0.001), increased wake sleep after onset (p < 0.001), shorter total sleep time (p < 0.01), and prolonged REM latency (p < 0.01) compared with older adults. Moderate-intensity resistance exercise does not seem to disrupt subsequent night sleep in PwPD. The null effect suggests that sleep improvements after resistance exercise are likely attributable to chronic adaptations rather than immediate effects. These results support the inclusion of resistance exercise in clinical exercise prescriptions for PwPD.",
+      "doi": "10.1519/JSC.0000000000005749",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43245112/",
+      "relevance": 13,
+      "matched": [
+        "exercise",
+        "resistance",
+        "training",
+        "strength",
+        "adaptation"
+      ]
+    },
+    {
+      "pmid": "43243790",
+      "title": "Dynamic Changes and Metabolic Significance of Circulating N-Lactoyl-Amino Acids During Diet or Exercise Interventions Compared with Lifestyle Education in Adults with Type 2 Diabetes and Overweight/Obesity: A Post Hoc Analysis of the IDEATE Trial.",
+      "journal": "The American journal of clinical nutrition",
+      "journal_issn": "0002-9165",
+      "discipline": "nutrition",
+      "date": "2026-Dec-27",
+      "authors": "Feixue Shao, Xianglin Wu, Xiaoran Li et al.",
+      "abstract": "BACKGROUND: N-lactoyl-amino acids (Lac-AAs) are promising metabolites implicated in metabolic regulation, but their responses to sustained lifestyle interventions and associations with metabolic improvements remain unclear. OBJECTIVES: We assessed the effects of diet and exercise versus lifestyle education on Lac-AA levels, between-group differences in associations of Lac-AA changes (ΔLac-AAs) with metabolic changes, and their potential mediating roles in adults with type 2 diabetes and overweight/obesity. METHODS: This post hoc analysis included 326 Chinese adults from a 12-week randomized trial comparing diet or exercise interventions with lifestyle education (control). Five Lac-AAs were identified via untargeted plasma metabolomics at baseline and weeks 4 and 12. Analysis of covariance assessed between-group differences in Lac-AA levels. Multivariable linear regression examined cross-sectional and ΔLac-AA-metabolic change associations, including group × ΔLac-AA interaction testing between-group differences. Exploratory mediation and pathway analyses were also performed. RESULTS: Higher Lac-AA levels were associated with unfavorable metabolic traits. Compared with control, the diet intervention significantly reduced all five Lac-AAs at week 4 (adjusted mean differences [95% CIs]: Lac-Ile, -0.022 [-0.034, -0.010]; Lac-Leu, -0.019 [-0.030, -0.008]; Lac-Val, -0.014 [-0.023, -0.005]; Lac-Phe, -0.012 [-0.020, -0.004]; Lac-Tyr, -0.018 [-0.029, -0.008]), but not at week 12. No significant exercise-control differences were observed. Group × ΔLac-AA interactions were significant only for diet versus control, involving associations of 4-week changes with 12-week beta-cell function and 12-week changes with concurrent triacylglycerol. Early Lac-AA reductions were associated with subsequent adiposity and liver fat reductions, primarily in the diet group; exploratory mediation analyses suggested that these changes accounted for a modest proportion of diet-related improvements. Pathway analyses linked baseline Lac-AAs and diet-related changes to energy and lipid metabolism. CONCLUSIONS: Circulating Lac-AAs decreased early during diet intervention compared with lifestyle education, with their dynamic changes associated with subsequent improvements in metabolic health. This trial was registered at ClinicalTrials.gov as NCT03839667.",
+      "doi": "10.1016/j.ajcnut.2026.101693",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243790/",
+      "relevance": 10,
+      "matched": [
+        "diet",
+        "amino acid",
+        "exercise",
+        "fat"
+      ]
+    },
+    {
+      "pmid": "43243859",
+      "title": "Metabolic Availability of Tryptophan in Maize Assessed by the Indicator Amino Acid Oxidation Method (IAAO) in Healthy Older Adults.",
+      "journal": "The Journal of nutrition",
+      "journal_issn": "0022-3166",
+      "discipline": "nutrition",
+      "date": "2026-Dec-27",
+      "authors": "Zhiyao Wang, Christopher Tomlinson, Paul Pencharz et al.",
+      "abstract": "BACKGROUND: Maize (corn) is the third most widely consumed cereal grain globally, and tryptophan is the second most limiting indispensable amino acid in maize. While the metabolic availability (MA) of tryptophan has been studied in young adults, its MA in older adults has never been assessed. OBJECTIVES: The objective of this study was to determine the MA of tryptophan in African white maize in healthy adults aged ≥ 60 y. METHODS: In a repeated-measure design, six healthy adults ≥ 60 yrs were randomly assigned to receive 4 tryptophan intake levels (0.5, 1, 1.5, and 2 mg. kg-1.d-1) for the reference diet and 3 levels of tryptophan (1, 1.5, and 2 mg. kg-1.d-1) for the maize test protein diets. For the reference curve, participants consumed a crystalline amino acid diet, whereas for the test curve, the diet was partially replaced with cooked maize based on tryptophan test level. The MA of tryptophan was determined as a ratio of the IAAO response slope from cooked maize (test) to the crystalline amino acids (reference) slope. The IAAO response was quantified from the oxidation of L-[1-13C] phenylalanine (F13CO2). RESULTS: A total of 41 experiments/data points were analyzed and the metabolic availability of tryptophan from African white maize was 70.2%. CONCLUSIONS: This is the first study to assess the MA of tryptophan in maize in older adults. The findings will guide dietary recommendations and support precision nutrition for healthy aging, especially as plant-based diets become increasingly prevalent. THE TRIAL WAS REGISTERED AT CLINICAL TRIALS REGISTRY: #NCT07272668 https://clinicaltrials.gov/study/NCT07272668.",
+      "doi": "10.1016/j.tjnut.2026.101998",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243859/",
+      "relevance": 7,
+      "matched": [
+        "amino acid",
+        "nutrition",
+        "protein",
+        "diet",
+        "dietary"
+      ]
+    },
+    {
+      "pmid": "43244312",
+      "title": "Fish oil supplement use, genetic susceptibility and risk of incident osteoporosis.",
+      "journal": "The British journal of nutrition",
+      "journal_issn": "0007-1145",
+      "discipline": "nutrition",
+      "date": "2026-Dec-28",
+      "authors": "Hongxuan Chen, Lu Wang, Xukun Luo et al.",
+      "abstract": "Fish oil supplement use and incident osteoporosis have not been well studied, and whether genetic susceptibility modifies this association is unknown. We prospectively analysed 486 409 UK Biobank participants without baseline clinical osteoporosis; regular fish oil use (including cod liver oil) was self-reported at recruitment. Over a median 13·4 years, 15 481 incident cases occurred. As compared with non-users, fish oil users were related to a 13 % lower risk of incident osteoporosis (multivariate-adjusted hazard ratio (HR) 0·87, 95 % CI 0·84-0·90), and the results remained stable in an expanded model additionally adjusting for dietary and lifestyle factors (HR 0·92, 95 % CI 0·89-0·95). Among 474 323 participants with osteoporosis polygenic risk score (PRS), the association did not differ significantly across PRS strata (within-tertile HR 0·90, 95 % CI 0·84-0·97; 0·89, 95 % CI 0·84-0·94; and 0·87, 95 % CI 0·82-0·91 for low, intermediate and high PRS; multiplicative interaction P = 0·64), although fish oil non-use and high PRS interacted on the additive scale (relative excess risk due to interaction 0·18, 95 % CI 0·06-0·31). Habitual fish oil supplementation was associated with risk of new-onset osteoporosis, and the association is strengthened by the genetic susceptibility to osteoporosis.",
+      "doi": "10.1017/S0007114526109866",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43244312/",
+      "relevance": 5,
+      "matched": [
+        "supplement",
+        "diet",
+        "dietary"
+      ]
+    },
+    {
+      "pmid": "43244046",
+      "title": "The Effect of Flavonoids on Factors Affecting Blood Rheology: A Systematic Review.",
+      "journal": "The British journal of nutrition",
+      "journal_issn": "0007-1145",
+      "discipline": "nutrition",
+      "date": "2026-Dec-28",
+      "authors": "Emily Waterfield, Charlotte E Mills, Christian Heiss et al.",
+      "abstract": "There is strong evidence for the benefits of regular dietary flavonoid consumption, especially regarding cardiovascular disease prevention. Despite this, the mechanisms responsible are debated, with evidence relating to flavonoid-induced increases in nitric oxide limited to in vivo. Recent clinical data indicating influence of flavonoid intake on cardiovascular mortaility suggest other mechanisms are likely, either additionally or interdependently. Notably, their impact on blood flow and optimal circulatory function. This systematic review aims to assess effects of flavonoid consumption on markers of blood rheology, specifically erythrocyte deformability (ED), hematocrit, erythrocyte aggregation (EA), plasma viscosity (PV), and platelet aggregation (PA). PubMed, Scopus and Cochrane Library were searched until November 2025 and dataminied for human studies including consumption of flavonoids and one previously mentioned outcome. Following eligibility assessment, 28 studies were included. Data was extracted and grouped by outcome. Risk of bias (ROB) was assessed using Cochrane ROB2 tool. Results on PA included some reductions with consumption of flavonoids but overall effects from meta-analysis were insignificant. All studies investigating EA (n=2 RCTs) and markers of PV (n= 2 RCTs) saw significant reductions following consumption of flavones, flavanones and flavonols at varying doses. ED was significantly improved in 1 of 2 studies by consumption of 900 mg/day flavan-3-ols. Hematocrit was, if anything, increased, which could have benefits, although may lead to increased blood viscosity. Overall, there is promising evidence for flavonoids improving blood rheology in some circumstances with evidence suggesting changes in EA, PV, and potentially PA most notably. Systematic Review Registration: PROSPERO CRD42024546947.",
+      "doi": "10.1017/S0007114526109714",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43244046/",
+      "relevance": 2,
+      "matched": [
+        "diet",
+        "dietary"
+      ]
+    },
+    {
+      "pmid": "43244044",
+      "title": "Sugar-Sweetened Beverage Intake, Beverage Substitution, and Kidney Stone Risk: A Prospective Cohort Study.",
+      "journal": "The British journal of nutrition",
+      "journal_issn": "0007-1145",
+      "discipline": "nutrition",
+      "date": "2026-Dec-28",
+      "authors": "Yao Huang, Man He, Yang Su et al.",
+      "abstract": "Previous studies have examined beverage consumption in relation to kidney stone disease (KSD), but the associations of specific beverage substitutions with incident KSD remain unclear. We included 181,180 UK Biobank participants whose intake of sugar-sweetened beverages (SSBs), artificially sweetened beverages (ASBs), and natural juices was assessed using up to five Oxford WebQ 24-hour dietary recalls. Intakes were averaged across available assessments, and follow-up began at the last contributing assessment. Associations with incident KSD and modeled one-serving-per-day beverage substitutions were estimated using multivariable Cox models with multiple imputation for missing covariates. During a median follow-up of 10.5 years (interquartile range 10.4-11.3), 1,632 incident KSD cases occurred. Compared with non-consumption, SSB intake of >0 to 1 and >1 servings/day was associated with hazard ratios of 1.20 (95% CI 1.07, 1.34) and 1.49 (95% CI 1.25, 1.79), respectively (P for trend <0.001). No significant associations were observed for ASBs or natural juices. Modeled replacement of one serving/day of SSBs with ASBs or water was associated with lower KSD hazards (hazard ratios 0.90 [95% CI 0.81, 0.99] and 0.86 [95% CI 0.79, 0.93], respectively). Higher SSB intake was associated with greater KSD risk, and modeled substitutions with ASBs or water were associated with lower hazards.",
+      "doi": "10.1017/S0007114526110046",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43244044/",
+      "relevance": 2,
+      "matched": [
+        "diet",
+        "dietary"
+      ]
+    },
+    {
+      "pmid": "43244043",
+      "title": "Subtype-Specific Associations of Ultra-Processed Food Groups with Stunting among Indonesian Children Aged 6-23 Months.",
+      "journal": "The British journal of nutrition",
+      "journal_issn": "0007-1145",
+      "discipline": "nutrition",
+      "date": "2026-Dec-28",
+      "authors": "Hanifah Al Khairiyah, Agus Riawan, Widya Lestari Nurpratama et al.",
+      "abstract": "Ultra-processed foods (UPFs) are increasingly consumed among infants and young children in low- and middle-income countries, yet are often treated as a nutritionally homogeneous exposure despite substantial variation across food groups. This cross-sectional study examined subtype-specific associations of UPF groups with stunting among Indonesian children aged 6-23 months using data from 87,794 participants in the 2024 Indonesian Nutrition Status Survey (SSGI). Dietary intake was assessed using a single 24-hour recall, and UPF exposure was derived through food-group-level NOVA mapping. UPFs were classified into six subtypes and as fortified or non-fortified. Complex-survey logistic regression, adjusted for child age, sex, area of residence, maternal education and employment, dietary diversity and breastfeeding, estimated adjusted odds ratios (AORs) and 95% confidence intervals (CIs) for stunting. The prevalence of stunting was 18.50%. Infant formula (AOR 0.81; 95% CI 0.76-0.87) and instant packaged baby foods (AOR 0.87; 95% CI 0.81-0.94) were inversely associated with stunting, whereas high-salt/high-fat snacks, sweetened milk products and cheese/other dairy products were not; the inverse association for processed meat/fish products did not remain significant after correction for multiple comparisons. Compared with no UPF consumption, consuming fortified UPFs only (AOR 0.81; 95% CI 0.75-0.87) or both fortified and non-fortified UPFs (AOR 0.69; 95% CI 0.63-0.75) was inversely associated with stunting, whereas non-fortified UPFs only was not. These findings indicate that UPFs are not uniformly associated with stunting in early childhood and highlight the importance of distinguishing UPF subtypes in settings undergoing rapid dietary transition.",
+      "doi": "10.1017/S0007114526110071",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43244043/",
+      "relevance": 7,
+      "matched": [
+        "food",
+        "nutrition",
+        "fat",
+        "diet",
+        "dietary"
+      ]
+    },
+    {
+      "pmid": "43244038",
+      "title": "Association between nutritional indices and the risk of incident chronic kidney disease in middle-aged and elderly population: a prospective cohort study from the UK Biobank.",
+      "journal": "The British journal of nutrition",
+      "journal_issn": "0007-1145",
+      "discipline": "nutrition",
+      "date": "2026-Dec-28",
+      "authors": "Suru Yue, Jing Chen, Wanwen Wu et al.",
+      "abstract": "Malnutrition is relevant to chronic kidney disease (CKD) pathogenesis, but the associations of composite nutritional indices with incident CKD and their comparative predictive performance remain incompletely characterized in middle-aged and older adults. We evaluated four nutritional indices-Triglyceride-Cholesterol-Body mass Index (TCBI), Prognostic Nutritional Index (PNI), Geriatric Nutritional Risk Index (GNRI), and Controlling Nutritional Status (CONUT)-derived from routine anthropometric and laboratory parameters, in 352,635 UK Biobank participants aged ≥40 years free of baseline CKD. Cox proportional-hazards models and restricted cubic splines assessed associations, with time-dependent receiver operating characteristic (ROC) and Harrell's concordance index (C-index) used secondarily to quantify 10-year discrimination; subgroup and sensitivity analyses were also performed. During a median follow-up of 16.2 years, 16,652 incident CKD events occurred. In fully adjusted models, higher TCBI (per 100-unit increment: hazard ratio [HR]=1.006, 95% confidence interval [CI] 1.005-1.008) and higher CONUT (HR=1.144, 95% CI 1.118-1.170) were associated with higher CKD risk, whereas higher PNI (HR=0.971, 95% CI 0.967-0.975) and higher GNRI (HR=0.978, 95% CI 0.972-0.984) showed inverse associations. Non-linear relationships were observed for TCBI, PNI, and GNRI (all P-nonlinearity<0.05). The four indices yielded modest 10-year discrimination (area under the curve [AUC] 0.532-0.560); their addition to conventional models produced statistically significant but clinically minimal incremental improvements (ΔAUC<0.0015, unchanged Brier scores). Significant interactions were observed for PNI×sex (P = 0.002) and TCBI×hypertension (P = 0.019). These indices were independently associated with incident CKD, but their incremental predictive value was limited, suggesting they may serve as supplementary risk markers pending further validation.",
+      "doi": "10.1017/S000711452610957X",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43244038/",
+      "relevance": 5,
+      "matched": [
+        "nutrition",
+        "supplement",
+        "performance"
+      ]
+    },
+    {
+      "pmid": "43244037",
+      "title": "Response to the Letter to the Editor: \"The disadvantages of bioelectrical impedance analysis (BIA)\".",
+      "journal": "The British journal of nutrition",
+      "journal_issn": "0007-1145",
+      "discipline": "nutrition",
+      "date": "2026-Dec-28",
+      "authors": "Mohammadreza Aliakbari, Yahya Jalilpiran, Kurosh Djafarian",
+      "abstract": "",
+      "doi": "10.1017/S0007114526109933",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43244037/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43244036",
+      "title": "Nutrition impact symptoms and nutritional status in adult allo-HSCT recipients during 1-year follow-up: secondary analysis of a randomised nutritional intervention trial.",
+      "journal": "The British journal of nutrition",
+      "journal_issn": "0007-1145",
+      "discipline": "nutrition",
+      "date": "2026-Dec-28",
+      "authors": "Sebastian Sundsbarm, Asta Bye, Geir E Tjønnfjord et al.",
+      "abstract": "Nutrition impact symptoms (NIS) contribute to impaired nutritional status in recipients of haematopoietic allogeneic stem cell transplantation (allo-HSCT). However, the impact of NIS on nutritional status is unknown. This study investigated changes in NIS and nutritional status, and their associations, during a 1-year follow-up of allo-HSCT. Data from 117 patients (57 intervention, 60 control) in a randomized controlled trial at Oslo University Hospital, Norway were analysed. The intervention aimed to optimise energy and protein intake through systematic monitoring and use of oral, enteral and if necessary, parenteral nutrition. The intervention group received a median energy intake of 131.9 (range 58.2-178.7) kJ/kg body weight and a median protein intake of 1.1 (range 0.5-1.5) g/kg body weight during hospitalisation, while controls received standard nutritional care. Linear mixed model was used to analyse changes in NIS over time, and ordinal logistic regressions to analyse associations between NIS and nutritional status. Nausea/vomiting and constipation were significantly lower in the intervention group compared to controls during follow-up (p = 0.015 and p < 0.001, respectively). Nutritional status declined in both study groups after allo-HSCT but improved over time. Fewer patients in the intervention group were malnourished at 3 weeks (p = 0.020) and 6 weeks post-transplantation (p = 0.028). Associations between NIS and nutritional status varied over time and differed between groups at 6 weeks post-transplantation (OR 3.702, 95% CI: (1.355, 10.100), p = 0.011). These findings highlight the importance of systematic symptom monitoring and nutritional assessment to support individualized and long-term care strategies.",
+      "doi": "10.1017/S0007114526110101",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43244036/",
+      "relevance": 5,
+      "matched": [
+        "nutrition",
+        "protein",
+        "energy intake"
+      ]
+    },
+    {
+      "pmid": "43244034",
+      "title": "Association between dietary acid load and male infertility: A case-control study.",
+      "journal": "The British journal of nutrition",
+      "journal_issn": "0007-1145",
+      "discipline": "nutrition",
+      "date": "2026-Dec-28",
+      "authors": "Pegah Hadi Sichani, Zahra Moradmand, Peyman Salehi et al.",
+      "abstract": "No previous studies had examined the relationship between dietary acid load (DAL) and male fertility, particularly in Middle Eastern area. This study investigated the association between DAL indices and infertility in Iranian men. This population-based case-control study (with 300 cases and 300 controls) was conducted on male individuals aged 20 to 55 years in Isfahan in 2024. Newly-diagnosed cases were recruited from men seeking care at prominent infertility centers in Isfahan. Usual dietary intake of participants over the past year (prior to the diagnosis of infertility) was evaluated using a validated quantitative food frequency questionnaire. Potential Renal Acid Load (PRAL) and Net Endogenous Acid Production (NEAP), DAL, and protein-to-potassium (Pro/K) ratio have been used to evaluate DAL. After adjustments for confounders, no statistically significant associations were observed between PRAL, NEAP, DAL and Pro/K and odds of infertility [fully-adjusted model for PRAL: ORT3 vs. T1=0.89; 95%CI: 0.58-1.36; for NEAP: ORT3 vs. T1=0.74; 95%CI: 0.49-1.13; for DAL: ORT3 vs. T1=0.74; 95%CI: 0.48-1.13; for Pro/K: ORT3 vs. T1=0.74; 95%CI: 0.49-1.13]. Stratified analysis revealed no significant association in normal-weight vs. overweight/obese categories. For PRAL and NEAP components, in the crude model, lower odds of infertility were observed at higher (vs. lower) levels of protein, phosphorus, calcium, and magnesium. However, after adjustments for potential confounders, no significant associations were observed between these components of PRAL and NEAP and infertility (P> 0.05). This study found no significant association between DAL and male infertility in Iranian men. This result suggests that factors beyond DAL may play a pivotal role in male reproductive health. Future studies with larger samples and prospective designs are needed to confirm these findings and explore additional determinants of male infertility.",
+      "doi": "10.1017/S000711452610991X",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43244034/",
+      "relevance": 8,
+      "matched": [
+        "diet",
+        "dietary",
+        "protein",
+        "food"
+      ]
+    }
+  ]
+}
