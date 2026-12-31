@@ -1,0 +1,353 @@
+{
+  "updated": "2026-12-31",
+  "articles": [
+    {
+      "pmid": "43256965",
+      "title": "Hindlimb osteology of new rhynchosaur specimens from the Upper Triassic of southern Brazil.",
+      "journal": "Anatomical record (Hoboken, N.J. : 2007)",
+      "journal_issn": "1932-8486",
+      "discipline": "anatomy",
+      "date": "2026-Dec-30",
+      "authors": "Alexia De Los Santos Echevarria, Rodrigo T Müller, Maurício S Garcia",
+      "abstract": "Rhynchosaurs were abundant components of Triassic terrestrial ecosystems in southwestern Pangea, representing the main large-bodied herbivores in several assemblages. However, their postcranial anatomy remains comparatively poorly known. Here, we describe the hindlimb osteology of two rhynchosaur specimens (CAPPA/UFSM 0435 and CAPPA/UFSM 0436) from the Carnian Hyperodapedon Assemblage Zone of the Candelária Sequence, southern Brazil, and compare their morphology with that of other hyperodapedontines. The specimens preserve most of the hindlimb, including the femur, tibia, fibula, astragalus, calcaneum, distal tarsals, metatarsals, and phalanges. Their morphology is generally consistent with Hyperodapedontinae, while also revealing features that expand the known postcranial variation of the group. Particularly, CAPPA/UFSM 0435 bears a prominent tibial crest and rugose depression associated with extensor musculature, whereas both specimens show partial fusion between the astragalus and centrale, a poorly developed posteromedial astragalar prominence, and a weakly defined astragalocalcaneal canal. CAPPA/UFSM 0436 also preserves all four distal tarsals, allowing the first detailed characterization of the complete hind autopodium of a Brazilian Hyperodapedon-like rhynchosaur. Although some features may have phylogenetic relevance, the absence of associated cranial elements and limited comparative material preclude a precise taxonomic assignment. These specimens provide new data on rhynchosaur postcranial morphology and highlight the need for additional associated material to distinguish taxonomic variation from intraspecific and taphonomic sources of morphological disparity.",
+      "doi": "10.1002/ar.70441",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43256965/",
+      "relevance": 1,
+      "matched": [
+        "morphology"
+      ]
+    },
+    {
+      "pmid": "43256947",
+      "title": "Effects of probiotic, astaxanthin, and quercetin supplementation during a forced molting program on skeletal morphometric characteristics of laying hens across successive production stages.",
+      "journal": "Anatomical record (Hoboken, N.J. : 2007)",
+      "journal_issn": "1932-8486",
+      "discipline": "anatomy",
+      "date": "2026-Dec-30",
+      "authors": "Caner Bakıcı, İhsan Berat Kılıçlı, Ezgi Deniz Mavili et al.",
+      "abstract": "This study evaluated the effects of probiotic, astaxanthin, and quercetin supplementation during a barley-induced forced molting program on bone morphometric characteristics across successive production stages. Forced molting was induced without feed withdrawal by feeding whole barley ad libitum for 14 days. During the subsequent 14-day recovery period, hens received either a control diet or diets supplemented with probiotics, astaxanthin, or quercetin. Bone samples were collected from a total of 120 hens at four production periods: the end of the first laying period, after the barley-feeding period, at the onset of the second laying period, and at peak egg production. The antebrachium, carpometacarpus, femur, tarsometatarsus, and tibiotarsus were evaluated using computed tomography-based three-dimensional reconstruction, geometric morphometric analysis, and conventional morphometric analysis of bone surface area and volume. The greatest geometric shape variation was observed in the antebrachium and tarsometatarsus. Significant antebrachial shape variation occurred in all supplemented groups, whereas no overall temporal effect was detected in the control group. The tarsometatarsus showed consistent production stage-related variation across all experimental groups. In contrast, femoral morphology remained highly stable, whereas the carpometacarpus and tibiotarsus exhibited significant temporal shape variation across all experimental groups, albeit less extensive than that observed in the antebrachium and tarsometatarsus. The onset of the second laying period appears to represent a critical stage of skeletal remodeling, whereas the effects of probiotic supplementation appear to be limited to bone size-related characteristics rather than overall bone shape and require confirmation in studies including densitometric and biomechanical measurements.",
+      "doi": "10.1002/ar.70435",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43256947/",
+      "relevance": 6,
+      "matched": [
+        "skeletal",
+        "bone",
+        "biomechanic",
+        "morphology"
+      ]
+    },
+    {
+      "pmid": "43253904",
+      "title": "Abnormal flexion-extension range and associated coupling in the degenerative cervical spine: a kinematic study using dual-plane X-ray imaging.",
+      "journal": "Journal of biomechanics",
+      "journal_issn": "0021-9290",
+      "discipline": "anatomy",
+      "date": "2026-Dec-27",
+      "authors": "Jialin Liu, Zelin Hong, Mingze Tang et al.",
+      "abstract": "Cervical spondylosis is a common age-related degenerative disease of the cervical spine, in which progressive disc degeneration compromises the physiological mobility of motion segments and gives rise to neck pain, stiffness, and functional impairment. Although previous studies have investigated cervical kinematics in healthy individuals, the mechanisms of cervical motor adaptation and adjacent-segment degeneration in pathological states remain poorly understood, impeding current diagnostic and therapeutic strategies. This study aimed to quantify how C5-C6 degeneration alters three-dimensional cervical spine motion during flexion-extensionand to identify abnormal kinematics and compensatory mechanisms using dual-plane X-ray imaging. Sixteen patients with MRI-confirmed C5-C6 degeneration and no more than Grade III degeneration at other levels performed self-paced flexion-extension under dual-plane X-ray at 15 fps. Six-degree-of-freedom kinematics were derived via 3D CT-model-to-fluoroscopy registration and referenced against validated healthy control data retrieved from peer-reviewed literature. The greatest flexion-extension range occurred at C1-C2 (13.0 ± 4.0°) and the smallest at C2-C3 (5.0 ± 2.9°) in C5-C6 degeneration patients. Overall C1-C7 flexion-extension range of motion was significantly reduced relative to that of healthy subjects reported in previous studies. Theflexion-extension rangeat C6-C7 (10.2 ± 4.0°)occupied a larger share of total motion than in healthy subjects, whereas the share at C4-C5was not increased, indicating compensatory motionat C6-C7. Each segment showed coupled axial rotation(1.9-4.8°) and lateral bending(1.4-2.4°); across C1-C7 these totalled 16.5° and 12.0°, representing 28% and 21%of the reduced sagittal range, respectively, versus 13% and 14% in healthy subjects. These findings suggest that localized C5-C6 degeneration induces multi-segmental kinematic changes, including global motion reduction, redistributed out-of-plane coupling, and adjacent-segment compensation.",
+      "doi": "10.1016/j.jbiomech.2026.113769",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43253904/",
+      "relevance": 9,
+      "matched": [
+        "spine",
+        "kinematic",
+        "neck",
+        "range of motion",
+        "pain"
+      ]
+    },
+    {
+      "pmid": "43253903",
+      "title": "Achilles tendon and plantar fascia in older runners: Sex differences in MRI characteristics and acute footwear effects on loading.",
+      "journal": "Journal of biomechanics",
+      "journal_issn": "0021-9290",
+      "discipline": "anatomy",
+      "date": "2026-Dec-26",
+      "authors": "Baisheng Fu, Yuhang Nie, Junjie Fang et al.",
+      "abstract": "This study combined 3D ultrashort echo time T2* (UTE-T2*) MRI with in vivo biomechanical analysis in older runners to examine sex differences in Achilles tendon (AT) and plantar fascia (PF) morphology and in AT T2* relaxation, and to assess whether AT and PF loading during running differed by shoe condition and sex. Thirty-two healthy runners (16 males and 16 females; aged ≥ 60 years) underwent MRI to assess AT and PF morphology and AT T2* relaxation characteristics. Participants ran at 8.75 km/h in two shoe models with minimalist index (MI) values of 32% and 66%. Three-dimensional kinematics and ground reaction forces were recorded to estimate AT and PF loading and running mechanics. Males had larger AT dimensions and greater calcaneal PF cross-sectional area and thickness than females (p < 0.05). At the AT insertion, males showed higher short-component T2* and a lower short-component fraction (p < 0.05). No significant sex-by-footwear interactions were observed for the biomechanical outcomes (p > 0.05). Across sexes, the 32% MI shoe was associated with greater stance-phase AT force impulse (p = 0.001), longer stance time (p = 0.017), smaller foot-strike angle (p = 0.017), and smaller ankle range of motion (p = 0.006) than the 66% MI shoe. In rearfoot-strike analyses, time to vertical impact peak was longer (p = 0.002) and average vertical loading rate was lower (p = 0.019) in the 32% MI condition. Older male runners had larger AT and calcaneal PF dimensions and showed higher short-component T2* and a lower short-component fraction at the AT insertion than older female runners. Stance-phase AT force impulse was greater in the 32% MI shoe than in the 66% MI shoe. The rearfoot-strike analysis showed differences in time to the vertical impact peak and average vertical loading rate. Sex-by-shoe interactions for AT and PF loading were nonsignificant.",
+      "doi": "10.1016/j.jbiomech.2026.113763",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43253903/",
+      "relevance": 14,
+      "matched": [
+        "tendon",
+        "foot",
+        "fascia",
+        "biomechanic",
+        "kinematic",
+        "ankle"
+      ]
+    },
+    {
+      "pmid": "43256749",
+      "title": "Patient Characteristics Related with Resistance Training Response in Breast Cancer Patients Undergoing Cancer Treatment.",
+      "journal": "Medicine and science in sports and exercise",
+      "journal_issn": "0195-9131",
+      "discipline": "physiology",
+      "date": "2026-Dec-30",
+      "authors": "Maximilian Koeppel, Martina E Schmidt, Karen Steindorf et al.",
+      "abstract": "PURPOSE: This study investigated the influence of patient and treatment characteristics on resistance training responses in breast cancer patients undergoing cancer treatment and examined whether these responses vary across exercises. METHODS: Data from 69 breast cancer patients enrolled in two randomized controlled trials were analyzed. Patients completed a 12-week resistance training intervention with two supervised sessions per week. Training data recorded at each session (load, repetitions, and sets) were used to calculate the outcome variable: volume load (load × repetitions × sets). Volume load was z-standardized to enable comparisons across exercises. A three-level Bayesian hierarchical growth model was applied to estimate both overall effects and between-exercise variability. Results are reported as posterior distributions with 90% highest density intervals (HDI). RESULTS: Age (posterior mean = -0.27 SMD per decade; 90% HDI: -0.36, -0.19) and prior taxane treatment (posterior mean = -0.36 SMD; 90% HDI: -0.56, -0.15) were negatively associated with baseline strength. Across the intervention, patients increased their volume load (posterior mean = 0.053 SMD per TS; 90% HDI: 0.006, 0.101). However, progression was diminished in patients undergoing taxane therapy (posterior mean = -0.013 SMD per TS; 90% HDI: -0.033, 0.005). Time since surgery was positively associated with strength gains (posterior mean = 0.016 SMD per month; 90% HDI: 0.005, 0.027), with indications of variation between exercises (posterior median = 0.014; 90% HDI: 0.002, 0.026). CONCLUSIONS: Resistance training responses during cancer treatment are influenced by patient- and treatment-related factors. These findings underscore the need to account for such variables when designing and monitoring exercise interventions in breast cancer patients. Larger datasets are required to refine these estimates and better characterize exercise-specific responses.",
+      "doi": "10.1249/MSS.0000000000004253",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43256749/",
+      "relevance": 12,
+      "matched": [
+        "training",
+        "resistance",
+        "exercise",
+        "strength"
+      ]
+    },
+    {
+      "pmid": "43256740",
+      "title": "Age-Related Differences in Ventilatory Thresholds Across Adulthood.",
+      "journal": "Medicine and science in sports and exercise",
+      "journal_issn": "0195-9131",
+      "discipline": "physiology",
+      "date": "2026-Dec-29",
+      "authors": "Domingo Jesús Ramos-Campo, Isabel Guisado-Cuadrado, José Antonio Benítez-Muñoz et al.",
+      "abstract": "BACKGROUND: Maximal oxygen uptake (VO₂max) is known to be lower at older ages, yet age-related differences in ventilatory thresholds (VTs) remain incompletely characterized. This study examined age-related differences in VT1, VT2, and VO₂max and evaluated whether VTs expressed relative to VO₂max vary across adulthood. METHODS: A dataset comprising 3,482 adults (702 females, 18-69 years; 2,780 males, 18-83 years) was analyzed. VT1, VT2, and VO₂max were identified using ventilatory and gas-exchange criteria. Generalized additive models were used to examine age-related associations. RESULTS: VO2max, VT1, and VT2 expressed relative to body mass were significantly associated with age in both sexes. In males, predicted VO₂max decreased from 64.8 to 43.7 mL·kg⁻¹·min⁻¹ between 20 and 60 years, while VT1 and VT2 decreased from 38.3 to 25.5 and from 55.9 to 37.4 mL·kg⁻¹·min⁻¹, respectively. In females, values declined from 47.6 to 31.4 mL·kg⁻¹·min⁻¹ for VO₂max, from 29.7 to 19.6 mL·kg⁻¹·min⁻¹ for VT1, and from 41.9 to 27.6 mL·kg⁻¹·min⁻¹ for VT2. In contrast, VT1 expressed as a percentage of VO₂max was not associated with age in either sex, whereas VT2 showed no association in females and only a modest association in males. CONCLUSIONS: Older age was associated with lower VO2max and lower VTs expressed relative to body mass in both sexes. In contrast, VTs expressed relative to VO2max showed comparatively small age-related differences across adulthood, indicating that age-related differences were substantially greater for absolute measures of aerobic performance than for ventilatory thresholds expressed relative to VO₂max.",
+      "doi": "10.1249/MSS.0000000000004246",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43256740/",
+      "relevance": 5,
+      "matched": [
+        "vo2",
+        "aerobic",
+        "oxygen",
+        "performance"
+      ]
+    },
+    {
+      "pmid": "43256737",
+      "title": "White Matter Microstructure in the Posterior Corpus Callosum Is Associated with Acquisition of a Novel Ball-Related Motor Skill.",
+      "journal": "Medicine and science in sports and exercise",
+      "journal_issn": "0195-9131",
+      "discipline": "physiology",
+      "date": "2026-Dec-30",
+      "authors": "Nobuaki Mizuguchi, Hiroshi Kadota, Sho K Sugawara et al.",
+      "abstract": "PURPOSE: To determine whether pre-training white-matter microstructure predicts the capacity to acquire a novel ball-related motor skill-unilateral two-ball juggling-and whether this structure-learning relationship is task-specific. METHODS: Sixty-seven healthy participants (64 right-handed and 3 ambidextrous) underwent MRI and then performed a novel ball-related motor skill task (unilateral two-ball juggling) and two control motor tasks (sequential finger-tapping and ball rotation). In the behavioral analysis, the baseline-adjusted improvement was quantified as the residual from the regression of improvement (difference between best and initial performance) on initial performance, allowing us to estimate improvement beyond that expected from initial performance. Fixel-based analysis (FBA) quantified apparent fiber density (FD), apparent fiber cross-section (FC), and their combined metric, fiber density and cross-section (FDC), as indirect MRI-derived indices of white-matter microstructure. RESULTS: FDC in the posterior corpus callosum was positively correlated with baseline-adjusted improvement on the juggling task (FWE-corrected p < 0.05), whereas FDC in this region was not significantly correlated with baseline-adjusted improvement on the sequential finger-tapping or ball rotation tasks. Tractography combined with atlas-based mapping suggested that the significant callosal fixel contained fibers likely connecting the bilateral posterior parietal cortices. Exploratory mediation analysis identified a significant indirect association between years of ball-sport experience and baseline-adjusted improvement in juggling through FDC in the posterior corpus callosum (indirect effect = 0.0076, 95% bootstrap CI [0.0017, 0.0164], p = 0.006). CONCLUSIONS: These findings suggest that pre-training white-matter microstructure is associated with acquisition of a novel ball-related motor skill involving whole-body visuomotor coordination.",
+      "doi": "10.1249/MSS.0000000000004252",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43256737/",
+      "relevance": 4,
+      "matched": [
+        "training",
+        "performance"
+      ]
+    },
+    {
+      "pmid": "43256840",
+      "title": "The breath that lingers: Evidence for persistent inward currents in human respiratory motoneurons.",
+      "journal": "The Journal of physiology",
+      "journal_issn": "0022-3751",
+      "discipline": "physiology",
+      "date": "2026-Dec-30",
+      "authors": "Valentin Mons, Colin Lavigne",
+      "abstract": "",
+      "doi": "10.1113/JP292652",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43256840/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43256615",
+      "title": "Synaptotagmin-7 linker length encodes a molecular ruler for spatiotemporal regulation of spontaneous neurotransmission.",
+      "journal": "The Journal of physiology",
+      "journal_issn": "0022-3751",
+      "discipline": "physiology",
+      "date": "2026-Dec-30",
+      "authors": "Kevin J Zhang, Ok-Ho Shin, Lisa M Monteggia et al.",
+      "abstract": "Synaptotagmin-7 (Syt7) regulates multiple forms of neurotransmitter release, but whether its alternatively spliced juxtamembrane linker contributes directly to synaptic physiology remains unclear. We investigated whether Syt7 linker length regulates spontaneous vesicle fusion and its spatial organization. In cultured rat hippocampal neurons, we compared Syt7 variants containing shortened, canonical and extended linkers using whole-cell electrophysiology and single-synapse iGluSnFR4f imaging. Overexpression of individual variants in the presence of endogenous Syt7 did not alter basal spontaneous release. However, following depletion of endogenous Syt7, the long-linker Syt7-687 variant selectively reduced the frequency of basal miniature excitatory and inhibitory postsynaptic currents. In genetic backgrounds with elevated spontaneous release caused by distinct perturbations of the presynaptic release machinery, the shortened linker construct consistently failed to suppress release, whereas native Syt7 linkers showed greater suppressive ability. At the level of individual synapses, loss of Syt1 increased the spatial dispersion of spontaneous glutamate release events, which was restored by native Syt7 linkers but not by the shortened linker construct. These findings demonstrate that Syt7 linker length influences the capacity of Syt7 to regulate both the frequency and spatial organization of spontaneous release under defined molecular conditions. More broadly, the results support a model in which unstructured linker regions can regulate both the frequency and nanoscale organization of synaptic vesicle release. KEY POINTS: Synaptotagmin-7 (Syt7) has been shown to play an important role in multiple forms of neurotransmitter release, but the physiological function of the unstructured linker region connecting its transmembrane domain to its calcium-sensing domains (C2A and C2B) is poorly understood. We show that the length of this alternatively spliced linker influences spontaneous neurotransmitter release at both excitatory and inhibitory synapses. Shortening the linker impaired the ability of Syt7 to suppress elevated spontaneous release, whereas native Syt7 linkers retained greater suppressive capacity across several perturbations of the presynaptic fusion machinery. Single-synapse glutamate imaging showed that loss of Synaptotagmin-1 (Syt1) spatially disperses spontaneous fusion events, and that native Syt7 linkers, but not the shortened linker construct, restore control-like spatial organization. These findings suggest that unstructured protein linker regions not only help regulate the frequency of synaptic vesicle fusion but also where fusion occurs at individual synapses.",
+      "doi": "10.1113/JP292666",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43256615/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43255304",
+      "title": "Physiological tremor as the fast component of a multiplicative cascade? A commentary on Latash (2026).",
+      "journal": "The Journal of physiology",
+      "journal_issn": "0022-3751",
+      "discipline": "physiology",
+      "date": "2026-Dec-30",
+      "authors": "Madhur Mangalam, Nick Stergiou",
+      "abstract": "",
+      "doi": "10.1113/JP293226",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43255304/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43255300",
+      "title": "Reply to Saarim and Ali: Acute e-cigarette aerosol effects on lung mechanics: What the data can and cannot support.",
+      "journal": "Experimental physiology",
+      "journal_issn": "0958-0670",
+      "discipline": "physiology",
+      "date": "2026-Dec-30",
+      "authors": "Alexander N Larcombe, Maxine A Janka, Luke J Berry et al.",
+      "abstract": "",
+      "doi": "10.1113/EP094696",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43255300/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43254014",
+      "title": "Best Practice Endurance Training in World-Class Athletes: A Consensus Statement.",
+      "journal": "International journal of sports physiology and performance",
+      "journal_issn": "1555-0265",
+      "discipline": "physiology",
+      "date": "2026-Dec-29",
+      "authors": "Thomas Haugen, Espen Tønnessen, Jan G Bourgois et al.",
+      "abstract": "PURPOSE: This work aimed to synthesize and interpret the main training characteristics of world-class athletes in Olympic endurance sports by identifying shared principles, meaningful sport-specific distinctions, and key areas of uncertainty, and to provide a cross-disciplinary overview to inform coaches, athletes, governing bodies, athlete-development pathways, and future research directions at the highest performance level. METHODS: Scientific publications reporting the training characteristics of world-class athletes in 8 Olympic endurance sports were reviewed: cross-country skiing, biathlon, long-distance running, road cycling, rowing, speed skating, swimming, and triathlon. Findings were interpreted through a structured expert-panel process involving 13 researchers who combined longstanding scientific expertise, athletic and coaching experience, and appointments at Olympic training centers and federations with ties to world-class environments. This approach enabled critical appraisal of the evidence, interpretation of outlying values considering methodological and sport-specific contexts, and integration with applied expertise. RESULTS AND CONCLUSIONS: This consensus synthesis provides insights into common and sport-specific endurance training characteristics such as periodization, volume, session frequency, application of training forms, intensity distribution, session models, altitude and heat training, peaking and tapering strategies, and sex differences. Differences in training characteristics across sports largely reflect competition demands and mechanical loading constraints. Although a substantial number of studies are published, the research literature is only partly consistent with expert perspectives on the requirements for world-class performance, underscoring the need for further research and collaboration between practitioners and scientists. The methodological framework developed for this consensus statement can be employed as a template for future studies of endurance training at the highest level.",
+      "doi": "10.1123/ijspp.2026-0353",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43254014/",
+      "relevance": 15,
+      "matched": [
+        "training",
+        "endurance",
+        "athlete",
+        "performance",
+        "sports"
+      ]
+    },
+    {
+      "pmid": "43256724",
+      "title": "METTL3 alleviates osteoporosis by promoting m6A-dependent ULBP1 degradation and osteogenic differentiation.",
+      "journal": "Connective tissue research",
+      "journal_issn": "0300-8207",
+      "discipline": "fascia",
+      "date": "2026-Dec-30",
+      "authors": "Mingming Li, Zhenjie Xian, Feng Wu et al.",
+      "abstract": "PURPOSE: Osteoporosis (OP) is a prevalent skeletal disorder characterized by reduced bone mass and deterioration of bone microarchitecture. The role of N6-methyladenosine (m6A) modification in OP, particularly that mediated by METTL3, remains incompletely understood. This study aimed to investigate the function and underlying mechanisms of METTL3 in OP. METHODS: Bone samples were collected from patients with OP. MC3T3-E1 cells were treated with dexamethasone (Dex) to establish a cellular model. Osteogenic differentiation was evaluated by alkaline phosphatase (ALP) and Alizarin red S (ARS) staining, together with the expression of osteogenic markers. Molecular mechanisms were examined using methylated RNA immunoprecipitation, actinomycin D treatment, and western blotting. A Dex-induced mouse model of OP was established to evaluate the effects of METTL3 on bone loss and histopathology. RESULTS: METTL3 was downregulated in bone samples from patients with OP and in Dex-treated MC3T3-E1 cells. METTL3 overexpression alleviated the Dex-induced inhibition of osteogenic differentiation. METTL3 promoted m6A modification of ULBP1, thereby reducing ULBP1 mRNA stability and subsequently activating the Wnt/β-catenin signaling pathway. ULBP1 overexpression reversed the protective effects of METTL3 on osteogenesis. In vivo, METTL3 overexpression ameliorated bone loss and improved bone histopathology in Dex-treated mice. CONCLUSIONS: METTL3 attenuates OP by enhancing m6A-dependent degradation of ULBP1 and subsequently activating Wnt/β-catenin signaling, thereby promoting osteogenic differentiation. These findings highlight the importance of the METTL3/ULBP1/Wnt/β-catenin axis in the pathogenesis of OP.",
+      "doi": "10.1080/03008207.2026.2781911",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43256724/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43254336",
+      "title": "Associations between dairy and cardiometabolic outcomes differ by food subgroup and outcome, independent of dietary quality in a prospective cohort of adults from the Boston Puerto Rican Health Study.",
+      "journal": "The American journal of clinical nutrition",
+      "journal_issn": "0002-9165",
+      "discipline": "nutrition",
+      "date": "2026-Dec-29",
+      "authors": "Kelsey M Mangano, Xiyuan Zhang, Yan Wang et al.",
+      "abstract": "BACKGROUND: Evidence for long-term associations of individual dairy foods with cardiometabolic (CM) outcomes remains limited. OBJECTIVE: We examined associations between dairy intake and CM outcomes among Puerto Rican adults and whether these associations differed by dietary quality. METHODS: Adults in the Boston Puerto Rican Health Study contributed data at baseline (n=1200), ∼2-y follow-up (n=1146), and ∼6-y follow-up (n=802). Dairy intake was assessed with a validated food-frequency questionnaire and expressed as servings/d per 2000 kcal. Linear mixed-effects models estimated cross-sectional associations across visits. Habitual intake, defined as the mean of baseline and 2-y intake, was used to predict 6-y outcomes with multivariable linear regression adjusting for baseline outcome values. Effect modification by a Mediterranean Diet Score (MDS) excluding dairy was evaluated. RESULTS: Mean total dairy intake was stable (≈1.9 servings/2000 kcal/d). In cross-sectional models, total dairy (β = -0.012, SE = 0.0034) and milk (β = -0.016, SE = 0.0040) were associated with lower homocysteine, yogurt with lower HbA1c (β = -0.54, SE = 0.14) and Framingham Risk Score (β = -0.015, SE = 0.0037), and dessert dairy with lower Framingham Risk Score (β = -0.0094, SE = 0.0032; all P < 0.01). Longitudinal associations were weaker and inconsistent; total dairy was associated with higher systolic blood pressure (β = 1.238, SE = 0.552), and dessert dairy with lower BMI (β = -0.969, SE = 0.473; both P < 0.05). No meaningful interactions with MDS were observed. CONCLUSIONS: Dairy subgroup intakes showed mixed associations with CM outcomes. Cross-sectional associations of milk, yogurt, and dessert dairy with selected outcomes were notable, but they do not establish cardiometabolic benefit; prospective evidence was limited and mixed. Associations should be interpreted considering residual confounding, reverse causation, and the narrow range of yogurt intake. CLINICAL TRIAL REGISTRY NUMBER: NCT03187704.",
+      "doi": "10.1016/j.ajcnut.2026.101695",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43254336/",
+      "relevance": 9,
+      "matched": [
+        "diet",
+        "dietary",
+        "food"
+      ]
+    },
+    {
+      "pmid": "43254335",
+      "title": "Recommended doses of folic acid are associated with optimal serum folate status irrespective of MTHFR 677C>T SNP genotype: a cross-sectional analysis within the MIREC cohort.",
+      "journal": "The American journal of clinical nutrition",
+      "journal_issn": "0002-9165",
+      "discipline": "nutrition",
+      "date": "2026-Dec-29",
+      "authors": "Jana Palaniyandi, Kathryn E Hopperton, Joshua D Alampi et al.",
+      "abstract": "BACKGROUND: Folic acid (FA) supplementation during the pre- and periconceptional period reduces the risk of neural tube defects (NTDs). Supplement use contributes to achieving adequate folate status associated with maximal NTD risk reduction, but folate status is also influenced by single nucleotide polymorphisms (SNPs) in folate-related genes. OBJECTIVE: To assess the association between maternal SNPs in folate-related genes and plasma folate vitamers in the first trimester of pregnancy according to supplemental FA intake. We also assessed statistical interaction between FA supplement intake and the methylenetetrahydrofolate reductase (MTHFR) 677C>T SNP. METHODS: Using cross-sectional data from the Maternal-Infant Research on Environmental Chemicals (MIREC) pregnancy cohort (n=1693), we applied multivariable linear regression to quantify associations between SNPs (MTHFR 677C>T, MTHFR 1298A>C, MTHFR 1793G>A, methionine synthase (MTR) 2756A>G, and MTR reductase (MTRR) 66A>G) and first trimester plasma folate vitamer concentrations among participants consuming FA supplements below (<400 μg/day), within (400-1000 μg/day) and above (>1000 μg/day) recommended intakes. RESULTS: Participants consuming below recommended FA who carried at least one T allele (CT or TT) of the MTHFR 677C>T SNP had lower adjusted geometric mean 5-methylTHF (57.2 nmol/L [95% CI: 48.2, 67.8]) compared with those with the CC genotype (76.1 nmol/L [95% CI: 63.2, 91.6]). No folate vitamers differed among MTHFR 677C>T genotypes consuming recommended FA intakes. Among participants consuming higher-than-recommended intakes, total folate concentrations were higher in those with the TT genotype (117 nmol/L [95% CI: 102, 134]) compared with the CT genotype (98.9 nmol/L [95% CI: 89.5, 109.4]). Other SNPs were not associated with plasma folate vitamers. CONCLUSIONS: Folate status was lower among individuals with the CT or TT MTHFR 677C>T genotypes who consumed lower-, but not at- or higher-than-recommended FA intakes, suggesting a gene-environment interaction. Individuals with the MTHFR 677C>T genotype had higher 5-methylTHF with higher intakes of FA indicating its reduction to a bioactive folate. Importantly, recommended FA supplementation doses achieved adequate folate status regardless of MTHFR 677C>T genotype.",
+      "doi": "10.1016/j.ajcnut.2026.101700",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43254335/",
+      "relevance": 1,
+      "matched": [
+        "supplement"
+      ]
+    },
+    {
+      "pmid": "43254314",
+      "title": "Parental Feeding a High-Carbohydrate/Low Protein Diets is Associated with Long-Term Nutritional Programming and Epigenetic Responses in Tilapia Offspring.",
+      "journal": "The Journal of nutrition",
+      "journal_issn": "0022-3166",
+      "discipline": "nutrition",
+      "date": "2026-Dec-29",
+      "authors": "Linli Luo, Sirijanya Thongchaitriwat, Stephane Panserat et al.",
+      "abstract": "BACKGROUND: This study investigated the long-term effects of carbohydrate (CHO) nutritional programming through high-CHO (HC) dietary stimulation of Nile tilapia broodstock on growth performance, CHO metabolism, and epigenetic responses in their adult offspring. METHODS: Nile tilapia broodstock (three males and six females per dietary treatment) were fed either an HC/LP diet (56.8% nitrogen-free extract [NFE] and 15.3% crude protein [CP]) or an LC/HP diet (4.5% NFE and 57.3% CP) for 14 days. Their offspring were stocked in six replicate ponds per parental treatment at 60 fish per pond and received commercial diets containing 40% CP and 8% crude fat (CF) during weeks 1-7 and 32% CP and 4% CF during weeks 8-25. At week 25, growth, whole-body and tissue composition, circulating metabolites, hepatic and muscular glycogen and triglyceride contents, and the hepatic and muscular expression of CHO metabolism-related genes were assessed. During weeks 26-29, the offspring were challenged with the HC/LP diet. Growth, metabolic responses, global DNA methylation, and the expression of genes involved in DNA methylation and demethylation and histone modification were subsequently analysed. RESULTS: Before the dietary challenge, offspring from HC/LP-fed broodstock had a 19.25% higher HSI than those from LC/HP-fed broodstock (1.92 vs 1.61; P < 0.001), together with 34.29-104.48% higher hepatic pklr and muscular pfkma and pfkmb expression and 17.65-45.45% lower hepatic asat, alat, and gdh expression (all P < 0.05), indicating that the NP effects persisted into adulthood. During the HC/LP challenge, parental HC stimulation increased weight gain by 11.19% and reduced FCR by 11.86% relative to the LC/HP group (P < 0.001). It also increased plasma glucose, triglycerides, and cholesterol by 10.58%, 32.67%, and 13.83%, respectively, but decreased plasma protein by 7.10% (all P < 0.05). Hepatic and muscular glycogen, triglyceride, and fat contents increased by 23.90-29.34%, 19.50-19.56%, and 14.81-22.16%, respectively, while whole-body fat increased by 15.07% (all P < 0.05). Glycolytic and lipogenic gene expression increased, whereas hepatic gluconeogenic and amino acid-catabolic gene expression decreased, with differences ranging from 20.00% to 296.88% (all P < 0.05). PCA indicated partial separation between the parental-treatment groups. Compared with offspring of LC/HP-fed broodstock, offspring of HC/LP-fed broodstock had 27.65% and 13.36% lower 5-mdC concentrations in the liver and muscle, respectively, whereas dC concentrations were 38.82% and 25.71% higher in the corresponding tissues (all P < 0.05). These findings are consistent with reduced global DNA methylation. Parental high-carbohydrate feeding was associated with altered expression of genes involved in DNA methylation, demethylation and histone modification. Together with the metabolic findings, these changes suggest a potential epigenetic contribution to the persistent effects of parental nutritional programming, although a causal relationship has not been established. CONCLUSION: Overall, dietary HC stimulation of parental broodstock exerted long-lasting effects on CHO-related metabolic responses and growth in Nile tilapia offspring that persisted into adulthood. Epigenetic changes may contribute to the long-term modulation of intermediary CHO metabolism.",
+      "doi": "10.1016/j.tjnut.2026.102001",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43254314/",
+      "relevance": 17,
+      "matched": [
+        "nutrition",
+        "protein",
+        "carbohydrate",
+        "diet",
+        "fat",
+        "dietary"
+      ]
+    },
+    {
+      "pmid": "43254313",
+      "title": "Building the evidence for food as medicine.",
+      "journal": "The Journal of nutrition",
+      "journal_issn": "0022-3166",
+      "discipline": "nutrition",
+      "date": "2026-Dec-29",
+      "authors": "Dongmin Liu, Guoxun Chen",
+      "abstract": "",
+      "doi": "10.1016/j.tjnut.2026.102005",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43254313/",
+      "relevance": 2,
+      "matched": [
+        "food"
+      ]
+    },
+    {
+      "pmid": "43255286",
+      "title": "Correction: Nájar et al. Evaluating the Clinical Impact of a Polyphenol-Rich Extract from Salicornia ramosissima on Patients with Transient Ischemic Attack and Minor Stroke. Nutrients 2024, 16, 4307.",
+      "journal": "Nutrients",
+      "journal_issn": "2072-6643",
+      "discipline": "nutrition",
+      "date": "2026-Dec-25",
+      "authors": "Ana M Nájar, Cristina López Azcárate, Carmen Domínguez Ruiz et al.",
+      "abstract": "In the original publication [...].",
+      "doi": "10.3390/nu0004604387",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43255286/",
+      "relevance": 2,
+      "matched": [
+        "nutrient"
+      ]
+    },
+    {
+      "pmid": "43257475",
+      "title": "Recombinant lactoferrin preserves ferritin levels but does not improve endurance performance in healthy active adults.",
+      "journal": "Journal of the International Society of Sports Nutrition",
+      "journal_issn": "1550-2783",
+      "discipline": "nutrition",
+      "date": "2026-Dec-30",
+      "authors": "Paul A Baker, Julianna L Madigan, Aletta Schnitzler et al.",
+      "abstract": "INTRODUCTION: Iron deficiency can negatively impact endurance exercise. Recombinant bovine lactoferrin (rbLf) and bovine Lf (bLf), iron-binding supplements, can improve iron homeostasis and reduce inflammation (interleukin-6; IL-6) in clinical settings, but research around exercise is limited. The purpose of this study was to examine the effects of 4-week rbLf and bLf supplementation on markers of iron status, IL-6, and exercise performance in healthy adults. METHODS: Ninety-four healthy, active adults (age: 26.0 ± 6.4 yrs, BMI: 23.9 ± 3.1 kg/m2, VO2max: 45.8 ± 9.6 mL/kg/min; n = 53 females, n = 41 males) completed a randomized, double-blind trial incorporating crossover active-treatment arms and a parallel placebo (PL) comparator (30 ± 7-day supplementation periods) separated by ≥14-day washout. Before and after supplementation, participants completed a series of running bouts to exhaustion at 90%-110% maximal running speed reached during a graded exercise test. Blood was taken after the running bouts. The change scores were analyzed using linear mixed-effects models (p < 0.05). RESULTS: rbLf preserved ferritin compared with PL in the full cohort (rbLf: Δ + 1.71 ± 26.08 ng/mL; PL: Δ-10.00 ± 23.54 ng/mL; treatment p = 0.025). In females only, rbLf preserved ferritin more than bLf (rbLf: Δ + 1.32 ± 13.06 ng/mL; bLf: Δ-7.07 ± 14.35 ng/mL; treatment p = 0.016). IL-6 concentrations were not different between conditions (rbLf: Δ-77.77 ± 309.30 pg/mL or PL: Δ + 6.62 ± 94.89 pg/mL; treatment p = 0.261). No differences were observed on any markers of exercise performance (treatment p > 0.05). CONCLUSION: Four weeks of rbLf supplementation may represent a practical strategy to support ferritin levels in active individuals. Although short-term supplementation did not improve exercise performance, preservation of ferritin may be relevant for maintaining iron status during periods of exercise training or increased iron demand. Whether these effects translate into longer-term performance benefits requires longer-duration trials.",
+      "doi": "10.1080/15502783.2026.2779916",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43257475/",
+      "relevance": 6,
+      "matched": [
+        "performance",
+        "supplement",
+        "exercise",
+        "training"
+      ]
+    },
+    {
+      "pmid": "43254388",
+      "title": "Perception regarding the use of ergogenic supplements among the Italian rowing olympic team: a questionnaire-based study.",
+      "journal": "Journal of the International Society of Sports Nutrition",
+      "journal_issn": "1550-2783",
+      "discipline": "nutrition",
+      "date": "2026-Dec-31",
+      "authors": "Giovanni Ficarra, Michelangelo Rottura, Francesco Cattaneo et al.",
+      "abstract": "PURPOSE: A cross-sectional survey aimed to characterize ergogenic supplement use and perceived psychophysical status among elite Italian rowers during the pre-Olympic preparation for the Paris Olympic Games. METHODS: A survey involving 34 rowers assessed ergogenic supplement use, including type, frequency, perceived benefits, and sources of advice. The DALDA questionnaire evaluated well-being and stress-related factors, with anonymous data collection ensuring accurate and candid reporting. RESULTS: All athletes reported ergogenic use in the previous 12 months, with over half consuming more than five products, significantly more prevalent in males. Vitamins, amino acids, and proteins were the most commonly used substances, with markedly higher amino acid intake among men. Ergogenics were mainly used to enhance performance, although disease prevention motives were more frequent in males, and most athletes relied on nutritionist advice. Despite high self-perceived knowledge, more than one-third of athletes who considered themselves well informed failed to correctly identify potentially harmful supplement ingredients, revealing a substantial gap between perceived and actual knowledge. Younger athletes showed higher consumption but lower knowledge, while those aged 25-28 years reported the greatest performance-driven use. Well-being analyses revealed strong associations between training quality, sleep, hydration, mood, and health, underscoring the interplay between supplement use, recovery, and psycho-physical status. CONCLUSIONS: This cross-sectional survey highlights widespread ergogenic supplement use among elite Italian rowers and important gaps between perceived and actual knowledge of supplement safety. The findings support the need for continued nutrition education and evidence-based supplementation practices during Olympic preparation.",
+      "doi": "10.1080/15502783.2026.2753343",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43254388/",
+      "relevance": 11,
+      "matched": [
+        "supplement",
+        "nutrition",
+        "protein",
+        "vitamin",
+        "hydration",
+        "amino acid"
+      ]
+    }
+  ]
+}
