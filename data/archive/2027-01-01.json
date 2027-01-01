@@ -1,0 +1,336 @@
+{
+  "updated": "2027-01-01",
+  "articles": [
+    {
+      "pmid": "43262070",
+      "title": "Morphology and insular adaptations of the thoracic limb of the extinct dwarf Hippopotamus creutzburgi from the Pleistocene of Crete (Greece).",
+      "journal": "Journal of anatomy",
+      "journal_issn": "0021-8782",
+      "discipline": "anatomy",
+      "date": "2026-Dec-31",
+      "authors": "Nikolaos Gerakakis, Michail Georgitsis",
+      "abstract": "Hippopotamus creutzburgi is a dwarf island hippo that inhabited the rugged, high-altitude karst environment of Crete during the Early and Middle Pleistocene. Here, we investigate the anatomy, functional morphology, and proportions of the thoracic limb of the Cretan hippopotamus based on a sample of 332 specimens from seven extinct and extant hippopotamids. For the comparison, we utilized linear measurements, morphofunctional indices, joint ranges of motion, and Standardized Major Axis (SMA) regressions. Although H. creutzburgi underwent a substantial body mass reduction compared to its mainland ancestor, H. antiquus, its forelimb is not a simple scaled-down model. Contrary to the general trend of limb shortening in insular species, H. creutzburgi represents an interspecific allometric deviation, exhibiting a relatively longer forelimb for its mass, similar to that of the mainland hippopotamids. Instead of undergoing the expected allometric gracilization associated with smaller body size, the forelimb exhibits a specialized morphology, characterized by a proportionally elongated humerus and a shortened distal limb. The carpus and metacarpals are tightly packed, retaining disproportionately robust metacarpals that form a rigid manus with restricted mediolateral motion; conversely, H. creutzburgi exhibits a relatively high ulnar deviation, allowing for maneuverability and ground clearance. This morphology likely reflects a case of mosaic evolution, demonstrating an interplay between the retention of ancestral traits, the biomechanical release due to insular dwarfism, and phenotypic plasticity driven by a rugged, mountainous terrain.",
+      "doi": "10.1111/joa.70288",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43262070/",
+      "relevance": 11,
+      "matched": [
+        "hip",
+        "thoracic",
+        "morphology",
+        "joint",
+        "biomechanic"
+      ]
+    },
+    {
+      "pmid": "43258134",
+      "title": "Muscle synergy modulation and synergy-moment associations during uphill and downhill running.",
+      "journal": "Journal of biomechanics",
+      "journal_issn": "0021-9290",
+      "discipline": "anatomy",
+      "date": "2026-Dec-26",
+      "authors": "Jianing Chen, Can Bu, Zhen Bian et al.",
+      "abstract": "Reliable estimation of joint moments across movement conditions would benefit from a better understanding of the relationship between neuromuscular activity and mechanical output. This study examined muscle synergy organization and its associations with knee flexion-extension moments during slope running. We hypothesized the associations between muscle synergy and knee flexion-extension moments would differ across slope conditions. Surface electromyography from 11 lower-limb muscles and knee flexion-extension moments were analyzed in nine runners across five slopes (-6°, -3°, 0°, +3°, and +6°) at 2.78 m/s. Four muscle synergies were extracted using nonnegative matrix factorization. Muscle weighting structures and synergy activation features were compared across slopes, while ridge regression was used to predict knee moments from synergy activation and characterize their statistical associations. Four synergies explained most EMG variance (VAF = 93.5 ± 1.7%). Synergy weighting structures remained largely stable, whereas selected activation features showed differences in timing and amplitude. The regression model explained a substantial proportion of knee moment variance (R2 = 0.807 ± 0.095), but prediction performance and standardized β coefficients differed across slopes. These findings highlight the importance of considering movement conditions when examining neuromuscular coordination and its relationship with joint mechanical output, with implications for EMG-driven joint moment estimation in wearable systems.",
+      "doi": "10.1016/j.jbiomech.2026.113767",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258134/",
+      "relevance": 8,
+      "matched": [
+        "muscle",
+        "muscular",
+        "joint",
+        "hip",
+        "knee",
+        "performance"
+      ]
+    },
+    {
+      "pmid": "43258340",
+      "title": "Kinematic foot types and association with proximal lower-limb deformities in unilateral and bilateral spastic cerebral palsy.",
+      "journal": "Gait & posture",
+      "journal_issn": "0966-6362",
+      "discipline": "anatomy",
+      "date": "2026-Dec-28",
+      "authors": "Irem Tural, Harald Boehm, Chakravarthy Ugandhar Dussa",
+      "abstract": "BACKGROUND: Foot deformity in cerebral palsy (CP) is heterogeneous, with varus and valgus reported more often in unilateral and bilateral spastic CP, respectively. Previous multivariate analyses have identified kinematic foot types in selected deformities or mixed cohorts, but these phenotypes have not been characterized separately in unilateral and bilateral spastic CP. Furthermore, although foot alignment and proximal gait deviations are biomechanically linked, their associations within specific foot deformities remain unclear. RESEARCH QUESTION: Do distinct kinematic foot types exist within unilateral and bilateral spastic CP, and is there a relationship between foot deformities and proximal lower-limb kinematics? METHODS: This retrospective study included 131 children and adolescents with unilateral spastic CP and 144 with bilateral spastic CP. Hindfoot-tibia and forefoot-hindfoot kinematic waveforms in three planes from the Oxford Foot Model underwent principal component analysis and k-means clustering separately for each cohort. Cluster-specific associations between selected foot and proximal kinematic variables were assessed using Spearman correlations. RESULTS: Four clusters were identified in unilateral spastic CP: varus adductus with drop foot, isolated drop foot, equinovalgus, and equinoplanovalgus. Five emerged in bilateral spastic CP: varus adductus, near-normal foot kinematics with proximal gait deviations, equinovalgus with midfoot break, equinovalgus with forefoot supination, and planovalgus. Significant correlations between foot and proximal lower-limb kinematics were cluster specific. SIGNIFICANCE: Separate analysis of unilateral and bilateral spastic cerebral palsy revealed partly overlapping but clinically distinct kinematic foot types. Drop foot and equinus patterns were more prominent in unilateral spastic CP. Valgus and planovalgus were prominent in bilateral spastic CP.",
+      "doi": "10.1016/j.gaitpost.2026.110743",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258340/",
+      "relevance": 9,
+      "matched": [
+        "kinematic",
+        "foot",
+        "hip",
+        "biomechanic",
+        "gait"
+      ]
+    },
+    {
+      "pmid": "43258339",
+      "title": "Test-retest repeatability and agreement of trunk muscle activation using surface and fine-wire electromyography during movement tasks in pain-free persons.",
+      "journal": "Gait & posture",
+      "journal_issn": "0966-6362",
+      "discipline": "anatomy",
+      "date": "2026-Dec-25",
+      "authors": "Michiel Brandt, Hannes Meirezonne, Lieven Danneels et al.",
+      "abstract": "BACKGROUND: The lumbar multifidus is essential for adequate sensorimotor control, with its deep and superficial fibers serving distinct functions. Previous studies have mainly relied on discrete parameters (e.g., mean electromyographic (EMG) amplitude), which may overlook important temporal features compared to curve data. The repeatability and agreement of selective deep (DM) and superficial multifidus (SM) activation and trunk EMG curve data are currently lacking. OBJECTIVE: To investigate within-day test-retest repeatability and agreement of trunk muscle activation analyzed using curve data and the mean amplitude during movement tasks in pain-free individuals. METHODS: Fine-wire EMG of the DM and SM and surface EMG of other trunk muscles were recorded in 18 pain-free participants (9 females) during various reaching tasks and an isometric lifting task. Intraclass correlation coefficients (ICC), (percentage) standard error of measurement, and (percentage) minimal detectable change were calculated for curve data via integrated pointwise indices and for the mean amplitude. An ICC ≥0.70 indicated sufficient repeatability. RESULTS: The mean amplitude showed sufficient repeatability for nearly all EMG measurements. Pointwise curve data revealed overall insufficient repeatability and smaller percentage agreement during the first and final 25%-50% of the reaching tasks. All EMG measurements demonstrated sufficient repeatability throughout the entire isometric lifting task. CONCLUSIONS: Fine-wire EMG of DM and SM activation demonstrated overall sufficient repeatability for both curve data and the mean amplitude. Curve data provided valuable additional information compared to discrete parameters, as they showed that repeatability and agreement depended on specific time-windows during the reaching tasks.",
+      "doi": "10.1016/j.gaitpost.2026.110744",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258339/",
+      "relevance": 9,
+      "matched": [
+        "muscle",
+        "pain",
+        "lumbar",
+        "acl",
+        "motor control"
+      ]
+    },
+    {
+      "pmid": "43261979",
+      "title": "Mechanisms of increased V ̇ O 2 max following blood flow restriction training: Insights from thermodilution and blood-gas measurements in trained subjects.",
+      "journal": "The Journal of physiology",
+      "journal_issn": "0022-3751",
+      "discipline": "physiology",
+      "date": "2026-Dec-31",
+      "authors": "Kyle M A Thompson, Marcos Martin-Rincon, Øyvind Skattebo et al.",
+      "abstract": "Blood flow restricted (BFR) endurance training increases maximal oxygen uptake ( V ̇ O 2 max ) in well-trained athletes, though how oxygen transport and utilisation improve with BFR training is unknown. Well-trained individuals ( V ̇ O 2 max : females = 50.1 ± 1.6; males = 61.2 ± 8.1 mL kg-1 min-1) completed 6 weeks of treadmill walking (three sessions per week) under either blood flow restriction (BFR; n = 6) or control (CON; n = 4) conditions. V ̇ O 2 max , cardiac output ( Q ̇ ), leg blood flow (LBF), blood pressure (MAP), haemoglobin mass (Hbmass), arterial O2 content ( C a O 2 ), arterial-to-femoral venous O2 difference (a-fvO2diff), citrate synthase protein content (CS) and maximal mitochondrial respiration (OXPHOS) were measured before and after training using open-circuit indirect calorimetry, bolus transpulmonary thermodilution, carbon monoxide rebreathing, femoral arterial-venous blood sampling, western blotting and high-resolution respirometry, respectively. V ̇ O 2 max increased ∼4% following BFR training (Δ186 ± 129 mL min-1, P = 0.016). This was associated with a larger fraction of Q ̇ max being directed to the exercising limbs (Δ10.3 ± 6.8%, P = 0.016), resulting in higher LBF (Δ2.00 ± 1.5 L min-1, P = 0.031), convective O2 delivery (Δ0.46 ± 0.31 L min-1, P = 0.031) and, consequently, leg V ̇ O 2 (Δ0.40 ± 0.33 L min-1, P = 0.031). The higher LBF occurred in parallel with an increase in MAP (Δ11.4 ± 8.3 mmHg, P = 0.031), while leg vascular conductance was unchanged, indicating a pressure-mediated increase in leg perfusion. Other major determinants of V ̇ O 2 max were unchanged following BFR training; Δ Q ̇ max : 0.36 ± 1.4 L min-1, P = 0.28; Δ C a O 2 : 3.1 ± 5.3 mL L-1, P = 0.11; Δsystemic O2 extraction: 1.0 ± 3.1%, P = 0.28; or Δa-fvO2diff: 2.2 ± 6.7 mL L-1, P = 0.22. In conclusion, BFR treadmill walking increases V ̇ O 2 max in trained individuals by increasing the fraction of Q ̇ delivered to the legs, consistent with pressure-mediated leg perfusion and Q ̇ redistribution, allowing higher leg convective O2 delivery. KEY POINTS: Blood flow restriction (BFR) endurance training increases V ̇ O 2 max , but the underlying mechanisms are unclear. Six weeks of low-intensity treadmill walking with BFR increased V ̇ O 2 max by ∼4% in well-trained participants. The improvement was driven by a greater fraction of maximal cardiac output directed to the legs, increasing leg blood flow, convective O2 delivery and O2 uptake. Apparent muscle O2 diffusing capacity showed a trend toward an increase, but the Piiper-Scheid equilibrium index was unchanged. The modelled V ̇ O 2 response was more sensitive to increased leg convective O2 delivery than to the model-derived DmO2, although both components contributed. Increased leg perfusion occurred alongside higher arterial pressure, with no change in vascular conductance, indicating a pressure-mediated response.",
+      "doi": "10.1113/JP291499",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43261979/",
+      "relevance": 11,
+      "matched": [
+        "training",
+        "endurance",
+        "vo2",
+        "mitochondrial",
+        "oxygen",
+        "athlete"
+      ]
+    },
+    {
+      "pmid": "43259515",
+      "title": "A reappraisal of progesterone's role in breathing control: Ventilatory responses to hypercapnia in female rats.",
+      "journal": "The Journal of physiology",
+      "journal_issn": "0022-3751",
+      "discipline": "physiology",
+      "date": "2026-Dec-31",
+      "authors": "Vitoria S Oliveira, Beatriz R Apgaua, Paloma G Bittencourt-Silva et al.",
+      "abstract": "Progesterone (P4) and progestins act as respiratory stimulants and have been investigated for their potential in treating hypoventilation disorders. Nevertheless, their mechanisms and clinical efficacy remain unclear. This study further investigated the effects of P4 and the progestin etonogestrel (ETO) on ventilatory responses to hypercapnia in female rats. We evaluated the CO2 chemoreflex under conditions of physiological changes in endogenous P4 secretion, during the oestrous cycle and pseudopregnancy, as well as after exogenous administration in ovariectomised (OVX) rats. The results demonstrate that endogenous P4 variations did not alter hypercapnic ventilatory responses. Exogenous P4 or ETO administered alone also failed to enhance the hypercapnic ventilatory response. However, the chronic administration of P4 or ETO combined with oestradiol (E2) significantly augmented the ventilatory response to CO2. To investigate the underlying central mechanisms, we investigated the role of the nucleus tractus solitarius (NTS), a vital chemosensory brainstem region. As a novel mechanism, we reveal that E2 treatment significantly increases the expression of P4 receptors (PR) in the caudal NTS of OVX rats. Furthermore, functionally, in vivo focal acidification of the NTS, via reverse microdialysis, increased ventilation to a greater extent in E2 + P4-treated rats than in the control group. These findings highlight a novel interplay between sex steroids in the respiratory control of female rats, in which progestogens' excitatory effects on CO2 chemoreception depend on the presence of E2. Moreover, the present study suggests that the NTS is important in mediating these E2 + P4-induced respiratory effects, offering new insights into the mechanisms of respiratory dysfunctions. KEY POINTS: It is known that progestogens have an excitatory effect on breathing. We assessed how they act to control breathing when CO2 levels rise in the body. In female rats, the natural oscillation in progesterone during their reproductive cycles or during pseudopregnancy did not alter the breathing responses to CO2. The administration of progesterone or progestin, a synthetic hormone, on their own failed to enhance breathing, and required treatment with oestrogen to be effective. We found that oestrogen treatment induced an increased presence of progesterone receptors in a dorsal brainstem breathing centre, the NTS, and enhanced the breathing when a localised NTS acidification was performed. Our results suggest that the dorsal brainstem region (i.e. the NTS) plays a role in the excitatory effects of progesterone on breathing responses to CO2, and that combined hormone therapies are necessary to these excitatory effects, which may be a relevant aspect to treat breathing disorders.",
+      "doi": "10.1113/JP291661",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43259515/",
+      "relevance": 1,
+      "matched": [
+        "hormone"
+      ]
+    },
+    {
+      "pmid": "43258918",
+      "title": "Bracing for loss: Non-steady-state modelling of muscle protein turnover during disuse in young females.",
+      "journal": "The Journal of physiology",
+      "journal_issn": "0022-3751",
+      "discipline": "physiology",
+      "date": "2026-Dec-30",
+      "authors": "Andrea Viloria Medina, Rebecca Ladouceur, Noora Eskandari et al.",
+      "abstract": "",
+      "doi": "10.1113/JP292993",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258918/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43258914",
+      "title": "Direct uptake of galactose by muscle mediated by exercise and insulin.",
+      "journal": "The Journal of physiology",
+      "journal_issn": "0022-3751",
+      "discipline": "physiology",
+      "date": "2026-Dec-30",
+      "authors": "Mateus Machado Frigo, Gabryella Dos Santos Lopes",
+      "abstract": "",
+      "doi": "10.1113/JP293114",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258914/",
+      "relevance": 4,
+      "matched": [
+        "exercise"
+      ]
+    },
+    {
+      "pmid": "43261858",
+      "title": "Tight coupling, leaky electrons: Do cardiac mitochondria pay for their efficiency?",
+      "journal": "Experimental physiology",
+      "journal_issn": "0958-0670",
+      "discipline": "physiology",
+      "date": "2026-Dec-31",
+      "authors": "Jaime R Willis, Ryan Broxterman",
+      "abstract": "",
+      "doi": "10.1113/EP094568",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43261858/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43261856",
+      "title": "Gut microbiome-dependent metabolic signatures are associated with mortality in cardiogenic shock - A prospective trial.",
+      "journal": "Experimental physiology",
+      "journal_issn": "0958-0670",
+      "discipline": "physiology",
+      "date": "2026-Dec-31",
+      "authors": "Daniel Messiha, Miriam Rinke, Max Feike et al.",
+      "abstract": "Cardiogenic shock remains a cardiovascular disease with high mortality, despite advances in specialized intensive care. Beyond haemodynamic collapse, systemic inflammation and metabolic dysregulation are increasingly recognized as key drivers. The gut-heart axis has emerged as a potential modulator of cardiovascular outcomes, with microbiome-derived metabolites such as trimethylamine-N-oxide (TMAO) and short-chain fatty acids (SCFAs) implicated in systemic inflammation and cardiovascular disease. However, the role of the gut microbiome and metabolite profiles in cardiogenic shock remains poorly understood. In this prospective clinical trial, we enrolled patients with cardiogenic shock within 24 h of admission; 73% presented with cardiac arrest and 58% with infarct-related cardiogenic shock. Stool and peripheral blood samples were collected at baseline and follow-up. The gut microbiome was assessed by 16S rRNA gene sequencing, and microbiome-derived metabolites were quantified using liquid chromatography-mass spectrometry. Systemic inflammatory markers were measured. Clinical outcome was defined as 30-day survival. At 30 days, 19 patients had survived and 21 died. Non-survivors exhibited a fourfold enrichment of Clostridiales compared with survivors. Non-survivors also displayed significantly higher TMAO levels and an unfavourable SCFA profile, characterized by reduced isovaleric and valeric acids. Furthermore, non-survivors had a significantly elevated inflammatory state characterized by procalcitonin and interleukin-6. These findings identify the gut microbiome and metabolite signatures to be associated with mortality in cardiogenic shock. Elevated TMAO, altered SCFA composition and enrichment of Clostridiales reflect gut-heart-immune interactions that can contribute to reduced survival. These findings warrant larger mechanistic studies and exploration of microbiome-targeted interventions in cardiogenic shock. Trial registration: NCT, NCT06006754, Registered 17 August 2023.",
+      "doi": "10.1113/EP093803",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43261856/",
+      "relevance": 3,
+      "matched": [
+        "metabolic"
+      ]
+    },
+    {
+      "pmid": "43261662",
+      "title": "Dehydration, death and zombies: Reply to the letter by Carroll (2026).",
+      "journal": "Experimental physiology",
+      "journal_issn": "0958-0670",
+      "discipline": "physiology",
+      "date": "2026-Dec-31",
+      "authors": "Michael J Tipton, Hugh E Montgomery",
+      "abstract": "",
+      "doi": "10.1113/EP094704",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43261662/",
+      "relevance": 0,
+      "matched": []
+    },
+    {
+      "pmid": "43262578",
+      "title": "Training Efficiency Index Is Associated With Changes in Submaximal Heart Rate Over Preseason Training in Professional Rugby League Athletes.",
+      "journal": "Journal of strength and conditioning research",
+      "journal_issn": "1064-8011",
+      "discipline": "physiology",
+      "date": "2026-Dec-29",
+      "authors": "Thomas Fary, Grant Duthie, Patrick Campbell et al.",
+      "abstract": "Fary, T, Duthie, G, Campbell, P, Jennings, J, Ballard, D, Speranza, M, and Johnston, RD. Training efficiency index is associated with changes in submaximal heart rate over preseason training in professional rugby league athletes. J Strength Cond Res XX(X): 000-000, 2026-Training Efficiency Index (TEI) is an integrated method that expresses the relationship between external and internal training load. The aim of this study was to provide associative evidence supporting the construct validity of TEI by examining associations between changes in TEI and changes in submaximal heart rate (ΔHRsubmax), a marker of cardiorespiratory fitness. Thirty-nine male professional rugby league athletes (26 ± 4 years; 1.85 ± 0.06 m; 97 ± 10 kg) were monitored across 2 preseasons, yielding 35 complete pre-post Yo-Yo intermittent recovery level 1 (Yo-Yo IR1) observations. The TEI was calculated for each training session using wearable microtechnology, combining 5 different external load variables with Edwards' TRIMP. Changes in submaximal heart rate were assessed during Yo-Yo IR1 testing, calculated as a mean heart rate between 3:30 and 4:00, with ∼10 weeks between tests. Linear mixed-effects models quantified each athlete's starting TEI (baseline) and how TEI changed during preseason (rate of change), with changes modeled against ΔHRsubmax. Model performance was evaluated using R2 and fixed-effect significance (p < 0.05). Greater rates of TEI change were linked to greater reductions in HRsubmax for mechanical work (p = 0.03) and PlayerLoad (p = 0.02). Baseline-by-rate of change interactions for impulse, mechanical work, and acceleration load (p = 0.01-0.04) showed higher baseline TEI was associated with smaller ΔHRsubmax. External load variables accounting for body mass and/or acceleration explained most ΔHRsubmax variance (R2: conditional = 0.54-0.63, marginal = 0.32-0.39). These findings provide associative evidence supporting the construct validity of TEI as a model-based index of cardiorespiratory fitness in rugby league athletes.",
+      "doi": "10.1519/JSC.0000000000005751",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43262578/",
+      "relevance": 17,
+      "matched": [
+        "training",
+        "heart rate",
+        "athlete",
+        "strength",
+        "recovery",
+        "performance"
+      ]
+    },
+    {
+      "pmid": "43262289",
+      "title": "Sex-Specific Associations Between Echo Intensity and Unilateral Countermovement Jump Performance.",
+      "journal": "Journal of strength and conditioning research",
+      "journal_issn": "1064-8011",
+      "discipline": "physiology",
+      "date": "2026-Dec-31",
+      "authors": "JoCarol E Shields, Marcel L Dos Santos, Taylor Parmentier et al.",
+      "abstract": "Shields, JE, dos Santos, ML, Parmentier, T, Botello, A, and Luera, MJ. Sex-specific associations between echo intensity and unilateral countermovement jump performance. J Strength Cond Res XX(X): 000-000, 2026-Sex differences in skeletal muscle morphology and quality are well established; however, their associations with unilateral explosive performance remain unclear. This study examined sex-specific associations between uncorrected and corrected echo intensity (EI and EI-Corr, respectively) and unilateral countermovement jump (CMJ) performance across multiple lower-limb muscles (rectus femoris [RF], vastus lateralis [VL], tibialis anterior [TA], medial gastrocnemius [MG], and lateral gastrocnemius [LG]). Twenty-nine recreationally active adults (males: n = 14, 20.9 ± 4.2 years; females: n = 15, 20.8 ± 2.1 years) completed bilateral ultrasound imaging of the lower-limb muscles and unilateral CMJ assessments (performed separately on each limb) of jump height (JH), peak force (PF), and the modified reactive strength index (mRSI), with statistical significance set at p < 0.05. Males outperformed females in all measures of jump performance across both limbs, including unilateral JH, PF, and mRSI (all p ≤ 0.01, d = 1.07-2.05). Females demonstrated significantly higher EI-Corr values across nearly all muscles (all p ≤ 0.01, d = 0.98-1.87). In males, EI-Corr of the left RF (r = -0.57, p = 0.03) and LG (r = -0.58, p = 0.02) were negatively associated with mRSI, while the EI-Corr of the right TA was negatively associated with JH (r = -0.69, p = 0.006) and mRSI (r = -0.78, p = 0.001). Unexpectedly, in females, a positive association was identified between the left VL EI and jump performance (JH: r = 0.58, p = 0.02; mRSI: r = 0.63, p = 0.01); however, these associations were eliminated after correcting for subcutaneous fat thickness (SFT). These findings indicate that muscle quality is associated with unilateral jump performance in a sex- and muscle-specific manner, suggesting that correcting for SFT may be important for accurate interpretation.",
+      "doi": "10.1519/JSC.0000000000005793",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43262289/",
+      "relevance": 7,
+      "matched": [
+        "performance",
+        "strength"
+      ]
+    },
+    {
+      "pmid": "43261944",
+      "title": "Principal Component Analysis of Countermovement Jump Force-Time Characteristics in Elite Weightlifters.",
+      "journal": "Journal of strength and conditioning research",
+      "journal_issn": "1064-8011",
+      "discipline": "physiology",
+      "date": "2026-Dec-31",
+      "authors": "Kristof Kipp, Francisco J Flores, Peter Mundy et al.",
+      "abstract": "Kipp, K, Flores, FJ, Mundy, P, McMahon, JJ, and Soriano, MA. Principal component analysis of countermovement jump force-time characteristics in elite weightlifters. J Strength Cond Res XX(X): 000-000, 2026-Countermovement jump (CMJ) assessments are widely used in strength and conditioning, but relationships between multidimensional CMJ force-time characteristics and weightlifting performance remain incompletely understood. This study applied principal component analysis (PCA) to ground reaction force-derived CMJ variables in elite male (n = 90) and female (n = 75) weightlifters competing at the 2024 World Championships and examined associations between retained components and body mass, absolute performance, Sinclair score, and allometrically adjusted performance. Separate analyses were performed by sex. Four components were retained in both sexes, reflecting absolute force-power, relative propulsive force-power, relative braking force-power, and spatiotemporal movement characteristics. Absolute force-power was strongly associated with body mass (r = 0.87-0.88) and snatch and clean and jerk performance (r = 0.75-0.77), but not with Sinclair score or allometrically adjusted performance. Relative propulsive force-power was negatively associated with body mass and showed little association with absolute performance, but was associated with Sinclair score (r = 0.28-0.40) and allometrically adjusted snatch and clean and jerk performance (r = 0.37-0.42). Relative braking force-power and spatiotemporal components showed limited or inconsistent associations with performance. These findings support PCA as a means of organizing redundant CMJ force-time variables into interpretable clusters and indicate that absolute force-power primarily reflects size-dependent performance, whereas relative propulsive force-power shows the clearest association with size-adjusted performance in elite weightlifters.",
+      "doi": "10.1519/JSC.0000000000005795",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43261944/",
+      "relevance": 4,
+      "matched": [
+        "strength",
+        "power",
+        "performance"
+      ]
+    },
+    {
+      "pmid": "43258749",
+      "title": "Vitamin A Liver Stores Estimated by Retinol Isotope Dilution are Negatively Associated with Age in School-Aged Children in the Philippines.",
+      "journal": "The Journal of nutrition",
+      "journal_issn": "0022-3166",
+      "discipline": "nutrition",
+      "date": "2026-Dec-30",
+      "authors": "Nicole J D Cunningham, Noelle Lyn C Santos, Carl Vincent D Cabanilla et al.",
+      "abstract": "BACKGROUND: Data on the vitamin A (VA) status of school-aged children are limited, and correlates may differ in settings exposed to overlapping VA interventions. OBJECTIVE: To characterize correlates of liver VA stores, assessed through retinol isotope dilution (RID), among school-aged children in an underserved area of the Philippines. METHODS: We conducted a cross-sectional assessment among children aged 5-10 years (n=145) in Sorsogon Province. We collected information on household sociodemographic characteristics and food security, and children's dietary intake (VA-focused 7-day FFQ). Children received a 7 μmol dose of [2H6]-retinyl acetate, followed one week later by a venous blood draw and anthropometric assessment. We measured retinol specific activity by LC/MS/MS and used a published RID equation to estimate total body stores. Liver weight was estimated using body surface area, and we assumed 80% of stores were in the liver. We used linear regression to assess relationships between key covariates and liver stores. RESULTS: Food insecurity (72.4%), stunting (30.3%), and thinness (11.7%) were prevalent in the study area. Mean liver stores were 0.43 ± 0.19 μmol/g liver (range: 0.10-1.14 μmol/g liver). Child's age was the strongest negative correlate of liver stores. Compared to children with no intake in the past 7 days, liver stores were higher among children with high milk intake and any organ meat intake. Liver stores were not associated with intake of eggs, fortified foods, VA-containing supplements, or provitamin A-rich foods. Liver stores were positively associated with maternal education, but were not associated with food insecurity, sanitation, or international wealth index. CONCLUSIONS: Despite prevalent food insecurity, only one child had deficient VA liver stores, and most children (91.7%) had adequate stores (0.1-0.7 μmol/g liver). Liver stores were negatively associated with age in children >5 years, and positively correlated with intake of preformed VA.",
+      "doi": "10.1016/j.tjnut.2026.102007",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258749/",
+      "relevance": 7,
+      "matched": [
+        "vitamin",
+        "diet",
+        "dietary",
+        "supplement",
+        "food"
+      ]
+    },
+    {
+      "pmid": "43258748",
+      "title": "Incretin Receptor Agonist-Induced Weight Loss and Muscle-Related Outcomes: Overview of Reviews Examining Body Composition, Strength, and Physical Function.",
+      "journal": "The Journal of nutrition",
+      "journal_issn": "0022-3166",
+      "discipline": "nutrition",
+      "date": "2026-Dec-30",
+      "authors": "Kelly V Chen, Caroline V Lowisz, Avesta Alizadeh et al.",
+      "abstract": "BACKGROUND: Glucagon-like peptide-1 receptor agonists (GLP-1RAs) and dual glucose-dependent insulinotropic polypeptide (GIP)/GLP-1RAs promote substantial weight loss, predominantly through reductions in fat mass, but accompanying losses of fat-free mass, encompassing skeletal muscle, have raised concerns. OBJECTIVE: We aimed to determine whether incretin receptor agonist-induced weight loss affects skeletal muscle mass (or proxies thereof), strength, and physical function in adults with overweight/obesity and/or type 2 diabetes mellitus (T2DM). METHODS: We conducted an overview of reviews, searching 5 databases following PRIOR guidelines. Methodological quality was assessed using the 11-item AMSTAR. Each review was assigned a standardized effectiveness statement (SES) for lean mass or physical function. RESULTS: We identified 22 systematic reviews: 17 investigating muscle-related indices and 5 assessing physical function. In 6 meta-analyses, pooled lean mass (LM) differences from placebo or control ranged from -0.56 kg (95% CI: -1.14 to 0.01) to -1.9 kg (95% CI: -3.5 to -0.2), largely reflecting greater weight loss. LM made up ∼12-45% of weight lost; in one meta-analysis this was 29.8% (95% CI: 26.4 to 33.2) with incretin receptor agonists and 26.2% (95% CI: 24.1 to 28.3) with lifestyle intervention. By SES, 4 of 17 reviews provided sufficient evidence of LM reduction, 7 some evidence, and 6 insufficient evidence to determine an effect. Self-reported physical function improved (standardized mean difference vs. placebo: 0.12 to 0.27; sufficient evidence in 1 of 4 reviews, some evidence in 3). For objective performance, 1 of 3 reviews provided some evidence and 2 insufficient evidence to determine an effect. No review evaluated muscle strength. CONCLUSIONS: Lean tissue measures fall in absolute terms during incretin receptor agonist-induced weight loss. How much of that loss is skeletal muscle, and whether it exceeds that expected for the weight lost, remain uncertain. Direct assessments of skeletal muscle mass, strength, and objective physical performance are needed. REGISTRY: INPLASY registration number: INPLASY2025110027 (https://inplasy.com/inplasy-2025-11-0027/).",
+      "doi": "10.1016/j.tjnut.2026.102006",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258748/",
+      "relevance": 9,
+      "matched": [
+        "body composition",
+        "weight loss",
+        "fat",
+        "fat mass",
+        "lean mass",
+        "performance"
+      ]
+    },
+    {
+      "pmid": "43258747",
+      "title": "L-arginine promotes luteinization of ovarian granulosa cells by regulating HSD3B1 via mTORC1.",
+      "journal": "The Journal of nutrition",
+      "journal_issn": "0022-3166",
+      "discipline": "nutrition",
+      "date": "2026-Dec-30",
+      "authors": "Huan Yuan, Ruibing Liu, Xinyu Wang et al.",
+      "abstract": "BACKGROUND: Granulosa cell (GC) luteinization is critical for ovarian function and pregnancy maintenance. L-arginine (Arg) has documented reproductive benefits, but its direct effects on GC luteinization and underlying mechanisms remain unclear. OBJECTIVE: This study investigated the effects of Arg on steroidogenesis and luteinization in ovarian GCs and identified the core signaling cascade mediating these effects. METHODS: In vivo: 14 prepubertal gilts (7 per group) received a basal diet or basal diet supplemented with 0.5% Arg for 53 days; serum and ovarian tissues were collected for hormone detection and corpus luteum counting. Two mouse experiments were performed: 1) 20 female C57BL/6J mice (10 per group) received drinking water or 1% Arg for 4 weeks, followed by superovulation with 5 IU pregnant mare serum gonadotropin (PMSG) and 5 IU human chorionic gonadotropin (HCG); serum and ovaries were collected for hormone and protein analysis. 2) 14 mice (7 per group) received the same treatments, and implanted embryos were counted on gestational day 12.5. In vitro: primary porcine GCs isolated from slaughterhouse ovaries were treated with 8 mM Arg, combined with gene knockdown/overexpression and pharmacological modulation of mechanistic target of rapamycin complex 1 (mTORC1). For all cell culture experiments, the mean of three wells was calculated for each treatment, and the three means from triplicate cultures were then averaged. Data were analyzed by Student's t-test or one-way ANOVA. RESULTS: In gilts, dietary Arg increased corpus luteum number by 141.7% (P < 0.05). In mice, Arg increased corpus luteum number by 148.6% (P < 0.001) and embryo implantation number by 29.1% (P < 0.05). In cultured GCs, 8 mM Arg reduced estradiol by 38.9% (P < 0.01) and increased progesterone by 67.9% (P < 0.05), accompanied by upregulated 3β-hydroxysteroid dehydrogenase 1 (HSD3B1) and activated mTORC1 signaling. CONCLUSIONS: Arg promotes ovarian GC luteinization and enhances luteal function via the mTORC1-HSD3B1 signaling axis. Consistent findings across in vivo gilt and mouse models and in vitro cellular studies support the reproductive benefits of Arg, providing a mechanistic foundation for nutritional strategies to improve swine reproductive performance.",
+      "doi": "10.1016/j.tjnut.2026.102008",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258747/",
+      "relevance": 6,
+      "matched": [
+        "nutrition",
+        "protein",
+        "diet",
+        "dietary",
+        "supplement",
+        "performance"
+      ]
+    },
+    {
+      "pmid": "41570809",
+      "title": "UCI Sports Nutrition Project: Considerations and Applications for the Use of Sports Foods and Supplements to Improve Performance in Cycling.",
+      "journal": "International journal of sport nutrition and exercise metabolism",
+      "journal_issn": "1526-484X",
+      "discipline": "nutrition",
+      "date": "2026-May-01",
+      "authors": "Jamie Whitfield, Brendan Egan, Juan Del Coso et al.",
+      "abstract": "The use of sports foods and supplements has become ubiquitous among cyclists of all disciplines in order to meet energy and nutrient targets and to improve performance and recovery outcomes. This review will provide an overview of the different types of products and the rationale for their use, while highlighting key considerations surrounding the safety and anti-doping risks that supplements pose among athletes. A summary of supplements with a strong evidence base (caffeine, creatine, sodium bicarbonate, beta-alanine, dietary nitrate, and glycerol) and emerging supplements popularized within cycling (exogenous ketones) is also provided, outlining accepted protocols for use, timing, and potential ergogenic effects or side effects.",
+      "doi": "10.1123/ijsnem.2025-0111",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41570809/",
+      "relevance": 20,
+      "matched": [
+        "nutrition",
+        "supplement",
+        "food",
+        "sports",
+        "performance",
+        "nutrient"
+      ]
+    }
+  ]
+}
